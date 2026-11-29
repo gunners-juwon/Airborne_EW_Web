@@ -1063,3 +1063,91 @@ dialog.ops-depth { width: min(820px,calc(100vw - 24px)); max-height: calc(100dvh
   .period-ready .archive-topic-table td, .period-ready .archive-topic-table th { padding: 6px 8px; }
 }
 @media (max-width: 570px) { .verification-steps { grid-template-columns: 1fr; } }
+
+/* Section-by-section reading while retaining the original fragment URLs. */
+#top[hidden], #main > .sec[hidden], .section-pager[hidden], .section-pager a[hidden] { display: none; }
+.section-pager {
+  display: grid;
+  grid-template-columns: minmax(0,1fr) auto minmax(0,1fr);
+  align-items: center;
+  gap: 8px;
+  border-top: 1px solid var(--line);
+  padding-top: 14px;
+}
+.section-pager a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 42px;
+  padding: 4px 10px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--surface);
+  font-size: .85rem;
+  font-weight: 700;
+  text-decoration: none;
+  word-break: keep-all;
+}
+.section-pager a:hover { background: var(--soj-soft); }
+.section-pager [data-previous] { grid-column: 1; justify-self: start; }
+.section-pager [data-position] { grid-column: 2; color: var(--muted); font-size: .8rem; font-variant-numeric: tabular-nums; }
+.section-pager [data-next] { grid-column: 3; justify-self: end; }
+.work-log-table { margin: 0 10px 10px; }
+.work-log-table table { min-width: 640px; }
+.work-log-table th[scope="row"] { background: var(--surface); color: var(--muted); vertical-align: top; }
+.work-log-table td:nth-child(2) { min-width: 104px; font-weight: 650; }
+
+.tool-roles-figure {
+  display: grid;
+  gap: 12px;
+  min-width: 0;
+  padding: clamp(12px,2vw,22px);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--surface);
+}
+.tool-roles-grid {
+  display: grid;
+  grid-template-columns: repeat(3,minmax(0,1fr));
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.tool-role {
+  display: grid;
+  grid-template-rows: auto 1fr;
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--soft);
+}
+.tool-role-art {
+  aspect-ratio: .78;
+  background: #123e48 url("img/editorial/ai-tool-roles.webp") left center / 300% auto no-repeat;
+}
+.tool-role--organize .tool-role-art { background-position: center; }
+.tool-role--review .tool-role-art { background-position: right center; }
+.tool-role-copy { display: grid; align-content: start; gap: 3px; padding: 11px 12px 13px; }
+.tool-role-copy h4 { color: var(--ink); }
+.tool-role-copy strong { color: var(--soj); font-size: .92rem; }
+.tool-role-copy p { font-size: .88rem; word-break: keep-all; overflow-wrap: anywhere; }
+.tool-roles-caption {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 3px 10px;
+  padding: 8px 10px;
+  border-radius: 6px;
+  background: var(--soj-soft);
+  color: var(--soj);
+  font-size: .92rem;
+}
+.tool-roles-caption small { color: var(--muted); font-size: .75rem; }
+@media (max-width: 620px) {
+  .tool-roles-grid { grid-template-columns: 1fr; }
+  .tool-role { grid-template-columns: minmax(90px,38%) minmax(0,1fr); grid-template-rows: auto; }
+  .tool-role-copy { align-content: center; }
+  .tool-role-art { align-self: center; }
+}
