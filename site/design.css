@@ -1527,3 +1527,40 @@ dialog.ops-depth { width: min(820px,calc(100vw - 24px)); max-height: calc(100dvh
     grid-template-columns: minmax(0,1fr);
   }
 }
+
+.future-comparison-card .comparison-card-name { display: flex; align-items: center; gap: 8px; }
+.comparison-pictogram {
+  display: inline-block;
+  flex: 0 0 40px;
+  height: 34px;
+  color: var(--comparison-accent);
+  background: currentColor;
+  mask: var(--pictogram) center / contain no-repeat;
+}
+.comparison-pictogram--f16 { --pictogram: url("img/pictograms/f16.png"); }
+.comparison-pictogram--kfx { --pictogram: url("img/pictograms/kfx.png"); }
+.comparison-pictogram--f15k { --pictogram: url("img/pictograms/f15k.png"); }
+.comparison-pictogram--f35a { --pictogram: url("img/pictograms/f35a.png"); }
+
+.comparison-pictogram--soj { --pictogram: url("img/pictograms/soj.svg"); }
+.comparison-pictogram--ea37b { --pictogram: url("img/pictograms/ea37b.svg"); }
+.comparison-pictogram--ec2 { --pictogram: url("img/pictograms/ec2.svg"); }
+.comparison-pictogram--ea18g { --pictogram: url("img/pictograms/ea18g.svg"); }
+.comparison-pictogram--eurofighter-ek { --pictogram: url("img/pictograms/eurofighter-ek.svg"); }
+.comparison-pictogram--j16d { --pictogram: url("img/pictograms/j16d.svg"); }
+.comparison-next {
+  margin-top: 9px;
+  padding: 10px 11px;
+  border-radius: 6px;
+  border-inline-start: 3px solid var(--comparison-accent);
+  background: var(--comparison-tint);
+  font-size: .84rem;
+}
+.comparison-next h6 { margin: 0 0 7px; font-size: .92rem; color: var(--comparison-accent); }
+.comparison-next dl { margin: 0; }
+.comparison-next dl > div + div { margin-top: 5px; }
+.comparison-next dt { font-weight: 700; }
+.comparison-next dd { margin: 2px 0 0; }
+.comparison-next .refs { margin: 6px 0 0; }
+.comparison-brief { margin-bottom: 0; }
+.comparison-brief strong { color: var(--comparison-accent); margin-inline-end: 6px; }
