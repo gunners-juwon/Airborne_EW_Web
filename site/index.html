@@ -202,6 +202,47 @@ footer{border-top:1px solid var(--line);font-size:12.5px;color:var(--muted)}
 footer .in{padding-block:18px 28px}
 </style>
 <link rel="stylesheet" href="design.css">
+<style>/* 2026.12.02 결론·보완 반영 (Claude) */
+.cond5{list-style:none;margin:14px 0 4px;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:22px}
+.cond5 li{position:relative;background:var(--surface);border:1px solid var(--line);border-top:4px solid var(--soj);border-radius:12px;padding:12px;display:flex;flex-direction:column;gap:5px}
+.cond5 li:not(:last-child)::after{content:"";position:absolute;right:-17px;top:28px;border:7px solid transparent;border-left:9px solid var(--soj)}
+.cond5 li:last-child{border-top-color:var(--crit)}
+.cond5 .no{font-family:var(--f-mono);font-size:12px;color:var(--soj);font-weight:600}
+.cond5 li:last-child .no{color:var(--crit)}
+.cond5 b{font-size:15px;line-height:1.35}
+.cond5 p{margin:0;font-size:13px;line-height:1.55;color:var(--muted)}
+@media (max-width:860px){.cond5{grid-template-columns:1fr;gap:16px}.cond5 li:not(:last-child)::after{right:auto;left:26px;top:auto;bottom:-17px;border:7px solid transparent;border-top:9px solid var(--soj)}}
+.rec-add{margin:10px 0 0;padding:10px 12px;border-radius:8px;background:var(--ej-soft);border-left:4px solid var(--ej);font-size:14px;line-height:1.6}
+.rec-add .lb{display:inline-block;font-size:11.5px;font-weight:700;color:var(--ej);margin-right:6px;font-family:var(--f-mono)}
+.link5{display:grid;grid-template-columns:minmax(0,1fr) 34px minmax(0,1.35fr);gap:10px;align-items:stretch;margin:14px 0}
+.link5 .ev,.link5 .rc{display:flex;flex-direction:column;gap:8px}
+.link5 .ev div{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:9px 12px;font-size:13.5px;line-height:1.5}
+.link5 .ev b{display:block;font-size:14px;color:var(--ink)}
+.link5 .ar{display:flex;align-items:center;justify-content:center;color:var(--muted);font-size:22px}
+.link5 .rc div{border-radius:10px;padding:10px 13px;background:var(--hero);color:var(--hero-ink);font-size:13.5px;line-height:1.5}
+.link5 .rc b{color:#f0c9a6;font-size:15px;display:block}
+.link5 .rc small{color:var(--hero-mut);font-size:12px}
+.rmap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:12px 0 4px}
+.rmap .col{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 13px;display:flex;flex-direction:column;gap:8px}
+.rmap .col h4{margin:0;font-size:12.5px;color:var(--muted);font-family:var(--f-mono)}
+.rmap .col h4 b{display:block;font-family:var(--f-body);font-size:15px;color:var(--ink);margin-top:2px}
+.rmap .it{border-left:4px solid var(--c,var(--soj));background:color-mix(in srgb,var(--c,var(--soj)) 9%,var(--surface));border-radius:0 8px 8px 0;padding:7px 9px;font-size:13.5px;line-height:1.5}
+.rmap .it em{font-style:normal;font-weight:700;color:var(--c,var(--soj));margin-right:4px}
+.concl-answer{background:var(--hero);color:var(--hero-ink);border-radius:14px;padding:20px 22px;margin:4px 0 6px}
+.concl-answer .k{font-family:var(--f-mono);font-size:12px;letter-spacing:.06em;color:#8fd6cf}
+.concl-answer p{margin:8px 0 0;font-size:clamp(16px,2.2vw,19px);line-height:1.55;font-weight:600;max-width:none}
+.concl-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:12px 0}
+.concl-grid article{background:var(--surface);border:1px solid var(--line);border-top:4px solid var(--c,var(--soj));border-radius:12px;padding:14px 15px;display:flex;flex-direction:column;gap:6px}
+.concl-grid article span{font-family:var(--f-mono);font-size:12px;font-weight:600;color:var(--c,var(--soj))}
+.concl-grid article h3{margin:0;font-size:16px;line-height:1.4}
+.concl-grid article p{margin:0;font-size:14px;line-height:1.6}
+.concl-check{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;list-style:none;padding:0;margin:10px 0}
+.concl-check li{border:1px dashed var(--ej);background:var(--ej-soft);border-radius:10px;padding:10px 12px;font-size:14px;line-height:1.5}
+.concl-check li b{display:block;color:var(--ej);font-size:12.5px;font-family:var(--f-mono)}
+@media (max-width:860px){.link5{grid-template-columns:1fr}.link5 .ar{transform:rotate(90deg);height:26px}.rmap{grid-template-columns:1fr 1fr}.concl-grid,.concl-check{grid-template-columns:1fr}}
+@media (max-width:560px){.rmap{grid-template-columns:1fr}}
+</style>
+
 </head><body>
 <a class="skip-link" href="#main">본문으로 건너뛰기</a>
 <header class="hero" id="top">
@@ -221,7 +262,7 @@ footer .in{padding-block:18px 28px}
  </div>
 </header>
 <nav class="toc" aria-label="섹션 메뉴"><div class="in">
- <a href="#s-summary">한눈에 보기</a><a href="#s-frame">분석 틀</a><a href="#s-past">과거 10년</a><a href="#s-ops">작전·기술</a><a href="#s-future">미래 10년</a><a href="#s-timely">적기 확보</a><a href="#s-rec">정책 제언</a><a href="#s-method">방법론</a><a href="#s-src">출처</a><a class="archive-nav" href="archive/index.html#archive">자료 검색</a>
+ <a href="#s-summary">한눈에 보기</a><a href="#s-frame">분석 틀</a><a href="#s-past">과거 10년</a><a href="#s-ops">작전·기술</a><a href="#s-future">미래 10년</a><a href="#s-timely">적기 확보</a><a href="#s-rec">정책 제언</a><a href="#s-concl">결론</a><a href="#s-method">방법론</a><a href="#s-src">출처</a><a class="archive-nav" href="archive/index.html#archive">자료 검색</a>
 </div></nav>
 <main class="in" id="main" tabindex="-1">
 
@@ -273,7 +314,7 @@ footer .in{padding-block:18px 28px}
 <div class="summary-hero-stats">
 <div class="summary-hero-stat" style="--c:#0d6e6e"><span class="summary-hero-icon" aria-hidden="true"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2" viewBox="0 0 24 24"><rect height="12" rx="2" width="18" x="3" y="6"></rect><path d="M7 12h10M12 9v6"></path></svg></span><b>1조 9,198<small>억원</small></b><span>SOJ Block-I 총사업비 · 2026.1 체계개발 착수</span></div>
 <div class="summary-hero-stat" style="--c:#0d6e6e"><span class="summary-hero-icon" aria-hidden="true"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2" viewBox="0 0 24 24"><rect height="16" rx="2" width="18" x="3" y="5"></rect><path d="M3 10h18M8 3v4M16 3v4"></path></svg></span><b>2034<small>년</small></b><span>SOJ Block-I 전력화(2대) · 당초 2032년에서 변경</span></div>
-<div class="summary-hero-stat" style="--c:#8a6d1f"><span class="summary-hero-icon" aria-hidden="true"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"></circle><path d="M8 8l8 8"></path></svg></span><b>0<small>대</small></b><span>근접 호위(EJ) 공개자료 기준 · 공군 목표 2030년대 중반(보도)</span></div>
+<div class="summary-hero-stat" style="--c:#8a6d1f"><span class="summary-hero-icon" aria-hidden="true"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"></circle><path d="M8 8l8 8"></path></svg></span><b>미확인</b><span>근접 호위(EJ) 공식 소요·사업 결정 · 공군 목표 2030년대 중반(보도)</span></div>
 <div class="summary-hero-stat" style="--c:#5b5fc7"><span class="summary-hero-icon" aria-hidden="true"><svg fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 5-3 8-7 10-4-2-7-5-7-10V6z"></path></svg></span><b>59<small>대</small></b><span>F-15K 자체보호 장비 교체 성능개량 · ~2037</span></div>
 </div>
 </header>
@@ -1105,6 +1146,16 @@ footer .in{padding-block:18px 28px}
   <li><span>02 · 사업 단계</span><h3>어디까지 확인됐나?</h3><p>기술기획서에서 2027년 이후 착수 표기를 확인했습니다. 공식 소요·사업 결정은 미확인입니다.</p><a class="ref off" href="#정-13">정-13</a></li>
   <li><span>03 · 검증</span><h3>무엇으로 비교하나?</h3><p>후보별 일정·비용·기술위험·시험평가·제도 타당성·사업 책임성을 같은 기준으로 봅니다.</p><a href="#s-rec">정책 제언 보기</a></li>
  </ol>
+
+ <h3 class="sh">적기 확보의 다섯 조건 <span class="tag">본인 판단</span></h3>
+ <p class="note">사업기간 단축만으로는 적기 확보가 되지 않습니다. 아래 다섯 가지가 함께 맞물려야 하며, 정책 제언(06)과 결론(07)이 이 순서를 따릅니다.</p>
+ <ol class="cond5" aria-label="적기 확보의 다섯 조건">
+  <li><span class="no">1 · 목표</span><b>목표의 정의</b><p>‘2030년대 중반’이 최초 인도·초도작전능력·전체 확보 중 무엇인지 먼저 정합니다.</p></li>
+  <li><span class="no">2 · 소요</span><b>소요 근거</b><p>위협 수준(확인된 사실·변화 징후·시나리오)과 SOJ·자체보호로 채워지지 않는 구간을 보입니다.</p></li>
+  <li><span class="no">3 · 기술</span><b>기술성숙도</b><p>Escort 재머·STAR 과제 착수를 확정하고, 성숙도가 낮은 기술은 후속 블록으로 돌립니다.</p></li>
+  <li><span class="no">4 · 예산</span><b>예산 순기</b><p>타당성조사·착수 연도 예산을 미리 맞춥니다. SOJ 2024년 미편성이 교훈입니다.</p></li>
+  <li><span class="no">5 · 검증</span><b>검증 체계</b><p>시험평가 조기 참여, 위협 모의·HWIL, 획득 대상 AI의 시험·인증을 함께 준비합니다.</p></li>
+ </ol>
  <h3 class="sh">위협 근거 · 공개 발표, 평가, 시나리오</h3>
  <div class="sum3">
   <div class="sm soj"><h4>공개 발표 기록</h4><dl class="visual-facts"><div><dt>한국 정부·합참</dt><dd>군 현대화 관련 보고 및 전자기전 활동 발표</dd></div><div><dt>북한 매체</dt><dd>시험을 발표했으며 성능은 미확인</dd></div></dl><details class="disclosure"><summary>근거와 해석</summary><p>국방부 국방위 업무보고(2026.8.20): 북한이 러-우 전쟁 참전 경험과 현대전 양상을 반영해 군 현대화 추진 <span class="refs"><a class="ref" href="#언-72" title="연합뉴스(국방부 국회 국방위 업무보고)">언-72</a></span>. 북 매체 발표: 신형 지대공미사일 시험 2025.8(개량형 2종)·2026.11.4 — 합참은 11.4 발사체가 300km 미만 비행했다고만 발표, 성능 미확인 <span class="refs"><a class="ref" href="#언-70" title="헤럴드경제">언-70</a><a class="ref" href="#언-73" title="연합뉴스">언-73</a></span>. 합참 발표 GPS 교란(2024.11) <span class="refs"><a class="ref" href="#언-37" title="YTN (합참 발표 보도)">언-37</a></span></p></details></div>
@@ -1184,19 +1235,68 @@ footer .in{padding-block:18px 28px}
 <section id="s-rec" class="sec">
  <header class="section-art section-art--upper">
   <div class="section-art-image" aria-hidden="true"><img src="img/editorial/research.webp" alt="" loading="lazy" decoding="async"></div>
-  <div class="section-art-copy"><span class="section-art-label">획득 정책</span><h2>정책 제언 — 2030년대 중반 근접 전자전 능력의 적기 확보 <span class="tag">본인 확정</span></h2><p>소요 검토 · 기술과 시험 · 예산 연계 · 기관 협조</p></div>
+  <div class="section-art-copy"><span class="section-art-label">획득 정책</span><h2>정책 제언 — 2030년대 중반 근접 전자전 능력의 적기 확보 <span class="tag">본인 확정 · 11.28 보완</span></h2><p>소요 검토 · 기술과 시험 · 예산 연계 · 기관 협조</p></div>
   <span class="section-art-credit">AI 생성 개념 삽화</span>
  </header>
- <p class="lead">05의 분석(목표 정의·위협 수준·사례 교훈·불확실성)을 바탕으로, 소요·기술·예산·기관 협조가 함께 맞물리도록 하는 방향입니다. 능력·일정·제도 수준으로 쓰며 특정 플랫폼·업체는 지정하지 않습니다. 각 제언은 05의 평가 기준(적시성·비용·기술위험·검증 가능성·제도적 타당성·사업 책임성)으로 점검합니다.</p>
- <div class="recs visual-grid policy-grid">
-  <article class="visual-card soj"><div class="wide-band wide-band--upper" aria-hidden="true"><img src="img/editorial/policy-review-technology.webp" alt="" loading="lazy" decoding="async"></div><span class="visual-badge">소요 검토</span><h3>호위 전자공격 능력의 소요 검토 착수와 확보 경로 비교</h3><dl class="visual-facts"><div><dt>착수 항목</dt><dd>필요 능력 정의</dd></div><div><dt>검토 항목</dt><dd>확보 경로 비교</dd></div><div><dt>반영 대상</dt><dd>합참 소요기획 · 선행연구</dd></div></dl><details class="disclosure"><summary>세부 제언과 근거</summary><p>원거리 지원·자체보호와 구분되는 '위협권 안 호위 전자공격' 능력을 공식 소요 검토 대상으로 올리고, 능력 공백 기간과 연합자산 가용성을 함께 분석합니다. 국내개발(포드형·전용기)·해외구매·무인기 탑재 보완·연합자산 유지를 비용·일정·전자전 DB 갱신 주체·연합 운용성 기준으로 비교하는 선행연구를 병행합니다.</p><p class="why">근거: EA-18G 저밀도·고수요 관리, 연합자산 의존 평가, 호주·독일 사례 <span class="refs"><a class="ref off" href="#해-02" title="미 회계감사원(GAO) GAO-06-446">해-02</a><a class="ref" href="#연-06" title="한국국방연구원, 국방논단 제1888호">연-06</a><a class="ref off" href="#해-11" title="호주 감사원(ANAO) Report No.19 2020–21">해-11</a><a class="ref" href="#해-40" title="Sicherheit &amp; Verteidigung(독일 전문지)">해-40</a></span></p><p class="to">반영 대상: 합참 소요기획, 선행연구·사업타당성조사</p></details></article>
-  <article class="visual-card soj"><div class="wide-band wide-band--lower" aria-hidden="true"><img src="img/editorial/policy-review-technology.webp" alt="" loading="lazy" decoding="async"></div><span class="visual-badge">기술·시험</span><h3>호위 재밍 핵심기술 과제의 조기 착수</h3><dl class="visual-facts"><div><dt>착수 항목</dt><dd>과제 착수 시점 확정</dd></div><div><dt>검토 항목</dt><dd>시험평가 기반 준비</dd></div><div><dt>반영 대상</dt><dd>국방기술기획서 · 핵심기술 과제결정</dd></div></dl><details class="disclosure"><summary>세부 제언과 근거</summary><p>Escort 재머용 지능형 재밍발생·송신 기술과 STAR 기술의 착수 시기를 더 미루지 않고 확정하거나 앞당깁니다. 체계 소요 결정 전에 고출력 송신·지능형 재밍·통합 M&amp;S를 성숙시키고, 위협 모의·HWIL 시험 기반도 함께 준비합니다.</p><p class="why">근거: 착수 표기 세 판 연속 변경(변경 사유 미확인), 미 DOT&amp;E 시험 인프라 권고 <span class="refs"><a class="ref off" href="#정-05" title="방위사업청(국방기술보호국), 국방기술진흥연구소 게시판 공개">정-05</a><a class="ref off" href="#정-08" title="방위사업청(국방기술보호국), 국방기술진흥연구소 게시판 공개">정-08</a><a class="ref off" href="#정-13" title="방위사업청(국방기술보호국), 국방기술진흥연구소 게시판 공개">정-13</a><a class="ref off" href="#해-46" title="미 국방부 운용시험평가국(DOT&amp;E)">해-46</a></span></p><p class="to">반영 대상: 국방기술기획서(2027판), 핵심기술 과제결정</p></details></article>
-  <article class="visual-card soj"><div class="wide-band wide-band--upper" aria-hidden="true"><img src="img/editorial/policy-budget-coordination.webp" alt="" loading="lazy" decoding="async"></div><span class="visual-badge">예산 연계</span><h3>단계별로 끊기지 않는 안정적 국방예산 지원</h3><dl class="visual-facts"><div><dt>착수 항목</dt><dd>사업 일정과 예산 순기 조율</dd></div><div><dt>검토 항목</dt><dd>중기계획에서 예산 경합 조정</dd></div><div><dt>반영 대상</dt><dd>국방중기계획 · 연도별 예산안</dd></div></dl><details class="disclosure"><summary>세부 제언과 근거</summary><p>선행연구·사업타당성조사·체계개발 착수 시점에 맞춰 예산이 편성되도록 단계별 일정과 예산 순기를 미리 맞춥니다. 같은 시기 대형 사업과의 예산 경합은 중기계획 단계에서 조정합니다.</p><p class="why">근거: SOJ 2024년 예산 미편성과 전력화 2032→2034 순연, 공군의 2년 연속 예산 건의 <span class="refs"><a class="ref off" href="#국-06" title="국회 국방위원회">국-06</a><a class="ref off" href="#국-07" title="국회">국-07</a><a class="ref off" href="#보-04" title="방위사업청">보-04</a><a class="ref off" href="#국-04" title="국회 국방위원회">국-04</a><a class="ref off" href="#국-08" title="국회 국방위원회">국-08</a></span></p><p class="to">반영 대상: 국방중기계획, 연도별 예산안, 차기 국방과학기술혁신 기본계획(2028~)</p></details></article>
-  <article class="visual-card soj"><div class="wide-band wide-band--lower" aria-hidden="true"><img src="img/editorial/policy-budget-coordination.webp" alt="" loading="lazy" decoding="async"></div><span class="visual-badge">기관 협조</span><h3>관계기관 협조체계와 하위전력체계 통합 운용 설계</h3><dl class="visual-facts"><div><dt>착수 항목</dt><dd>소요·일정·기술 준비 공동 점검</dd></div><div><dt>검토 항목</dt><dd>운용개념과 관리 책임 정리</dd></div><div><dt>반영 대상</dt><dd>합참 운용개념 · 방위사업청 사업관리</dd></div></dl><details class="disclosure"><summary>세부 제언과 근거</summary><p>합참·공군·방위사업청·국방과학연구소·국방기술진흥연구소가 소요 결정 전부터 일정과 기술 준비를 함께 점검하고, 소요 결정과 선행연구를 병행해 착수까지의 기간을 줄입니다. 신설 예정인 합참 전자기전 전담조직이 SOJ·EJ·자체보호와 제압무기·무인체계를 묶는 운용개념과 합동 스펙트럼 관리의 책임 주체가 되도록 설계합니다.</p><p class="why">근거: SOJ 장기소요(2017)~착수(2026.1) 약 9년, GAO의 EMS 책임 주체 지적, 합참 조직 신설 계획(보도), 복합 운용 사례 <span class="refs"><a class="ref off" href="#국-02" title="국회 국방위원회">국-02</a><a class="ref off" href="#보-08" title="방위사업청">보-08</a><a class="ref off" href="#해-10" title="미 회계감사원(GAO)">해-10</a><a class="ref" href="#언-62" title="파이낸셜뉴스(합참 국정감사 보도)">언-62</a><a class="ref" href="#연-01" title="Air &amp; Space Forces Magazine (James W. Canan)">연-01</a></span></p><p class="to">반영 대상: 합참 운용개념, 방위사업청 사업관리, 합참 전자기전 조직 설계</p></details></article>
+ <p class="lead">본인이 확정한 네 제언(11.8)은 그대로 두고, 1차 발표 교수님 코멘트(11.28)에 따라 검토한 북한 위협·해외 획득사례·일정 불확실성 결과를 각 제언에 <b>11.28 보완</b>으로 덧붙였습니다. 능력·일정·제도 수준으로 쓰며 특정 플랫폼·업체는 지정하지 않습니다. 각 제언은 05의 평가 기준(적시성·비용·기술위험·검증 가능성·제도적 타당성·사업 책임성)으로 점검합니다.</p>
+ <h3 class="sh">05의 검토 결과가 제언으로 이어지는 길</h3>
+ <div class="link5">
+  <div class="ev">
+   <div><b>위협 세 층</b>북한 방공 현대화·러시아 방공/재밍 장비 이전 징후(정부 평가), 연구용 시나리오 S1~S3</div>
+   <div><b>목표 정의 미확인</b>‘2030년대 중반’의 이정표(인도·초도작전능력·전체 확보)를 밝힌 공개자료 없음</div>
+   <div><b>해외 사례 교훈</b>EA-18G 동시진행 위험, Eurofighter EK 단계별 승인·범위 구분</div>
+   <div><b>제도·절차</b>진화적 획득 우선(훈령), 절차 기능 중복(국회예산정책처), SOJ 2024 예산 미편성</div>
+  </div>
+  <div class="ar" aria-hidden="true">→</div>
+  <div class="rc">
+   <div><b>1 · 소요 검토와 경로 비교</b>+ 위협 수준별 소요 근거, 목표 이정표 정의<br><small>반영: 합참 소요기획 · 선행연구</small></div>
+   <div><b>2 · 핵심기술 조기 착수</b>+ 블록별 최소 능력, 시험평가 조기 참여<br><small>반영: 국방기술기획서 2027판</small></div>
+   <div><b>3 · 안정적 예산 지원</b>+ 절차 병행 시범 적용, 착수 연도 예산 보장<br><small>반영: 국방중기계획 · 연도별 예산</small></div>
+   <div><b>4 · 관계기관 협조·통합 운용</b>+ 위협 관찰 지표와 사업 이정표 연례 점검<br><small>반영: 합참 전자기전 조직(2027 신설 계획)</small></div>
+  </div>
  </div>
+ <div class="recs visual-grid policy-grid">
+  <article class="visual-card soj"><div class="wide-band wide-band--upper" aria-hidden="true"><img src="img/editorial/policy-review-technology.webp" alt="" loading="lazy" decoding="async"></div><span class="visual-badge">소요 검토</span><h3>호위 전자공격 능력의 소요 검토 착수와 확보 경로 비교</h3><dl class="visual-facts"><div><dt>착수 항목</dt><dd>필요 능력 정의</dd></div><div><dt>검토 항목</dt><dd>확보 경로 비교</dd></div><div><dt>반영 대상</dt><dd>합참 소요기획 · 선행연구</dd></div></dl><details class="disclosure"><summary>세부 제언과 근거</summary><p>원거리 지원·자체보호와 구분되는 '위협권 안 호위 전자공격' 능력을 공식 소요 검토 대상으로 올리고, 능력 공백 기간과 연합자산 가용성을 함께 분석합니다. 국내개발(포드형·전용기)·해외구매·무인기 탑재 보완·연합자산 유지를 비용·일정·전자전 DB 갱신 주체·연합 운용성 기준으로 비교하는 선행연구를 병행합니다.</p><p class="why">근거: EA-18G 저밀도·고수요 관리, 연합자산 의존 평가, 호주·독일 사례 <span class="refs"><a class="ref off" href="#해-02" title="미 회계감사원(GAO) GAO-06-446">해-02</a><a class="ref" href="#연-06" title="한국국방연구원, 국방논단 제1888호">연-06</a><a class="ref off" href="#해-11" title="호주 감사원(ANAO) Report No.19 2020–21">해-11</a><a class="ref" href="#해-40" title="Sicherheit &amp; Verteidigung(독일 전문지)">해-40</a></span></p><p class="rec-add"><span class="lb">11.28 보완</span>소요 근거의 위협 평가는 확인된 사실·변화 징후(정부 평가)·미래 시나리오로 나눠 쓰고, 북한의 방공 현대화와 러시아의 방공체계·재밍 장비 이전 징후를 정기적으로 갱신합니다. 위협 증가만으로 전용 EJ의 타당성을 단정하지 않고, SOJ·자체보호·연합자산으로 채워지지 않는 구간을 따로 보입니다. 또 ‘2030년대 중반’이 최초 인도·초도작전능력·전체 확보 중 무엇인지 먼저 정의하고, 그 이정표를 기준으로 확보 경로를 비교합니다. <span class="refs"><a class="ref" href="#언-72" title="연합뉴스(국방부 국회 국방위 업무보고)">언-72</a><a class="ref" href="#언-73" title="연합뉴스">언-73</a><a class="ref off" href="#해-105" title="다국적제재모니터링팀(MSMT, 한국 등 11개국) 1차 보고서 MSMT/2025/1">해-105</a><a class="ref off" href="#정-15" title="국방부(훈령 제3184호)">정-15</a></span></p><p class="to">반영 대상: 합참 소요기획, 선행연구·사업타당성조사</p></details></article>
+  <article class="visual-card soj"><div class="wide-band wide-band--lower" aria-hidden="true"><img src="img/editorial/policy-review-technology.webp" alt="" loading="lazy" decoding="async"></div><span class="visual-badge">기술·시험</span><h3>호위 재밍 핵심기술 과제의 조기 착수</h3><dl class="visual-facts"><div><dt>착수 항목</dt><dd>과제 착수 시점 확정</dd></div><div><dt>검토 항목</dt><dd>시험평가 기반 준비</dd></div><div><dt>반영 대상</dt><dd>국방기술기획서 · 핵심기술 과제결정</dd></div></dl><details class="disclosure"><summary>세부 제언과 근거</summary><p>Escort 재머용 지능형 재밍발생·송신 기술과 STAR 기술의 착수 시기를 더 미루지 않고 확정하거나 앞당깁니다. 체계 소요 결정 전에 고출력 송신·지능형 재밍·통합 M&amp;S를 성숙시키고, 위협 모의·HWIL 시험 기반도 함께 준비합니다.</p><p class="why">근거: 착수 표기 세 판 연속 변경(변경 사유 미확인), 미 DOT&amp;E 시험 인프라 권고 <span class="refs"><a class="ref off" href="#정-05" title="방위사업청(국방기술보호국), 국방기술진흥연구소 게시판 공개">정-05</a><a class="ref off" href="#정-08" title="방위사업청(국방기술보호국), 국방기술진흥연구소 게시판 공개">정-08</a><a class="ref off" href="#정-13" title="방위사업청(국방기술보호국), 국방기술진흥연구소 게시판 공개">정-13</a><a class="ref off" href="#해-46" title="미 국방부 운용시험평가국(DOT&amp;E)">해-46</a></span></p><p class="rec-add"><span class="lb">11.28 보완</span>진화적 획득전략 우선 원칙(훈령 제14조⑨)에 따라 1단계 최소 능력과 후속 블록의 확장 능력을 나누고, 성숙도가 낮은 기술은 후속 블록으로 돌립니다. 독일 EK가 1단계(SEAD)와 2단계(호위 재밍)를 나눈 것처럼 단계별로 확보하는 능력을 분명히 하고, 미성숙 기술로 착수할 때의 비용 증가(GAO: 연구개발비 평균 34.9% 증가) 위험을 시험평가 조기 참여로 관리합니다. <span class="refs"><a class="ref off" href="#정-15" title="국방부(훈령 제3184호)">정-15</a><a class="ref off" href="#해-101" title="독일 연방국방부(BMVg)">해-101</a><a class="ref off" href="#해-02" title="미 회계감사원(GAO) GAO-06-446">해-02</a><a class="ref off" href="#해-111" title="미 회계감사원(GAO) GAO-26-107009">해-111</a></span></p><p class="to">반영 대상: 국방기술기획서(2027판), 핵심기술 과제결정</p></details></article>
+  <article class="visual-card soj"><div class="wide-band wide-band--upper" aria-hidden="true"><img src="img/editorial/policy-budget-coordination.webp" alt="" loading="lazy" decoding="async"></div><span class="visual-badge">예산 연계</span><h3>단계별로 끊기지 않는 안정적 국방예산 지원</h3><dl class="visual-facts"><div><dt>착수 항목</dt><dd>사업 일정과 예산 순기 조율</dd></div><div><dt>검토 항목</dt><dd>중기계획에서 예산 경합 조정</dd></div><div><dt>반영 대상</dt><dd>국방중기계획 · 연도별 예산안</dd></div></dl><details class="disclosure"><summary>세부 제언과 근거</summary><p>선행연구·사업타당성조사·체계개발 착수 시점에 맞춰 예산이 편성되도록 단계별 일정과 예산 순기를 미리 맞춥니다. 같은 시기 대형 사업과의 예산 경합은 중기계획 단계에서 조정합니다.</p><p class="why">근거: SOJ 2024년 예산 미편성과 전력화 2032→2034 순연, 공군의 2년 연속 예산 건의 <span class="refs"><a class="ref off" href="#국-06" title="국회 국방위원회">국-06</a><a class="ref off" href="#국-07" title="국회">국-07</a><a class="ref off" href="#보-04" title="방위사업청">보-04</a><a class="ref off" href="#국-04" title="국회 국방위원회">국-04</a><a class="ref off" href="#국-08" title="국회 국방위원회">국-08</a></span></p><p class="rec-add"><span class="lb">11.28 보완</span>국회예산정책처가 지적한 사업타당성조사와 소요결정·소요검증·선행연구의 기능 중복을 줄이도록, 검토 항목 표준화와 일부 절차 병행을 EJ 검토 단계부터 적용합니다. 필수 검증을 생략하자는 것이 아니라, 착수 연도 예산이 절차 일정 불일치로 빠지지 않게 하자는 것입니다. <span class="refs"><a class="ref off" href="#국-12" title="국회예산정책처">국-12</a><a class="ref off" href="#국-06" title="국회 국방위원회">국-06</a></span></p><p class="to">반영 대상: 국방중기계획, 연도별 예산안, 차기 국방과학기술혁신 기본계획(2028~)</p></details></article>
+  <article class="visual-card soj"><div class="wide-band wide-band--lower" aria-hidden="true"><img src="img/editorial/policy-budget-coordination.webp" alt="" loading="lazy" decoding="async"></div><span class="visual-badge">기관 협조</span><h3>관계기관 협조체계와 하위전력체계 통합 운용 설계</h3><dl class="visual-facts"><div><dt>착수 항목</dt><dd>소요·일정·기술 준비 공동 점검</dd></div><div><dt>검토 항목</dt><dd>운용개념과 관리 책임 정리</dd></div><div><dt>반영 대상</dt><dd>합참 운용개념 · 방위사업청 사업관리</dd></div></dl><details class="disclosure"><summary>세부 제언과 근거</summary><p>합참·공군·방위사업청·국방과학연구소·국방기술진흥연구소가 소요 결정 전부터 일정과 기술 준비를 함께 점검하고, 소요 결정과 선행연구를 병행해 착수까지의 기간을 줄입니다. 신설 예정인 합참 전자기전 전담조직이 SOJ·EJ·자체보호와 제압무기·무인체계를 묶는 운용개념과 합동 스펙트럼 관리의 책임 주체가 되도록 설계합니다.</p><p class="why">근거: SOJ 장기소요(2017)~착수(2026.1) 약 9년, GAO의 EMS 책임 주체 지적, 합참 조직 신설 계획(보도), 복합 운용 사례 <span class="refs"><a class="ref off" href="#국-02" title="국회 국방위원회">국-02</a><a class="ref off" href="#보-08" title="방위사업청">보-08</a><a class="ref off" href="#해-10" title="미 회계감사원(GAO)">해-10</a><a class="ref" href="#언-62" title="파이낸셜뉴스(합참 국정감사 보도)">언-62</a><a class="ref" href="#연-01" title="Air &amp; Space Forces Magazine (James W. Canan)">연-01</a></span></p><p class="rec-add"><span class="lb">11.28 보완</span>합참 전자기전 조직이 위협 관찰 지표(북한 방공·전자기전 변화, S1~S3)와 사업 이정표를 해마다 함께 점검하고, 위협 변화가 빠를 때(S2·S3) 요구조건과 일정을 조정하는 책임 주체가 되도록 합니다. AI 기반 재밍처럼 획득 대상이 되는 AI는 데이터 신뢰성·시험평가·인증 책임을 사업관리 항목에 포함합니다. <span class="refs"><a class="ref" href="#언-61" title="파이낸셜뉴스">언-61</a><a class="ref" href="#해-108" title="Saab(제조사 공시)">해-108</a><a class="ref off" href="#해-112" title="미 회계감사원(GAO) GAO-26-109135">해-112</a></span></p><p class="to">반영 대상: 합참 운용개념, 방위사업청 사업관리, 합참 전자기전 조직 설계</p></details></article>
+ </div>
+ <h3 class="sh">점검 일정 — 언제 무엇을 확인하나 <span class="tag">연구용</span></h3>
+ <div class="rmap">
+  <div class="col"><h4>2026.12–2027<b>착수 표기 확정</b></h4><div class="it" style="--c:var(--ej)"><em>2</em>국방기술기획서 2027판의 Escort 재머·STAR 착수 표기</div><div class="it" style="--c:var(--soj)"><em>3</em>SOJ 2027 예산 국회 의결(정부안 1,538.27억원)</div></div>
+  <div class="col"><h4>2027<b>책임 주체 마련</b></h4><div class="it" style="--c:var(--spj)"><em>4</em>합참 전자기전 전담조직 신설(계획, 보도)</div><div class="it" style="--c:var(--crit)"><em>1</em>위협 관찰 지표 첫 점검(확인된 사실·변화 징후 갱신)</div></div>
+  <div class="col"><h4>2027–2028<b>소요 판단</b></h4><div class="it" style="--c:var(--crit)"><em>1</em>목표 이정표 정의, 공식 소요 검토·선행연구</div><div class="it" style="--c:var(--soj)"><em>3</em>국방중기계획 반영 여부</div></div>
+  <div class="col"><h4>2029 전후<b>착수 여부</b></h4><div class="it" style="--c:var(--ej)"><em>2</em>체계개발 착수(가설 A 기준) — 늦어지면 가설 B(2037~38)</div><div class="it" style="--c:var(--muted)"><em>·</em>시나리오 A·B·C 중 어느 쪽인지 판단</div></div>
+ </div>
+ <p class="note">숫자는 해당 제언 번호입니다. 2029 전후 착수는 05의 연구용 가설 A(2035 기준연도 역산)에서 나온 값이며 결론이 아닙니다. 공식 일정이 아닙니다.</p>
  <p class="note">카드 이미지 · AI 생성 개념 삽화</p>
  <p class="note">한계: 공군의 2030년대 중반 목표는 국감 보도로만 확인했습니다. EA-18G 근거는 미국·호주 공식 자료와 보도이며, 한반도 위협환경에서의 효과를 정량화한 공개 분석은 없습니다.</p>
  <p class="note">네 카드의 항공기는 KF-21 복좌 기본형을 참고한 한국 EJ 구상 형상입니다.</p>
+</section>
+
+<section id="s-concl" class="sec">
+ <header class="section-art section-art--upper">
+  <div class="section-art-image" aria-hidden="true"><img src="img/editorial/ten-year-overview.webp" alt="" loading="lazy" decoding="async"></div>
+  <div class="section-art-copy"><span class="section-art-label">결론</span><h2>결론 — 근접 호위 능력의 적기 확보 조건</h2><p>연구 질문에 대한 답 · 지난 10년 · 다음 10년 · 첫 확인 시점 · 한계</p></div>
+  <span class="section-art-credit">AI 생성 개념 삽화</span>
+ </header>
+ <div class="concl-answer">
+  <span class="k">연구 질문에 대한 답</span>
+  <p>공개자료로 볼 때, 근접 호위(EJ) 능력의 적기 확보는 사업기간 단축만으로 이뤄지지 않습니다. 목표의 정의, 소요 근거, 기술성숙도, 예산 순기, 검증 체계가 함께 맞물려야 합니다.</p>
+ </div>
+ <div class="concl-grid">
+  <article style="--c:var(--soj)"><span>지난 10년</span><h3>세 하위전력체계는 서로 다른 속도로 움직였다</h3><p>SOJ는 장기소요(2017)에서 체계개발 착수(2026.1)까지 약 9년이 걸렸고, 2020년 소요검증 미통과와 2024년 예산 미편성이 일정을 좌우했습니다. 자체보호는 국산화(KF-21)와 해외 교체(F-15K)가 함께 진행됐습니다. EJ는 논의가 이어졌지만 공식 소요·사업 결정은 공개자료에서 확인되지 않습니다. <span class="refs"><a class="ref off" href="#보-08" title="방위사업청">보-08</a><a class="ref" href="#언-17" title="비즈한국">언-17</a><a class="ref off" href="#국-06" title="국회 국방위원회">국-06</a></span></p></article>
+  <article style="--c:var(--crit)"><span>위협과 작전 환경</span><h3>위협 증가는 근거이지 증명이 아니다</h3><p>최근 전쟁은 방공망이 남은 환경에서 전자전 통합 운용의 중요성을 보여 줬고, 북한은 방공 현대화를 이어 가며 러시아로부터 방공체계·재밍 장비를 받은 것으로 평가됩니다. 다만 이것이 전용 EJ의 획득 타당성을 직접 증명하지는 않으며, 확인 수준을 나눠 소요 근거로 써야 합니다. <span class="refs"><a class="ref" href="#언-72" title="연합뉴스(국방부 국회 국방위 업무보고)">언-72</a><a class="ref off" href="#해-105" title="다국적제재모니터링팀(MSMT, 한국 등 11개국) 1차 보고서 MSMT/2025/1">해-105</a><a class="ref off" href="#해-63" title="미 중부사령부(CENTCOM)·미 국방부(media.defense.gov)">해-63</a></span></p></article>
+  <article style="--c:var(--ej)"><span>다음 10년</span><h3>‘2030년대 중반’을 맞추려면 2027~28년이 분기점</h3><p>‘2030년대 중반’을 2035년 연구 기준연도로 놓고 역산하면 2027~28년 소요 판단과 2029년 전후 착수가 필요합니다(연구용 가설). 지금의 기술과제 착수 표기대로라면 2037~38년이 됩니다. 미국 주요 사업도 초기 능력까지 평균 12년 이상이 걸린다는 점을 함께 봅니다. <span class="refs"><a class="ref off" href="#정-13" title="방위사업청(국방기술보호국), 국방기술진흥연구소 게시판 공개">정-13</a><a class="ref off" href="#해-71" title="미 회계감사원(GAO)">해-71</a></span></p></article>
+ </div>
+ <h3 class="sh">제언과 첫 확인 시점</h3>
+ <p>본인 확정 네 제언(소요 검토·핵심기술·예산·관계기관 협조)에 11.28 보완(위협 수준별 소요 근거, 블록 획득, 절차 병행, 위협 지표 연례 점검)을 더했습니다. 결론이 맞는지 가장 먼저 확인할 수 있는 지표는 다음 세 가지입니다.</p>
+ <ul class="concl-check">
+  <li><b>2026.12–2027</b>국방기술기획서 2027판의 Escort 재머·STAR 과제 착수 표기 <span class="refs"><a class="ref off" href="#정-13" title="방위사업청(국방기술보호국), 국방기술진흥연구소 게시판 공개">정-13</a></span></li>
+  <li><b>2026.12</b>SOJ 2027 예산 국회 의결(정부안 1,538.27억원) <span class="refs"><a class="ref off" href="#정-04" title="방위사업청">정-04</a></span></li>
+  <li><b>2027</b>합참 전자기전 전담조직 신설과 그 역할 범위(보도) <span class="refs"><a class="ref" href="#언-61" title="파이낸셜뉴스">언-61</a></span></li>
+ </ul>
+ <p class="note">한계와 후속 과제: 공개자료만 사용해 작전 효과의 정량 분석과 위협 성능은 다루지 않았습니다. 공군의 2030년대 중반 목표는 국감 회의록 공개 후 원문과 대조하고, 일정 가설은 새 공식 자료가 나오면 다시 판단합니다. 특정 플랫폼·업체는 지정하지 않았습니다.</p>
 </section>
 
 <section id="s-method" class="sec">
