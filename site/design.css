@@ -1600,3 +1600,30 @@ dialog.ops-depth { width: min(820px,calc(100vw - 24px)); max-height: calc(100dvh
   .source-overview .source-numbers { grid-template-columns: repeat(2,minmax(0,1fr)); }
   .source-chart-row { grid-template-columns: minmax(6em,7em) minmax(0,1fr) 2.8em; gap: 6px; }
 }
+
+#ej-goal-evidence, #ej-case-comparison { scroll-margin-block-start: 76px; }
+.goal-evidence { padding: clamp(13px,2vw,22px); border: 1px solid var(--line); border-radius: 12px; background: var(--surface); }
+.goal-evidence h3 { margin: 0 0 12px; }
+.goal-evidence-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 10px; }
+.goal-evidence-grid article {
+  --goal-color: var(--soj); --goal-tint: var(--soj-soft);
+  padding: 12px 13px;
+  min-width: 0;
+  border: 1px solid var(--line);
+  border-block-start: 4px solid var(--goal-color);
+  border-radius: 8px;
+  background: var(--goal-tint);
+}
+.goal-evidence-grid .goal-assumed { --goal-color: var(--spj); --goal-tint: var(--spj-soft); border-block-start-style: dashed; }
+.goal-evidence-grid .goal-open { --goal-color: var(--ej); --goal-tint: var(--ej-soft); border-block-start-style: double; }
+.goal-type { display: inline-block; font-size: .88rem; font-weight: 800; color: var(--goal-color); }
+.goal-evidence-grid h4 { margin: 3px 0 7px; font-size: clamp(1.12rem,2.1vw,1.48rem); }
+.goal-evidence-grid p { margin: 0; font-size: .9rem; }
+.goal-evidence-grid .refs { margin-top: 5px; }
+.goal-open ul { display: flex; flex-wrap: wrap; gap: 5px; list-style: none; margin: 0 0 7px; padding: 0; }
+.goal-open li { padding: 2px 6px; border: 1px solid var(--line); border-radius: 5px; background: var(--surface); font-size: .83rem; }
+
+#s-timely .case-label { display: flex; align-items: baseline; flex-wrap: wrap; gap: 4px; font-size: .84rem; }
+#s-timely .case-label b { padding: 2px 6px; border-radius: 4px; background: var(--soj-soft); }
+#s-timely .case-label.planned b { background: var(--ej-soft); border: 1px dashed currentColor; }
+@media (max-width: 680px) { .goal-evidence-grid { grid-template-columns: minmax(0,1fr); } }
