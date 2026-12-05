@@ -1548,6 +1548,7 @@ dialog.ops-depth { width: min(820px,calc(100vw - 24px)); max-height: calc(100dvh
 .comparison-pictogram--ea18g { --pictogram: url("img/pictograms/ea18g.svg"); }
 .comparison-pictogram--eurofighter-ek { --pictogram: url("img/pictograms/eurofighter-ek.svg"); }
 .comparison-pictogram--j16d { --pictogram: url("img/pictograms/j16d.svg"); }
+.comparison-pictogram--uav { --pictogram: url("img/pictograms/uav.svg"); }
 .comparison-next {
   margin-top: 9px;
   padding: 10px 11px;
