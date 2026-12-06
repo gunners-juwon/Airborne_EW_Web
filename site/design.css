@@ -1628,3 +1628,7 @@ dialog.ops-depth { width: min(820px,calc(100vw - 24px)); max-height: calc(100dvh
 #s-timely .case-label b { padding: 2px 6px; border-radius: 4px; background: var(--soj-soft); }
 #s-timely .case-label.planned b { background: var(--ej-soft); border: 1px dashed currentColor; }
 @media (max-width: 680px) { .goal-evidence-grid { grid-template-columns: minmax(0,1fr); } }
+
+/* 다크 모드: 밝아진 강조색 위의 흰 글자를 어두운 글자로 */
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .ops-finding-meta span,:root:not([data-theme="light"]) .mp-pop .tp,:root:not([data-theme="light"]) .acq-legend .tp,:root:not([data-theme="light"]) .acq-legend b.n{color:#12171c}}
+:root[data-theme="dark"] .ops-finding-meta span,:root[data-theme="dark"] .mp-pop .tp,:root[data-theme="dark"] .acq-legend .tp,:root[data-theme="dark"] .acq-legend b.n{color:#12171c}
