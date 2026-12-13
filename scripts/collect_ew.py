@@ -9,7 +9,7 @@
 
 사용: python3 scripts/collect_ew.py [--days 3] [--offline 샘플폴더]
 """
-import argparse, email.utils, hashlib, html, json, os, re, sys, urllib.parse, urllib.request
+import argparse, time, email.utils, hashlib, html, json, os, re, sys, urllib.parse, urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 
@@ -173,7 +173,7 @@ def make_item(cfg, raw, src_name, kind, lang):
     gov_hosts = ("korea.kr", "af.mil", "navy.mil", "defense.gov", "army.mil", "gov.uk", "mod.go.jp", "dapa.go.kr", "mnd.go.kr", "defence.gov.au", "nato.int", "bundeswehr.de")
     if kind != "gov" and any(h in host for h in gov_hosts):
         kind = "gov"
-    if kind != "gov" and re.search(r"(국방부|방위사업청|합동참모본부|U\.S\. Air Force|Department of Defense|Ministry of Defen[cs]e)$", src):
+    if kind != "gov" and re.search(r"(정책브리핑|국방부|방위사업청|합동참모본부|U\.S\. Air Force|Department of Defense|Ministry of Defen[cs]e)$", src):
         kind = "gov"
     d = raw["date"] or datetime.now(KST)
     nid = hashlib.sha1(norm_title(title).encode()).hexdigest()[:12]
@@ -189,7 +189,7 @@ def collect(cfg, days, offline=None):
     status, items = [], []
     since = datetime.now(KST) - timedelta(days=days)
     jobs = [(s["id"], s["name"], s["url"], s["kind"], s["lang"]) for s in cfg["rss"]]
-    jobs += [(f"gnews-{i:02d}", "Google 뉴스 검색", gnews_url(g["q"], g["lang"], days), "media", g["lang"]) for i, g in enumerate(cfg["gnews"])]
+    jobs += [(f"gnews-{i:02d}", "Google 뉴스 검색", gnews_url(g["q"], g["lang"], days), g.get("kind", "media"), g["lang"]) for i, g in enumerate(cfg["gnews"])]
     for sid, name, url, kind, lang in jobs:
         st = {"id": sid, "name": name, "ok": False, "n": 0, "kept": 0}
         try:
@@ -199,7 +199,11 @@ def collect(cfg, days, offline=None):
                     continue
                 raw = open(p, "rb").read()
             else:
+                if sid.startswith("gnews-"):
+                    time.sleep(2)  # 검색 RSS 연속 요청 제한(429) 완화
                 raw = fetch(url)
+                if b"<html" in raw[:300].lower() and sid.startswith("gnews-"):
+                    raise ValueError("HTML 응답")
             feed = parse_feed(raw)
             st.update(ok=True, n=len(feed))
             for r in feed:
@@ -215,16 +219,30 @@ def collect(cfg, days, offline=None):
     return items, status
 
 
+def reclass(cfg, lst):
+    """설정이 바뀌면 저장된 항목의 분류를 다시 매기고, 제외어에 걸리면 뺀다."""
+    out = []
+    for x in lst:
+        text = f"{x['title']} {x.get('excerpt', '')}"
+        if hits(text, cfg["exclude_terms"]):
+            continue
+        r = classify(cfg, x["title"], x.get("excerpt", ""))
+        if r:
+            x.update(cat=r["cat"], region=r["region"], keys=r["keys"])
+        out.append(x)
+    return out
+
+
 def merge(cfg, new):
     os.makedirs(OUT, exist_ok=True)
-    by_month = {}
+    by_month = {f[:7]: [] for f in os.listdir(OUT) if re.match(r"\d{4}-\d{2}\.json$", f)}  # 기존 월도 재분류
     for it in new:
         by_month.setdefault(it["date"][:7], []).append(it)
     added = 0
     for m, lst in by_month.items():
         p = os.path.join(OUT, f"{m}.json")
         cur = load(p, {"month": m, "items": []})
-        seen = {x["id"]: x for x in cur["items"]}
+        seen = {x["id"]: x for x in reclass(cfg, cur["items"])}
         for it in lst:
             if it["id"] in seen:
                 old = seen[it["id"]]

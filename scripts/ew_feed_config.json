@@ -1,55 +1,544 @@
 {
-  "note": "공중 전자전 동향 자동 수집 설정. 키워드 분류만 사용(AI 요약 없음). 공중 전자전과 EMSO 중 공중체계 관련 항목만 남긴다. 수집 결과는 '미검증'이며 원문 확인 후 아카이브로 옮긴다.",
+  "note": "공중 전자전 동향 자동 수집 설정. 키워드 분류만 사용(AI 요약 없음). 공중 전자전과 EMSO 중 공중체계 관련 항목만 남긴다. 수집 결과는 '미검증'이며 원문 확인 후 아카이브로 옮긴다. 정책브리핑 RSS는 2026.7.1 서비스 중단으로 Google 뉴스 site: 검색으로 대체.",
   "keep_days": 180,
   "max_items": 800,
   "rss": [
-    {"id": "korea-mnd", "name": "국방부 보도자료(정책브리핑)", "url": "https://www.korea.kr/rss/dept_mnd.xml", "kind": "gov", "lang": "ko"},
-    {"id": "korea-dapa", "name": "방위사업청 보도자료(정책브리핑)", "url": "https://www.korea.kr/rss/dept_dapa.xml", "kind": "gov", "lang": "ko"},
-    {"id": "af-mil", "name": "U.S. Air Force News", "url": "https://www.af.mil/DesktopModules/ArticleCS/RSS.ashx?ContentType=1&Site=1&max=20", "kind": "gov", "lang": "en"},
-    {"id": "defensenews", "name": "Defense News", "url": "https://www.defensenews.com/arc/outboundfeeds/rss/?outputType=xml", "kind": "media", "lang": "en"},
-    {"id": "breakingdefense", "name": "Breaking Defense", "url": "https://breakingdefense.com/feed/", "kind": "media", "lang": "en"},
-    {"id": "twz", "name": "The War Zone", "url": "https://www.twz.com/feed", "kind": "media", "lang": "en"},
-    {"id": "airandspace", "name": "Air & Space Forces Magazine", "url": "https://www.airandspaceforces.com/feed/", "kind": "media", "lang": "en"},
-    {"id": "defenseone", "name": "Defense One", "url": "https://www.defenseone.com/rss/all/", "kind": "media", "lang": "en"},
-    {"id": "ukdj", "name": "UK Defence Journal", "url": "https://ukdefencejournal.org.uk/feed/", "kind": "media", "lang": "en"},
-    {"id": "defensepost", "name": "The Defense Post", "url": "https://thedefensepost.com/feed/", "kind": "media", "lang": "en"},
-    {"id": "aviationist", "name": "The Aviationist", "url": "https://theaviationist.com/feed/", "kind": "media", "lang": "en"}
+    {
+      "id": "af-mil",
+      "name": "U.S. Air Force News",
+      "url": "https://www.af.mil/DesktopModules/ArticleCS/RSS.ashx?ContentType=1&Site=1&max=20",
+      "kind": "gov",
+      "lang": "en"
+    },
+    {
+      "id": "defensenews",
+      "name": "Defense News",
+      "url": "https://www.defensenews.com/arc/outboundfeeds/rss/?outputType=xml",
+      "kind": "media",
+      "lang": "en"
+    },
+    {
+      "id": "breakingdefense",
+      "name": "Breaking Defense",
+      "url": "https://breakingdefense.com/feed/",
+      "kind": "media",
+      "lang": "en"
+    },
+    {
+      "id": "twz",
+      "name": "The War Zone",
+      "url": "https://www.twz.com/feed",
+      "kind": "media",
+      "lang": "en"
+    },
+    {
+      "id": "airandspace",
+      "name": "Air & Space Forces Magazine",
+      "url": "https://www.airandspaceforces.com/feed/",
+      "kind": "media",
+      "lang": "en"
+    },
+    {
+      "id": "defenseone",
+      "name": "Defense One",
+      "url": "https://www.defenseone.com/rss/all/",
+      "kind": "media",
+      "lang": "en"
+    },
+    {
+      "id": "ukdj",
+      "name": "UK Defence Journal",
+      "url": "https://ukdefencejournal.org.uk/feed/",
+      "kind": "media",
+      "lang": "en"
+    },
+    {
+      "id": "defensepost",
+      "name": "The Defense Post",
+      "url": "https://thedefensepost.com/feed/",
+      "kind": "media",
+      "lang": "en"
+    },
+    {
+      "id": "aviationist",
+      "name": "The Aviationist",
+      "url": "https://theaviationist.com/feed/",
+      "kind": "media",
+      "lang": "en"
+    }
   ],
   "gnews": [
-    {"q": "\"electronic warfare\" aircraft", "lang": "en"},
-    {"q": "\"airborne electronic attack\" OR \"escort jammer\" OR \"stand-off jammer\"", "lang": "en"},
-    {"q": "EA-18G Growler OR \"Next Generation Jammer\"", "lang": "en"},
-    {"q": "EA-37B \"Compass Call\"", "lang": "en"},
-    {"q": "\"Eurofighter EK\" OR \"Tornado ECR\" OR \"Arexis\"", "lang": "en"},
-    {"q": "EPAWSS OR \"ALQ-250\" OR \"ASQ-239\"", "lang": "en"},
-    {"q": "J-16D OR \"electronic warfare\" PLA aircraft", "lang": "en"},
-    {"q": "\"stand-in jamming\" OR \"electronic attack\" drone air force", "lang": "en"},
-    {"q": "\"electromagnetic spectrum\" \"air force\"", "lang": "en"},
-    {"q": "\"EC-2\" electronic warfare Japan OR \"Growler\" Australia", "lang": "en"},
-    {"q": "전자전기", "lang": "ko"},
-    {"q": "공군 전자전 OR 전자기전 항공", "lang": "ko"},
-    {"q": "원거리 지원 전자전기 OR 근접 호위 전자전기 OR 호위 재밍", "lang": "ko"},
-    {"q": "EPAWSS OR F-15K 전자전 OR KF-21 전자전", "lang": "ko"},
-    {"q": "그라울러 OR EA-18G OR 전자공격기", "lang": "ko"}
+    {
+      "q": "\"electronic warfare\" aircraft",
+      "lang": "en"
+    },
+    {
+      "q": "\"airborne electronic attack\" OR \"escort jammer\" OR \"stand-off jammer\"",
+      "lang": "en"
+    },
+    {
+      "q": "EA-18G Growler OR \"Next Generation Jammer\"",
+      "lang": "en"
+    },
+    {
+      "q": "EA-37B \"Compass Call\"",
+      "lang": "en"
+    },
+    {
+      "q": "\"Eurofighter EK\" OR \"Tornado ECR\" OR \"Arexis\"",
+      "lang": "en"
+    },
+    {
+      "q": "EPAWSS OR \"ALQ-250\" OR \"ASQ-239\"",
+      "lang": "en"
+    },
+    {
+      "q": "J-16D OR \"electronic warfare\" PLA aircraft",
+      "lang": "en"
+    },
+    {
+      "q": "\"stand-in jamming\" OR \"electronic attack\" drone air force",
+      "lang": "en"
+    },
+    {
+      "q": "\"electromagnetic spectrum\" \"air force\"",
+      "lang": "en"
+    },
+    {
+      "q": "\"EC-2\" electronic warfare Japan OR \"Growler\" Australia",
+      "lang": "en"
+    },
+    {
+      "q": "전자전기",
+      "lang": "ko"
+    },
+    {
+      "q": "공군 전자전 OR 전자기전 항공",
+      "lang": "ko"
+    },
+    {
+      "q": "원거리 지원 전자전기 OR 근접 호위 전자전기 OR 호위 재밍",
+      "lang": "ko"
+    },
+    {
+      "q": "EPAWSS OR F-15K 전자전 OR KF-21 전자전",
+      "lang": "ko"
+    },
+    {
+      "q": "그라울러 OR EA-18G OR 전자공격기",
+      "lang": "ko"
+    },
+    {
+      "q": "site:korea.kr 전자전 OR 전자기전 OR 전자전기 OR 공군",
+      "lang": "ko",
+      "kind": "gov"
+    },
+    {
+      "q": "site:dapa.go.kr OR site:mnd.go.kr 전자전 OR 전자전기 OR 전자기전",
+      "lang": "ko",
+      "kind": "gov"
+    },
+    {
+      "q": "KF-21 전자전기 OR KF-21EJ OR \"KF-21 escort jammer\"",
+      "lang": "ko"
+    }
   ],
-  "ew_terms": ["electronic warfare", "electronic attack", "electronic support", "electronic protection", "electronic-warfare", "jamming", "jammer", "jammers", "jam ", "spectrum", "electromagnetic", "SEAD", "DEAD", "radar warning", "countermeasure", "countermeasures", "decoy", "chaff", "flare", "DIRCM", "ELINT", "SIGINT", "EW ", "EW,", "EW.", "EMSO", "EMS ", "전자전", "전자기", "재밍", "재머", "전파방해", "방해", "레이더 경보", "대응장비", "기만", "전자공격", "신호정보", "대레이더"],
-  "air_terms": ["aircraft", "air force", "airforce", "fighter", "jet", "bomber", "helicopter", "drone", "UAV", "UAS", "unmanned aircraft", "CCA", "airborne", "aviation", "squadron", "wing", "pod", "F-35", "F-16", "F-15", "F/A-18", "Typhoon", "Eurofighter", "Rafale", "Gripen", "Su-", "J-1", "J-2", "공군", "전투기", "항공기", "항공", "헬기", "무인기", "드론", "편대", "비행", "KF-21", "KF-16", "F-15K", "F-35A", "전자전기", "포드"],
-  "strong_terms": ["EA-18G", "Growler", "EA-37B", "Compass Call", "EC-37B", "Eurofighter EK", "Tornado ECR", "EPAWSS", "ALQ-250", "ALQ-249", "Next Generation Jammer", "NGJ", "ASQ-239", "J-16D", "J-15D", "EC-2", "Arexis", "escort jammer", "stand-off jammer", "stand-in jammer", "airborne electronic attack", "AARGM", "Miniature Air Launched Decoy", "MALD", "전자전기", "전자공격기", "그라울러", "자체보호 전자전", "통합전자전체계", "원거리 지원 전자전", "근접 호위", "호위 재밍"],
-  "exclude_terms": ["수사", "압수수색", "뇌물", "기소", "제재", "bribery", "indictment", "sanction", "lawsuit", "stock", "shares", "주가", "Formula 1", "smartphone", "spectrum auction", "주파수 경매"],
+  "ew_terms": [
+    "electronic warfare",
+    "electronic attack",
+    "electronic support",
+    "electronic protection",
+    "electronic-warfare",
+    "jamming",
+    "jammer",
+    "jammers",
+    "jam ",
+    "spectrum",
+    "electromagnetic",
+    "SEAD",
+    "DEAD",
+    "radar warning",
+    "countermeasure",
+    "countermeasures",
+    "decoy",
+    "chaff",
+    "flare",
+    "DIRCM",
+    "ELINT",
+    "SIGINT",
+    "EW ",
+    "EW,",
+    "EW.",
+    "EMSO",
+    "EMS ",
+    "전자전",
+    "전자기",
+    "재밍",
+    "재머",
+    "전파방해",
+    "방해",
+    "레이더 경보",
+    "대응장비",
+    "기만",
+    "전자공격",
+    "신호정보",
+    "대레이더"
+  ],
+  "air_terms": [
+    "aircraft",
+    "air force",
+    "airforce",
+    "fighter",
+    "jet",
+    "bomber",
+    "helicopter",
+    "drone",
+    "UAV",
+    "UAS",
+    "unmanned aircraft",
+    "CCA",
+    "airborne",
+    "aviation",
+    "squadron",
+    "wing",
+    "pod",
+    "F-35",
+    "F-16",
+    "F-15",
+    "F/A-18",
+    "Typhoon",
+    "Eurofighter",
+    "Rafale",
+    "Gripen",
+    "Su-",
+    "J-1",
+    "J-2",
+    "공군",
+    "전투기",
+    "항공기",
+    "항공",
+    "헬기",
+    "무인기",
+    "드론",
+    "편대",
+    "비행",
+    "KF-21",
+    "KF-16",
+    "F-15K",
+    "F-35A",
+    "전자전기",
+    "포드"
+  ],
+  "strong_terms": [
+    "EA-18G",
+    "Growler",
+    "EA-37B",
+    "Compass Call",
+    "EC-37B",
+    "Eurofighter EK",
+    "Tornado ECR",
+    "EPAWSS",
+    "ALQ-250",
+    "ALQ-249",
+    "Next Generation Jammer",
+    "NGJ",
+    "ASQ-239",
+    "J-16D",
+    "J-15D",
+    "EC-2",
+    "Arexis",
+    "escort jammer",
+    "stand-off jammer",
+    "stand-in jammer",
+    "airborne electronic attack",
+    "AARGM",
+    "Miniature Air Launched Decoy",
+    "MALD",
+    "전자전기",
+    "전자공격기",
+    "그라울러",
+    "자체보호 전자전",
+    "통합전자전체계",
+    "원거리 지원 전자전",
+    "근접 호위",
+    "호위 재밍",
+    "KF-21EJ",
+    "KF-21 EJ",
+    "Viper Shield",
+    "ALQ-254"
+  ],
+  "exclude_terms": [
+    "수사",
+    "압수수색",
+    "뇌물",
+    "기소",
+    "제재",
+    "bribery",
+    "indictment",
+    "sanction",
+    "lawsuit",
+    "stock",
+    "shares",
+    "주가",
+    "Formula 1",
+    "smartphone",
+    "spectrum auction",
+    "주파수 경매",
+    "전자전기공학",
+    "전자전기컴퓨터",
+    "전기전자",
+    "전자전기과",
+    "전자전기정보"
+  ],
   "categories": {
-    "soj": {"label": "원거리 지원(SOJ)", "terms": ["stand-off jammer", "stand-off", "standoff jam", "EA-37B", "Compass Call", "EC-37B", "EC-130H", "EC-2", "Global 6500", "원거리 지원", "원거리 전자전", "SOJ", "전자전기 Block", "광역 교란", "Airborne Stand-off"]},
-    "ej": {"label": "근접 호위(EJ)", "terms": ["escort jammer", "escort jamming", "EA-18G", "Growler", "Next Generation Jammer", "NGJ", "ALQ-249", "Eurofighter EK", "Tornado ECR", "J-16D", "J-15D", "stand-in", "SEAD", "DEAD", "suppression of enemy air defense", "AARGM", "HARM", "MALD", "근접 호위", "호위 재밍", "호위 전자전", "그라울러", "전자공격기", "방공망 제압", "대레이더"]},
-    "spj": {"label": "자체보호", "terms": ["self-protection", "self protection", "EPAWSS", "ALQ-250", "ASQ-239", "ALQ-200", "ALQ-131", "ALQ-214", "Spectra", "Praetorian", "DIRCM", "radar warning", "RWR", "countermeasures dispenser", "chaff", "flare", "missile warning", "자체보호", "통합전자전체계", "레이더 경보", "채프", "플레어", "미사일 경고", "자체 보호"]},
-    "emso": {"label": "EMSO·공중 기타", "terms": ["electromagnetic spectrum", "EMSO", "spectrum operations", "electromagnetic battle", "cognitive EW", "AI electronic warfare", "electronic support", "ELINT", "SIGINT", "GPS jamming", "GNSS", "spoofing", "전자기전", "전자기 스펙트럼", "인지 전자전", "신호정보", "GPS 교란", "항재밍"]}
+    "soj": {
+      "label": "원거리 지원(SOJ)",
+      "terms": [
+        "stand-off jammer",
+        "stand-off",
+        "standoff jam",
+        "EA-37B",
+        "Compass Call",
+        "EC-37B",
+        "EC-130H",
+        "EC-2",
+        "Global 6500",
+        "원거리 지원",
+        "원거리 전자전",
+        "SOJ",
+        "전자전기 Block",
+        "광역 교란",
+        "Airborne Stand-off",
+        "HADES",
+        "Long-Range Airborne",
+        "long-range airborne electronic",
+        "광역 전자전"
+      ]
+    },
+    "ej": {
+      "label": "근접 호위(EJ)",
+      "terms": [
+        "escort jammer",
+        "escort jamming",
+        "EA-18G",
+        "Growler",
+        "Next Generation Jammer",
+        "NGJ",
+        "ALQ-249",
+        "Eurofighter EK",
+        "Tornado ECR",
+        "J-16D",
+        "J-15D",
+        "stand-in",
+        "SEAD",
+        "DEAD",
+        "suppression of enemy air defense",
+        "AARGM",
+        "HARM",
+        "MALD",
+        "근접 호위",
+        "호위 재밍",
+        "호위 전자전",
+        "그라울러",
+        "전자공격기",
+        "방공망 제압",
+        "대레이더",
+        "KF-21 전자전기",
+        "KF-21EJ",
+        "KF-21 EJ",
+        "방공망",
+        "air defense suppression",
+        "재머 3",
+        "전파 교란기"
+      ]
+    },
+    "spj": {
+      "label": "자체보호",
+      "terms": [
+        "self-protection",
+        "self protection",
+        "EPAWSS",
+        "ALQ-250",
+        "ASQ-239",
+        "ALQ-200",
+        "ALQ-131",
+        "ALQ-214",
+        "Spectra",
+        "Praetorian",
+        "DIRCM",
+        "radar warning",
+        "RWR",
+        "countermeasures dispenser",
+        "chaff",
+        "flare",
+        "missile warning",
+        "자체보호",
+        "통합전자전체계",
+        "레이더 경보",
+        "채프",
+        "플레어",
+        "미사일 경고",
+        "자체 보호",
+        "Viper Shield",
+        "ALQ-254",
+        "electronic warfare suite",
+        "EW suite",
+        "electronic warfare upgrade",
+        "전자전 장비",
+        "전자전체계 개량"
+      ]
+    },
+    "emso": {
+      "label": "EMSO·공중 기타",
+      "terms": [
+        "electromagnetic spectrum",
+        "EMSO",
+        "spectrum operations",
+        "electromagnetic battle",
+        "cognitive EW",
+        "AI electronic warfare",
+        "electronic support",
+        "ELINT",
+        "SIGINT",
+        "GPS jamming",
+        "GNSS",
+        "spoofing",
+        "전자기전",
+        "전자기 스펙트럼",
+        "인지 전자전",
+        "신호정보",
+        "GPS 교란",
+        "항재밍"
+      ]
+    }
   },
   "regions": {
-    "kr": {"label": "한국", "terms": ["Korea", "ROKAF", "Seoul", "KF-21", "F-15K", "한국", "우리 군", "공군", "방위사업청", "국방부", "합참", "대한항공", "LIG", "한화", "KAI"]},
-    "us": {"label": "미국", "terms": ["U.S.", "US Air Force", "USAF", "U.S. Navy", "Pentagon", "Air Force", "Navy", "Marine Corps", "Boeing", "Lockheed", "L3Harris", "Northrop", "Raytheon", "RTX", "미국", "미 공군", "미 해군"]},
-    "eu": {"label": "유럽·NATO", "terms": ["NATO", "Germany", "German", "Luftwaffe", "UK", "Britain", "British", "RAF", "France", "French", "Italy", "Sweden", "Saab", "Airbus", "Leonardo", "Hensoldt", "Poland", "Europe", "독일", "영국", "프랑스", "유럽", "나토"]},
-    "cn": {"label": "중국", "terms": ["China", "Chinese", "PLA", "J-16D", "J-15D", "Beijing", "중국"]},
-    "ru": {"label": "러시아·우크라이나", "terms": ["Russia", "Russian", "Ukraine", "Ukrainian", "Kremlin", "러시아", "우크라이나"]},
-    "jp": {"label": "일본·호주", "terms": ["Japan", "JASDF", "Australia", "RAAF", "일본", "호주"]},
-    "me": {"label": "중동", "terms": ["Israel", "Iran", "IDF", "Gulf", "Saudi", "UAE", "이스라엘", "이란"]},
-    "nk": {"label": "북한", "terms": ["North Korea", "DPRK", "Pyongyang", "북한"]}
+    "kr": {
+      "label": "한국",
+      "terms": [
+        "Korea",
+        "ROKAF",
+        "Seoul",
+        "KF-21",
+        "F-15K",
+        "한국",
+        "우리 군",
+        "공군",
+        "방위사업청",
+        "국방부",
+        "합참",
+        "대한항공",
+        "LIG",
+        "한화",
+        "KAI"
+      ]
+    },
+    "us": {
+      "label": "미국",
+      "terms": [
+        "U.S.",
+        "US Air Force",
+        "USAF",
+        "U.S. Navy",
+        "Pentagon",
+        "Air Force",
+        "Navy",
+        "Marine Corps",
+        "Boeing",
+        "Lockheed",
+        "L3Harris",
+        "Northrop",
+        "Raytheon",
+        "RTX",
+        "미국",
+        "미 공군",
+        "미 해군"
+      ]
+    },
+    "eu": {
+      "label": "유럽·NATO",
+      "terms": [
+        "NATO",
+        "Germany",
+        "German",
+        "Luftwaffe",
+        "UK",
+        "Britain",
+        "British",
+        "RAF",
+        "France",
+        "French",
+        "Italy",
+        "Sweden",
+        "Saab",
+        "Airbus",
+        "Leonardo",
+        "Hensoldt",
+        "Poland",
+        "Europe",
+        "독일",
+        "영국",
+        "프랑스",
+        "유럽",
+        "나토"
+      ]
+    },
+    "cn": {
+      "label": "중국",
+      "terms": [
+        "China",
+        "Chinese",
+        "PLA",
+        "J-16D",
+        "J-15D",
+        "Beijing",
+        "중국"
+      ]
+    },
+    "ru": {
+      "label": "러시아·우크라이나",
+      "terms": [
+        "Russia",
+        "Russian",
+        "Ukraine",
+        "Ukrainian",
+        "Kremlin",
+        "러시아",
+        "우크라이나"
+      ]
+    },
+    "jp": {
+      "label": "일본·호주",
+      "terms": [
+        "Japan",
+        "JASDF",
+        "Australia",
+        "RAAF",
+        "일본",
+        "호주"
+      ]
+    },
+    "me": {
+      "label": "중동",
+      "terms": [
+        "Israel",
+        "Iran",
+        "IDF",
+        "Gulf",
+        "Saudi",
+        "UAE",
+        "이스라엘",
+        "이란"
+      ]
+    },
+    "nk": {
+      "label": "북한",
+      "terms": [
+        "North Korea",
+        "DPRK",
+        "Pyongyang",
+        "북한"
+      ]
+    }
   }
 }
