@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13 17:34 KST",
+ "updated": "2026-12-14 07:18 KST",
  "sources": [
   {
    "id": "af-mil",
@@ -67,128 +67,146 @@
   {
    "id": "gnews-00",
    "name": "Google 뉴스 검색",
-   "ok": true,
-   "n": 51,
-   "kept": 15
+   "ok": false,
+   "n": 0,
+   "kept": 0,
+   "err": "HTTPError: HTTP Error 503: Service Unavailable"
   },
   {
    "id": "gnews-01",
    "name": "Google 뉴스 검색",
-   "ok": true,
-   "n": 2,
-   "kept": 2
+   "ok": false,
+   "n": 0,
+   "kept": 0,
+   "err": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "id": "gnews-02",
    "name": "Google 뉴스 검색",
-   "ok": true,
-   "n": 6,
-   "kept": 1
+   "ok": false,
+   "n": 0,
+   "kept": 0,
+   "err": "HTTPError: HTTP Error 503: Service Unavailable"
   },
   {
    "id": "gnews-03",
    "name": "Google 뉴스 검색",
-   "ok": true,
-   "n": 4,
-   "kept": 1
+   "ok": false,
+   "n": 0,
+   "kept": 0,
+   "err": "HTTPError: HTTP Error 503: Service Unavailable"
   },
   {
    "id": "gnews-04",
    "name": "Google 뉴스 검색",
-   "ok": true,
+   "ok": false,
    "n": 0,
-   "kept": 0
+   "kept": 0,
+   "err": "HTTPError: HTTP Error 503: Service Unavailable"
   },
   {
    "id": "gnews-05",
    "name": "Google 뉴스 검색",
-   "ok": true,
-   "n": 2,
-   "kept": 1
+   "ok": false,
+   "n": 0,
+   "kept": 0,
+   "err": "HTTPError: HTTP Error 503: Service Unavailable"
   },
   {
    "id": "gnews-06",
    "name": "Google 뉴스 검색",
-   "ok": true,
-   "n": 9,
-   "kept": 4
+   "ok": false,
+   "n": 0,
+   "kept": 0,
+   "err": "HTTPError: HTTP Error 503: Service Unavailable"
   },
   {
    "id": "gnews-07",
    "name": "Google 뉴스 검색",
-   "ok": true,
-   "n": 5,
-   "kept": 0
+   "ok": false,
+   "n": 0,
+   "kept": 0,
+   "err": "HTTPError: HTTP Error 503: Service Unavailable"
   },
   {
    "id": "gnews-08",
    "name": "Google 뉴스 검색",
-   "ok": true,
-   "n": 10,
-   "kept": 2
+   "ok": false,
+   "n": 0,
+   "kept": 0,
+   "err": "HTTPError: HTTP Error 503: Service Unavailable"
   },
   {
    "id": "gnews-09",
    "name": "Google 뉴스 검색",
-   "ok": true,
+   "ok": false,
    "n": 0,
-   "kept": 0
+   "kept": 0,
+   "err": "HTTPError: HTTP Error 503: Service Unavailable"
   },
   {
    "id": "gnews-10",
    "name": "Google 뉴스 검색",
-   "ok": true,
-   "n": 72,
-   "kept": 3
+   "ok": false,
+   "n": 0,
+   "kept": 0,
+   "err": "HTTPError: HTTP Error 503: Service Unavailable"
   },
   {
    "id": "gnews-11",
    "name": "Google 뉴스 검색",
-   "ok": true,
-   "n": 4,
-   "kept": 3
+   "ok": false,
+   "n": 0,
+   "kept": 0,
+   "err": "HTTPError: HTTP Error 503: Service Unavailable"
   },
   {
    "id": "gnews-12",
    "name": "Google 뉴스 검색",
-   "ok": true,
-   "n": 1,
-   "kept": 1
+   "ok": false,
+   "n": 0,
+   "kept": 0,
+   "err": "HTTPError: HTTP Error 503: Service Unavailable"
   },
   {
    "id": "gnews-13",
    "name": "Google 뉴스 검색",
-   "ok": true,
+   "ok": false,
    "n": 0,
-   "kept": 0
+   "kept": 0,
+   "err": "HTTPError: HTTP Error 503: Service Unavailable"
   },
   {
    "id": "gnews-14",
    "name": "Google 뉴스 검색",
-   "ok": true,
-   "n": 4,
-   "kept": 0
+   "ok": false,
+   "n": 0,
+   "kept": 0,
+   "err": "HTTPError: HTTP Error 503: Service Unavailable"
   },
   {
    "id": "gnews-15",
    "name": "Google 뉴스 검색",
-   "ok": true,
-   "n": 24,
-   "kept": 0
+   "ok": false,
+   "n": 0,
+   "kept": 0,
+   "err": "HTTPError: HTTP Error 503: Service Unavailable"
   },
   {
    "id": "gnews-16",
    "name": "Google 뉴스 검색",
-   "ok": true,
+   "ok": false,
    "n": 0,
-   "kept": 0
+   "kept": 0,
+   "err": "HTTPError: HTTP Error 503: Service Unavailable"
   },
   {
    "id": "gnews-17",
    "name": "Google 뉴스 검색",
-   "ok": true,
-   "n": 21,
-   "kept": 3
+   "ok": false,
+   "n": 0,
+   "kept": 0,
+   "err": "HTTPError: HTTP Error 503: Service Unavailable"
   }
  ]
 }

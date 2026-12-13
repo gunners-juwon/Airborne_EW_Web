@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-13 17:34 KST",
- "today": "2026-12-13",
- "added": 3,
+ "updated": "2026-12-14 07:18 KST",
+ "today": "2026-12-14",
+ "added": 0,
  "verified": false,
  "note": "키워드 자동 수집 결과(미검증). 원문 확인 후 아카이브에 반영.",
  "labels": {
@@ -27,7 +27,7 @@
  ],
  "stats": {
   "total": 24,
-  "last7": 23,
+  "last7": 22,
   "last30": 24,
   "gov": 0,
   "cat": {
