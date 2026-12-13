@@ -1635,3 +1635,46 @@ dialog.ops-depth { width: min(820px,calc(100vw - 24px)); max-height: calc(100dvh
 
 /* 한글 단어 중간 줄바꿈 방지(전체) — 어절 단위로 줄바꿈, 넘치는 긴 영문·URL만 쪼갬 */
 body,body *{word-break:keep-all;overflow-wrap:break-word}
+
+/* ===== 공중 전자전 동향 수집함(자동·미검증) ===== */
+.feed .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.feed-head{border-bottom:1px solid var(--line);padding-bottom:12px}
+.feed-head h2{margin:6px 0 6px}
+.feed-head p{margin:0;color:var(--muted);max-width:78ch}
+.feed-badge{display:inline-block;font-size:12.5px;font-weight:700;padding:3px 10px;border-radius:999px;background:var(--soft);border:1px dashed var(--ej);color:var(--ej)}
+.feed-rule{font-size:14px;padding:10px 12px;border-left:3px solid var(--ej);background:var(--soft);border-radius:0 8px 8px 0;margin:0;max-width:none}
+.feed-rule b{margin-right:6px}
+.feed-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:0}
+.feed-stats div{border:1px solid var(--line);border-radius:10px;padding:10px 12px;background:var(--surface,#fff)}
+.feed-stats dt{font-size:12.5px;color:var(--muted)}
+.feed-stats dd{margin:2px 0 0;font-size:20px;font-weight:700;font-variant-numeric:tabular-nums}
+.feed-stats dd[data-feed="updated"]{font-size:15px}
+.feed-tools{display:grid;gap:10px}
+.feed-chips{display:flex;flex-wrap:wrap;gap:6px}
+.feed-chips button{--c:var(--ink);font:inherit;font-size:13.5px;padding:6px 12px;border-radius:999px;border:1px solid var(--line);background:var(--surface,#fff);color:var(--ink);cursor:pointer}
+.feed-chips button::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--c);margin-right:6px;vertical-align:1px}
+.feed-chips button[data-cat=""]::before{display:none}
+.feed-chips button.on{border-color:var(--c);box-shadow:inset 0 0 0 1px var(--c);font-weight:700}
+.feed-row{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;font-size:14px}
+.feed-row select,.feed-row input[type=search]{font:inherit;font-size:14px;padding:6px 8px;border:1px solid var(--line);border-radius:8px;background:var(--surface,#fff);color:var(--ink)}
+.feed-search{flex:1 1 240px}
+.feed-search input{width:100%;box-sizing:border-box}
+.feed-check{display:inline-flex;gap:6px;align-items:center}
+.feed-count{margin:0;font-size:13px;color:var(--muted)}
+.feed-list{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.feed-list li{--c:var(--muted);border:1px solid var(--line);border-left:4px solid var(--c);border-radius:8px;padding:10px 12px;background:var(--surface,#fff);min-width:0}
+.feed-list .meta{display:flex;flex-wrap:wrap;gap:4px 10px;font-size:12.5px;color:var(--muted)}
+.feed-list .gov{font-weight:700;color:var(--soj)}
+.feed-list a.t{display:block;margin:3px 0 4px;font-weight:600;color:var(--ink);text-decoration:none;line-height:1.45}
+.feed-list a.t:hover{text-decoration:underline}
+.feed-list .ex{margin:0 0 4px;font-size:13px;color:var(--muted)}
+.feed-tags{display:flex;flex-wrap:wrap;gap:4px}
+.feed-tags span{font-size:12px;padding:1px 8px;border-radius:999px;border:1px solid var(--line);color:var(--muted)}
+.feed-tags span.c{border-color:var(--tc);color:var(--tc);font-weight:600}
+.feed-empty{color:var(--muted);font-size:14px}
+.feed-more{justify-self:start;font:inherit;font-size:14px;padding:8px 16px;border-radius:8px;border:1px solid var(--line);background:var(--surface,#fff);color:var(--ink);cursor:pointer}
+.feed-how{font-size:13.5px;border:1px solid var(--line);border-radius:8px;padding:8px 12px}
+.feed-how summary{cursor:pointer;font-weight:600}
+.feed-how ul{margin:8px 0 2px;padding-left:18px;display:grid;gap:4px}
+.feed-how b{margin-right:6px}
+@media (max-width:720px){.feed-stats{grid-template-columns:repeat(2,minmax(0,1fr))}}

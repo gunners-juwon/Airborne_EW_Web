@@ -206,7 +206,7 @@ dialog.lb button{position:absolute;right:6px;top:6px;width:36px;height:36px;bord
 footer{border-top:1px solid var(--line);font-size:12.5px;color:var(--muted)}
 footer .in{padding-block:18px 28px}
 </style>
-<link rel="stylesheet" href="design.css?v=20261212a">
+<link rel="stylesheet" href="design.css?v=20261213a">
 <style>body,body *{word-break:keep-all;overflow-wrap:break-word}</style>
 <style>/* 2026.12.06 교수님 코멘트 반영 — 체계 연감·획득 지도·시나리오 개념도 (Claude) */
 .scope-note{margin:6px 0 0;font-size:13px;color:var(--hero-mut)}
@@ -334,7 +334,7 @@ footer .in{padding-block:18px 28px}
  </div>
 </header>
 <nav class="toc" aria-label="섹션 메뉴"><div class="in">
- <a href="#s-summary">한눈에 보기</a><a href="#s-frame">분석 틀</a><a href="#s-past">과거 10년</a><a href="#s-ops">작전·기술</a><a href="#s-future">미래 10년</a><a href="#s-timely">적기 확보</a><a href="#s-rec">정책 제언</a><a href="#s-concl">결론</a><a href="#s-method">방법론</a><a href="#s-src">출처</a><a class="archive-nav" href="archive/index.html#archive">자료 검색</a>
+ <a href="#s-summary">한눈에 보기</a><a href="#s-frame">분석 틀</a><a href="#s-past">과거 10년</a><a href="#s-ops">작전·기술</a><a href="#s-future">미래 10년</a><a href="#s-timely">적기 확보</a><a href="#s-rec">정책 제언</a><a href="#s-concl">결론</a><a href="#s-feed">동향 수집</a><a href="#s-method">방법론</a><a href="#s-src">출처</a><a class="archive-nav" href="archive/index.html#archive">자료 검색</a>
 </div></nav>
 <main class="in" id="main" tabindex="-1">
 
@@ -1409,6 +1409,50 @@ document.addEventListener('click',()=>{if(!pop.hidden) hide();}); document.addEv
   <li><b>2027</b>합참 전자기전 전담조직 신설과 그 역할 범위(보도) <span class="refs"><a class="ref" href="#언-61" title="파이낸셜뉴스">언-61</a></span></li>
  </ul>
  <p class="note">한계와 후속 과제: 공개자료만 사용해 작전 효과의 정량 분석과 위협 성능은 다루지 않았습니다. 공군의 2030년대 중반 목표는 국감 회의록 공개 후 원문과 대조하고, 일정 가설은 새 공식 자료가 나오면 다시 판단합니다. 특정 플랫폼·업체는 지정하지 않았습니다.</p>
+</section>
+
+<section id="s-feed" class="sec feed" aria-labelledby="feed-title">
+ <header class="feed-head">
+  <span class="feed-badge">자동 수집 · 미검증 ⚠</span>
+  <h2 id="feed-title">공중 전자전 동향 수집함</h2>
+  <p>매일 아침 06:10(KST) 공개 뉴스와 정부 보도자료에서 공중 전자전과 EMSO 중 공중체계 관련 항목을 키워드로 모읍니다. AI 요약 없이 제목·출처·분류만 보여 줍니다.</p>
+ </header>
+ <p class="feed-rule"><b>쓰는 원칙</b> 이 목록은 원문 확인 전의 후보 자료입니다. 분석 근거로 바로 쓰지 않고, 원문을 확인한 항목만 <a href="archive/index.html#archive">자료 아카이브</a>에 등록합니다. 같은 사안은 정부 발표를 우선합니다.</p>
+ <dl class="feed-stats" aria-live="polite">
+  <div><dt>마지막 수집</dt><dd data-feed="updated">—</dd></div>
+  <div><dt>최근 7일</dt><dd data-feed="last7">—</dd></div>
+  <div><dt>최근 30일</dt><dd data-feed="last30">—</dd></div>
+  <div><dt>정부 발표</dt><dd data-feed="gov">—</dd></div>
+ </dl>
+ <div class="feed-tools" role="group" aria-label="동향 필터">
+  <div class="feed-chips" data-feed="cats">
+   <button type="button" class="on" data-cat="">전체</button>
+   <button type="button" data-cat="soj" style="--c:var(--soj)">원거리 지원(SOJ)</button>
+   <button type="button" data-cat="ej" style="--c:var(--ej)">근접 호위(EJ)</button>
+   <button type="button" data-cat="spj" style="--c:var(--spj)">자체보호</button>
+   <button type="button" data-cat="emso" style="--c:var(--muted)">EMSO·공중 기타</button>
+  </div>
+  <div class="feed-row">
+   <label>지역 <select data-feed="region"><option value="">전체</option></select></label>
+   <label>기간 <select data-feed="days"><option value="7">7일</option><option value="30" selected>30일</option><option value="0">전체</option></select></label>
+   <label class="feed-check"><input type="checkbox" data-feed="govonly"> 정부 발표만</label>
+   <label class="feed-search"><span class="sr-only">검색</span><input type="search" data-feed="q" placeholder="검색(예: Growler, EPAWSS, 전자전기)"></label>
+  </div>
+ </div>
+ <p class="feed-count" data-feed="count"></p>
+ <ol class="feed-list" data-feed="list"></ol>
+ <p class="feed-empty" data-feed="empty" hidden>조건에 맞는 항목이 없습니다.</p>
+ <button type="button" class="feed-more" data-feed="more" hidden>더 보기</button>
+ <details class="feed-how">
+  <summary>수집 방법과 기준</summary>
+  <ul>
+   <li><b>수집원</b> 국방부·방위사업청 보도자료(정책브리핑), U.S. Air Force, Defense News, Breaking Defense, The War Zone, Air &amp; Space Forces Magazine, Defense One, UK Defence Journal, The Defense Post, The Aviationist, Google 뉴스 검색어 15개(국문 5·영문 10)</li>
+   <li><b>채택 기준</b> 전자전 용어(재밍·전자공격·SEAD 등)와 공중체계 용어(전투기·항공기·공군 등)가 함께 있거나, 공중 전자전 고유 용어(EA-18G, EA-37B, EPAWSS, 전자전기 등)가 있는 경우. 함정·지상 전자전만 다룬 기사는 제외</li>
+   <li><b>분류</b> 원거리 지원(SOJ)·근접 호위(EJ)·자체보호·EMSO·공중 기타, 지역은 본문 용어로 자동 표시 — 한 항목이 여러 분류에 걸릴 수 있고 오분류가 있을 수 있음</li>
+   <li><b>제외</b> 수사·제재 등 사업 외 사안, 주파수 경매 등 무관한 스펙트럼 기사</li>
+   <li><b>보관</b> 월별 파일로 누적, 이 화면은 최근 180일 · <a href="data/ew-feed/feed.json">데이터(JSON)</a> · <a href="data/ew-feed/status.json">수집원 상태</a></li>
+  </ul>
+ </details>
 </section>
 
 <section id="s-method" class="sec">
@@ -4008,7 +4052,7 @@ d.addEventListener('click',function(e){if(e.target===d)d.close();});
 d.addEventListener('close',function(){if(last)last.focus();});})();
 </script>
 <footer><div class="in">「국방 인공지능과 디지털 기술」 개인 프로젝트 · 공개자료만 사용 · 기준일 2026.12.6 <a id="section-top-link" href="#top">맨 위로 ↑</a></div></footer>
-<script src="section-navigation.js?v=20261212a"></script>
+<script src="section-navigation.js?v=20261213a"></script>
 
 <script>
 (function () {
@@ -4023,5 +4067,6 @@ d.addEventListener('close',function(){if(last)last.focus();});})();
   details.classList.add('period-ready');
 })();
 </script>
-<script src="theme-toggle.js?v=20261212a"></script>
+<script src="theme-toggle.js?v=20261213a"></script>
+<script src="ew-feed.js?v=20261213a" defer></script>
 </body></html>
