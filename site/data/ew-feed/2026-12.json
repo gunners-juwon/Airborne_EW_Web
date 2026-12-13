@@ -13,7 +13,7 @@
    "excerpt": "",
    "score": 7.0,
    "cat": [
-    "emso"
+    "ej"
    ],
    "region": [
     "kr"
@@ -84,6 +84,7 @@
    ],
    "region": [],
    "keys": [
+    "KF-21EJ",
     "escort jammer",
     "jammer"
    ],
@@ -101,7 +102,7 @@
    "excerpt": "",
    "score": 7.0,
    "cat": [
-    "emso"
+    "ej"
    ],
    "region": [
     "kr"
@@ -166,12 +167,13 @@
    "excerpt": "",
    "score": 3.5,
    "cat": [
-    "emso"
+    "spj"
    ],
    "region": [
     "us"
    ],
    "keys": [
+    "Viper Shield",
     "electronic warfare"
    ],
    "first": "2026-12-13"
@@ -188,13 +190,36 @@
    "excerpt": "",
    "score": 3.5,
    "cat": [
-    "emso"
+    "spj"
    ],
    "region": [
     "eu"
    ],
    "keys": [
     "electronic warfare"
+   ],
+   "first": "2026-12-13"
+  },
+  {
+   "id": "1eff86252fe9",
+   "date": "2026-12-10",
+   "time": "23:36",
+   "title": "Can L3Harris' $544M Viper Shield Contract Expand Its EW Business?",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNel90cjBnRGFlNFkzcUpZVmtUOVZCcTFDNm1tZnctZlAtcEh6aW5hUVhGZEN0REhqMGxhajU1WlNxbTVmOG5RaVpxX0k1Ukk4UmRkOWo3aGJ5S25uZncwSUFhX0NRZVVReWthcVNhYUt1YkZXelJsb1c3QWVKQ1RKd3pjNE15ZUREcWZIWU1yU1hCU200RHlPdlpSQ0diYUoybVdDNGx6UWxFcUFCeWpoMFoyNF93S2RVeldBLXduMjVmQWlQcC1TMy1JUWswLUg2Rl9UNQ?oc=5",
+   "src": "NewsBreak: Local News & Alerts",
+   "kind": "media",
+   "lang": "en",
+   "excerpt": "",
+   "score": 6.0,
+   "cat": [
+    "spj"
+   ],
+   "region": [
+    "us"
+   ],
+   "keys": [
+    "EW ",
+    "Viper Shield"
    ],
    "first": "2026-12-13"
   },
@@ -254,7 +279,7 @@
    "excerpt": "",
    "score": 8.0,
    "cat": [
-    "emso"
+    "ej"
    ],
    "region": [
     "kr"
@@ -323,11 +348,33 @@
    "excerpt": "",
    "score": 3.5,
    "cat": [
-    "emso"
+    "soj"
    ],
    "region": [],
    "keys": [
     "electronic warfare"
+   ],
+   "first": "2026-12-13"
+  },
+  {
+   "id": "41f58d196310",
+   "date": "2026-12-10",
+   "time": "01:27",
+   "title": "Can Rising Demand for Viper Shield Boost L3Harris' Growth?",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQakZiNkZIZzV6RjFSbm1GSDJOUUJCRkI1ZTg2emc2d1NJZkdBTVpkaDJiMm0wS3FHbzBoUnp0UTBlTFJRRG45NmxhOHBYQkhwdWpfYWtFa3BlaXBuNXdyUzMxdWZ3SW1rUWJGYkQtNUpSd1BDaG8tSjJJVmxpc1FpSTZObDA1dGhycmVidVVBM2cyakl6OUtyZ2p0cHVIV2I1WXJSMkpFYTBtZmJmWFJENndlUlBHTU5jMjI3akFGUjVwbDZ3cWRSckZ2WVpIeU5DU2xRLVFocw?oc=5",
+   "src": "The Globe and Mail",
+   "kind": "media",
+   "lang": "en",
+   "excerpt": "",
+   "score": 5.0,
+   "cat": [
+    "spj"
+   ],
+   "region": [
+    "us"
+   ],
+   "keys": [
+    "Viper Shield"
    ],
    "first": "2026-12-13"
   },
@@ -394,6 +441,29 @@
    "first": "2026-12-13"
   },
   {
+   "id": "d235e88c76fb",
+   "date": "2026-12-09",
+   "time": "00:22",
+   "title": "L3Harris Receives $544M Contract to Deliver Viper Shield Electronic Warfare Systems",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOYUw0cC03TlVIMjZDWnV1cXR5UDl6VVJ0Z2d2Slp3bkhxeHNJd1JRZi1kSTE1eVg3ZU5LTGpOeHZiY09KdVFSMlY5ak11ZmFfUXVnTDVoVGJpaVg0WDAtY2NZdnRSYlZ4dFR6VEZCRnBZbHlEOFNjTTFobk9BUnBjdHY3TEFlYXg5NFhLQllSaW8zZF84VTlnM28xYXJYQmMtR0lyeldITjRjYVNBcThBcHdnaDRDd3p0MlVj?oc=5",
+   "src": "L3Harris® Fast. Forward.",
+   "kind": "media",
+   "lang": "en",
+   "excerpt": "",
+   "score": 6.0,
+   "cat": [
+    "spj"
+   ],
+   "region": [
+    "us"
+   ],
+   "keys": [
+    "Viper Shield",
+    "electronic warfare"
+   ],
+   "first": "2026-12-13"
+  },
+  {
    "id": "b81cd2240894",
    "date": "2026-12-07",
    "time": "13:00",
@@ -427,7 +497,7 @@
    "excerpt": "",
    "score": 3.5,
    "cat": [
-    "emso"
+    "spj"
    ],
    "region": [
     "eu"
@@ -454,27 +524,6 @@
    "region": [],
    "keys": [
     "jamming"
-   ],
-   "first": "2026-12-13"
-  },
-  {
-   "id": "581a8409a042",
-   "date": "2026-12-02",
-   "time": "17:00",
-   "title": "동국대 전자전기공학부 신재철 교수, 교육부장관 표창",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9JMWp1b1F1OWhnVmc5ZzZYMktrRVItT1VsdjlCVDd2VFdmUWRXV1hKUGt6amRfSkRQR1lkMDNmd2pFRDJrMFpaaXM0TmlqR3ItSWsyeUtsd1M2UzI5MVRId0Vvelo?oc=5",
-   "src": "매일일보",
-   "kind": "media",
-   "lang": "ko",
-   "excerpt": "",
-   "score": 6.5,
-   "cat": [
-    "emso"
-   ],
-   "region": [],
-   "keys": [
-    "전자전",
-    "전자전기"
    ],
    "first": "2026-12-13"
   }
