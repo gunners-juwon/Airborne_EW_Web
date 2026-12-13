@@ -1,4 +1,190 @@
 {
- "updated": "2026-12-13 17:24 KST",
- "sources": []
+ "updated": "2026-12-13 17:31 KST",
+ "sources": [
+  {
+   "id": "korea-mnd",
+   "name": "국방부 보도자료(정책브리핑)",
+   "ok": false,
+   "n": 0,
+   "kept": 0,
+   "err": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+   "id": "korea-dapa",
+   "name": "방위사업청 보도자료(정책브리핑)",
+   "ok": false,
+   "n": 0,
+   "kept": 0,
+   "err": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+   "id": "af-mil",
+   "name": "U.S. Air Force News",
+   "ok": true,
+   "n": 20,
+   "kept": 0
+  },
+  {
+   "id": "defensenews",
+   "name": "Defense News",
+   "ok": true,
+   "n": 10,
+   "kept": 0
+  },
+  {
+   "id": "breakingdefense",
+   "name": "Breaking Defense",
+   "ok": true,
+   "n": 15,
+   "kept": 0
+  },
+  {
+   "id": "twz",
+   "name": "The War Zone",
+   "ok": true,
+   "n": 45,
+   "kept": 0
+  },
+  {
+   "id": "airandspace",
+   "name": "Air & Space Forces Magazine",
+   "ok": true,
+   "n": 9,
+   "kept": 0
+  },
+  {
+   "id": "defenseone",
+   "name": "Defense One",
+   "ok": true,
+   "n": 23,
+   "kept": 0
+  },
+  {
+   "id": "ukdj",
+   "name": "UK Defence Journal",
+   "ok": true,
+   "n": 10,
+   "kept": 0
+  },
+  {
+   "id": "defensepost",
+   "name": "The Defense Post",
+   "ok": true,
+   "n": 10,
+   "kept": 0
+  },
+  {
+   "id": "aviationist",
+   "name": "The Aviationist",
+   "ok": true,
+   "n": 15,
+   "kept": 0
+  },
+  {
+   "id": "gnews-00",
+   "name": "Google 뉴스 검색",
+   "ok": true,
+   "n": 51,
+   "kept": 12
+  },
+  {
+   "id": "gnews-01",
+   "name": "Google 뉴스 검색",
+   "ok": true,
+   "n": 2,
+   "kept": 2
+  },
+  {
+   "id": "gnews-02",
+   "name": "Google 뉴스 검색",
+   "ok": true,
+   "n": 6,
+   "kept": 1
+  },
+  {
+   "id": "gnews-03",
+   "name": "Google 뉴스 검색",
+   "ok": false,
+   "n": 0,
+   "kept": 0,
+   "err": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "id": "gnews-04",
+   "name": "Google 뉴스 검색",
+   "ok": true,
+   "n": 0,
+   "kept": 0
+  },
+  {
+   "id": "gnews-05",
+   "name": "Google 뉴스 검색",
+   "ok": true,
+   "n": 2,
+   "kept": 1
+  },
+  {
+   "id": "gnews-06",
+   "name": "Google 뉴스 검색",
+   "ok": true,
+   "n": 9,
+   "kept": 4
+  },
+  {
+   "id": "gnews-07",
+   "name": "Google 뉴스 검색",
+   "ok": true,
+   "n": 5,
+   "kept": 0
+  },
+  {
+   "id": "gnews-08",
+   "name": "Google 뉴스 검색",
+   "ok": true,
+   "n": 10,
+   "kept": 1
+  },
+  {
+   "id": "gnews-09",
+   "name": "Google 뉴스 검색",
+   "ok": true,
+   "n": 0,
+   "kept": 0
+  },
+  {
+   "id": "gnews-10",
+   "name": "Google 뉴스 검색",
+   "ok": true,
+   "n": 72,
+   "kept": 4
+  },
+  {
+   "id": "gnews-11",
+   "name": "Google 뉴스 검색",
+   "ok": true,
+   "n": 4,
+   "kept": 3
+  },
+  {
+   "id": "gnews-12",
+   "name": "Google 뉴스 검색",
+   "ok": true,
+   "n": 1,
+   "kept": 1
+  },
+  {
+   "id": "gnews-13",
+   "name": "Google 뉴스 검색",
+   "ok": true,
+   "n": 0,
+   "kept": 0
+  },
+  {
+   "id": "gnews-14",
+   "name": "Google 뉴스 검색",
+   "ok": true,
+   "n": 4,
+   "kept": 0
+  }
+ ]
 }
