@@ -1699,3 +1699,44 @@ body,body *{word-break:keep-all;overflow-wrap:break-word}
 .feed-week .chip.k{border-color:var(--soj);color:var(--soj)}
 .wk-note{margin:6px 0 0;font-size:11.5px;color:var(--muted)}
 @media (max-width:720px){.wk-grid{grid-template-columns:1fr}.wk-cats li{grid-template-columns:100px minmax(0,1fr) 24px 34px}}
+
+/* 주간 분석 */
+.feed-ana{border:1px solid var(--line);border-radius:12px;padding:14px 16px;background:var(--surface,#fff)}
+.feed-ana header h3{margin:6px 0 4px;font-size:18px}
+.feed-ana header p{margin:0 0 10px;font-size:13.5px;color:var(--muted);max-width:none}
+.ana-week{border-top:1px solid var(--line);padding-top:8px;margin-top:8px}
+.ana-week>summary{cursor:pointer;font-weight:700;font-size:15px;padding:4px 0;word-break:keep-all}
+.ana-week>summary small{font-weight:500;color:var(--muted);font-size:12.5px;margin-left:6px}
+.ana-week>summary .wk{color:var(--ej)}
+.ana-body h4{font-size:14.5px;margin:16px 0 8px;word-break:keep-all}
+.ana-lead{font-size:14.5px;margin:8px 0 0;padding:10px 12px;background:var(--soft);border-radius:8px;max-width:none;word-break:keep-all}
+.ana-hls{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:10px}
+.ana-hl{border:1px solid var(--line);border-left:4px solid var(--muted);border-radius:8px;padding:10px 12px;font-size:13.5px}
+.ana-hl.s-soj{border-left-color:var(--soj)}.ana-hl.s-ej{border-left-color:var(--ej)}.ana-hl.s-spj{border-left-color:var(--spj)}
+.ana-hl-top{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.ana-hl .n{font-weight:800;font-size:13px;color:var(--muted)}
+.ana-hl h5{font-size:14.5px;margin:6px 0 4px;word-break:keep-all;line-height:1.45}
+.ana-hl p{margin:0 0 6px;max-width:none;word-break:keep-all;line-height:1.6}
+.ana-hl .map{font-size:12.5px}.ana-hl .map b{margin-right:4px;color:var(--muted)}
+.ana-hl details summary{cursor:pointer;font-size:12.5px;color:var(--muted)}
+.ana-refs{margin:6px 0 0;padding-left:16px;font-size:12.5px;line-height:1.5}.ana-refs li{margin-bottom:4px;word-break:break-word}.ana-refs span{color:var(--muted)}
+.feed-ana .tag,.feed-ana .chk,.feed-ana .st{display:inline-block;font-size:11.5px;font-weight:700;padding:1px 8px;border-radius:999px;border:1px solid var(--line);white-space:nowrap}
+.feed-ana .tag.s-soj{color:var(--soj);border-color:var(--soj)}.feed-ana .tag.s-ej{color:var(--ej);border-color:var(--ej)}.feed-ana .tag.s-spj{color:var(--spj);border-color:var(--spj)}.feed-ana .tag.s-emso{color:var(--muted)}
+.feed-ana .chk.gov{color:var(--soj);border-color:var(--soj)}.feed-ana .chk.co{color:var(--spj);border-color:var(--spj)}.feed-ana .chk.md{color:var(--ej);border-style:dashed;border-color:var(--ej)}
+.ana-tbl{overflow-x:auto}
+.ana-tbl table{width:100%;border-collapse:collapse;font-size:13px}
+.ana-tbl th,.ana-tbl td{border-bottom:1px solid var(--line);padding:7px 8px;text-align:left;vertical-align:top;word-break:keep-all}
+.ana-tbl thead th{font-size:12px;color:var(--muted)}
+.ana-tbl tbody th{font-weight:600;min-width:170px}
+.ana-tbl td:nth-child(2){white-space:nowrap}
+.feed-ana .st.same{color:var(--muted)}.feed-ana .st.up{color:var(--soj);border-color:var(--soj)}.feed-ana .st.down{color:var(--ej);border-color:var(--ej)}.feed-ana .st.new{color:var(--spj);border-color:var(--spj)}
+.ana-sys{list-style:none;margin:0;padding:0;display:grid;gap:6px;font-size:13.5px}
+.ana-sys li{display:grid;grid-template-columns:92px minmax(0,1fr);gap:10px;padding:8px 10px;background:var(--soft);border-radius:8px;word-break:keep-all;line-height:1.55}
+.ana-sys li.s-soj b{color:var(--soj)}.ana-sys li.s-ej b{color:var(--ej)}.ana-sys li.s-spj b{color:var(--spj)}
+.ana-st{display:flex;flex-wrap:wrap;gap:6px;margin:0}
+.ana-note,.ana-others{font-size:13.5px;margin:8px 0 0;max-width:none;word-break:keep-all}
+.ana-todo{font-size:13px;margin:6px 0 0;padding-left:18px}
+.ana-others{color:var(--muted);border-top:1px dashed var(--line);padding-top:8px;margin-top:12px}
+.ana-past{font-size:12px;color:var(--muted);margin:10px 0 0}
+@media (max-width:720px){.ana-hls{grid-template-columns:1fr}.ana-sys li{grid-template-columns:1fr;gap:2px}.ana-tbl tbody th{min-width:120px}}
+@media (max-width:720px){.ana-tbl table,.ana-tbl tbody,.ana-tbl tr,.ana-tbl th,.ana-tbl td{display:block;width:auto}.ana-tbl thead{display:none}.ana-tbl tr{border-bottom:1px solid var(--line);padding:8px 0}.ana-tbl th,.ana-tbl td{border:0;padding:2px 4px;background:none!important}.ana-tbl tbody th{min-width:0}.ana-tbl td:nth-child(2){display:inline-block}.ana-tbl td:nth-child(3){color:var(--muted)}}

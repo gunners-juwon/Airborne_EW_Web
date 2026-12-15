@@ -93,6 +93,48 @@
     render();
   }
 
+
+  // 주간 분석(AI 초안 → 연구자 검토 후 게시, 데이터: data/ew-feed/weekly.json)
+  const SYS = { soj: ['원거리 지원', 'soj'], ej: ['근접 호위', 'ej'], spj: ['자체보호', 'spj'], emso: ['EMSO·기타', 'emso'] };
+  const CHK = { gov: ['정부 원문 확인', 'gov'], company: ['업체 발표 · 정부 미확인', 'co'], media: ['보도만 ⚠', 'md'] };
+  const ST = { '변화 없음': 'same', '강화': 'up', '약화': 'down', '새 신호': 'new' };
+  function weekHtml(w) {
+    const hl = w.highlights.map((h, i) => {
+      const s = SYS[h.sys] || SYS.emso, c = CHK[h.check] || CHK.media;
+      const maps = h.maps.map(([href, t]) => `<a href="${esc(href)}">${esc(t)}</a>`).join(' · ');
+      const refs = h.refs.map(r => `<li><a href="${esc(r.url)}" target="_blank" rel="noopener noreferrer">${esc(r.title)}</a> <span>${esc(r.src)} · ${esc(r.date.slice(5).replace('-', '.'))}</span></li>`).join('');
+      return `<li class="ana-hl s-${s[1]}"><div class="ana-hl-top"><span class="n">${i + 1}</span><span class="tag s-${s[1]}">${s[0]}</span><span class="chk ${c[1]}">${c[0]}</span></div>` +
+        `<h5>${esc(h.title)}</h5><p>${esc(h.summary)}</p><p class="map"><b>보고서 연결</b> ${maps}</p>` +
+        `<details><summary>근거 기사 ${h.refs.length}건</summary><ul class="ana-refs">${refs}</ul></details></li>`;
+    }).join('');
+    const sig = w.signals.map(g => `<tr><th scope="row">${esc(g.name)}</th><td><span class="st ${ST[g.state] || 'same'}">${esc(g.state)}</span></td><td>${esc(g.note)}</td></tr>`).join('');
+    const sy = ['soj', 'ej', 'spj'].map(k => `<li class="s-${k}"><b>${SYS[k][0]}</b><span>${esc(w.systems[k])}</span></li>`).join('');
+    const st = w.status;
+    const cand = st.candidates.length ? `<ul>${st.candidates.map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : '';
+    const todo = st.todo.length ? `<ul class="ana-todo">${st.todo.map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : '';
+    return `<p class="ana-lead">${esc(w.lead)}</p>` +
+      `<h4>① 이번 주 핵심 ${w.highlights.length}건</h4><ol class="ana-hls">${hl}</ol>` +
+      `<h4>② 관찰 신호 점검</h4><div class="ana-tbl"><table><thead><tr><th scope="col">신호</th><th scope="col">이번 주</th><th scope="col">근거</th></tr></thead><tbody>${sig}</tbody></table></div>` +
+      `<h4>③ 하위전력체계별 동향</h4><ul class="ana-sys">${sy}</ul>` +
+      `<h4>④ 확인 상태</h4><p class="ana-st"><span class="chk gov">정부 원문 ${st.gov}건</span><span class="chk co">업체 발표 ${st.company}건</span><span class="chk md">보도만 ${st.media}건</span></p>` +
+      `<p class="ana-note">${esc(st.note)}</p>${cand}${todo}` +
+      (w.others ? `<p class="ana-others"><b>그 밖에</b> ${esc(w.others)}</p>` : '');
+  }
+  function analysis() {
+    const box = $('analysis'); if (!box) return;
+    fetch('data/ew-feed/weekly.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : Promise.reject(r.status)).then(d => {
+      if (!d.weeks || !d.weeks.length) return;
+      const ws = d.weeks.slice().sort((a, b) => b.week.localeCompare(a.week));
+      const head = w => `<summary><span class="wk">${esc(w.label)}</span> 주간 분석 <small>수집 ${w.total}건 · 정부 ${w.gov}건 · ${esc(w.written)} 작성</small></summary>`;
+      box.innerHTML = `<header><span class="feed-badge">AI 초안 · 연구자 검토 후 게시</span><h3 id="feed-ana-title">주간 분석</h3>` +
+        `<p>한 주 수집분을 보고서의 세 하위전력체계와 관찰 신호에 맞춰 읽은 결과입니다. 미검증 보도를 바탕으로 한 판단이므로 근거로 쓰기 전에 원문을 확인합니다.</p></header>` +
+        ws.map((w, i) => `<details class="ana-week"${i ? '' : ' open'}>${head(w)}<div class="ana-body">${weekHtml(w)}</div></details>`).join('') +
+        (ws.length > 1 ? '' : '<p class="ana-past">지난 주 분석은 다음 주부터 접힌 상태로 쌓입니다.</p>');
+      box.hidden = false;
+    }).catch(() => {});
+  }
+  analysis();
+
   fetch('data/ew-feed/feed.json', { cache: 'no-cache' })
     .then(r => r.ok ? r.json() : Promise.reject(r.status))
     .then(init)

@@ -1,0 +1,212 @@
+{
+ "updated": "2026.12.15",
+ "weeks": [
+  {
+   "week": "2026-12-08~2026-12-14",
+   "label": "12.8~12.14",
+   "written": "2026.12.15",
+   "total": 31,
+   "gov": 0,
+   "lead": "이번 주는 KAI의 KF-21 근접 호위 전자전기(KF-21EJ) 콘셉트 공개 보도가 국내외에서 가장 많이 나왔습니다. 다만 정부 발표는 0건이어서, 소요·예산·기술과제 같은 공식 신호는 바뀌지 않았습니다.",
+   "highlights": [
+    {
+     "sys": "ej",
+     "title": "KAI, K-DEX 2026에서 KF-21 근접 호위 전자전기 콘셉트 공개",
+     "summary": "재머 3기를 다는 KF-21EJ 구상이 소개됐고, 국내외 매체 9건이 다뤘습니다. 업체 차원의 구상 제시이며 군의 소요 결정이나 사업 착수를 뜻하지는 않습니다.",
+     "maps": [
+      [
+       "#history-detail-ej",
+       "근접 호위(EJ) 추진 경로"
+      ],
+      [
+       "#ej-case-comparison",
+       "획득사례 비교"
+      ]
+     ],
+     "check": "media",
+     "refs": [
+      {
+       "title": "K-DEX 2026: KAI outlines KF-21 escort jammer concept",
+       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQzgzZXBuUEVuOFAzRGdLdGVWTjdqaFFjUWktLTRROXZXQV9hREdkYXo3REc2b2wxOGIzZ3BrZEplcFpRYkQ4dXd0dVF4cnBNTUdaSFhqbHhOLUtmOElNWTNwTFhhRDR4WkZGaTV3Yjdkd3NXc0g3UjdQQUlnLUxHNDhvc3hIV3FkZ2FUQUlabi1vYmxwZEdVN0hNS0NFa191ZHRjWElNU055VFFveTYyQlN4YXc2ajRwd051eWlUM2dldw?oc=5",
+       "src": "Janes Defence Intelligence",
+       "date": "2026-12-10"
+      },
+      {
+       "title": "적 방공망 뚫는 KF-21 전자전기…KAI, 재머 3기 탑재형 첫선",
+       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1QSmJFbG0wYUF1djlhQ1hjemRmME9Qb05ZS0lMZVNYRXdHdGF5eHlPbnkyWDZwaWRwQjBaZGdVSmNkQUdFTF9oRVllRXZwelphbl82NjRnUk4yNWlraEFzYS1TYjNmdWhNQkU4?oc=5",
+       "src": "한국신용신문",
+       "date": "2026-12-10"
+      },
+      {
+       "title": "KAI, 전파 교란기 3개 단 KF-21 전자전기 콘셉트 공개",
+       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQeDVNSUZqbnVkV1lpaGg1eXZBY0NhMjk2a2RSOF96S2xhN0VvbDlZcVZwSVhrbGlhTnhfWmhnUS0yUXNKUGF1ejZzTS1ORUM2NmhObHdVY3dXZzRjQ1FXQVpkSEkzcEphSUJzZXRKbmlCc3JTbmM0UHZSQU43SHVZNW9B?oc=5",
+       "src": "글로벌이코노믹",
+       "date": "2026-12-12"
+      }
+     ]
+    },
+    {
+     "sys": "ej",
+     "title": "미 해군 F/A-XX 2040년 지연 전망, EA-18G 운용 연장 부담",
+     "summary": "차세대 함재 전투기 지연으로 EA-18G가 더 오래 버텨야 한다는 분석이 나왔고, 노스롭그러먼은 EA-18G·P-8A 지원 계약(1억 3,420만 달러)을 받았다고 보도됐습니다.",
+     "maps": [
+      [
+       "#ea18g-evidence-summary",
+       "EA-18G 비교 근거"
+      ],
+      [
+       "#s-timely",
+       "EJ 적기 확보"
+      ]
+     ],
+     "check": "media",
+     "refs": [
+      {
+       "title": "F/A-XX delayed until 2040: US Navy Super Hornets and Growlers will have to hold out against China’s J-20, J-35 and J-36",
+       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOODNuRGdhQm16TUQ2VW5ETlRiQllFb05PbTV6VWQyeWY1NEsxWGZRTFBwd2Z2U0V3Ym9iQWJIMUZNZDFrdjNvMlNEbDkyanQzdlZrdG5wVEtCVXIwTWNNVzc5TXFOakhnenpzUHE2N3VIV1ZCQlF1MkN5eHRVVTFrM3lpbmxTbXQ4LVE?oc=5",
+       "src": "Meta-Defense",
+       "date": "2026-12-12"
+      },
+      {
+       "title": "Northrop Grumman Receives $134.2 Million Navy Contract For EA-18G And P-8A Fleet Support",
+       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObGNVc290SDhHS1JxME5CbGVHTjB1RkFvM3lNdEVGZXBaM1Jyc09VcGRKMXB3c3RhcmxuRFIzSGwtVDZQMHE3Uzg1ZnhUbk5fVnpTaERrRVc1X2QzeDQxTmJoVDM2YVY0eXhrU2oxYjFycnh3OUFtemg5bk9CV181RUpLV0N4aFBwcjNtcUNxakxhcGtKRGtJNmZDRl9VWjZXS2NUa3VsM3l0MFE?oc=5",
+       "src": "Pulse 2.0",
+       "date": "2026-12-10"
+      }
+     ]
+    },
+    {
+     "sys": "spj",
+     "title": "L3Harris, F-16용 Viper Shield 5억 4,400만 달러 계약",
+     "summary": "F-16 내장형 전자전 체계 생산 확대 계약입니다. 같은 주에 영국 정부가 F-35 전자전 성능개량 비용 수치를 공개하지 않았다는 보도도 있었습니다.",
+     "maps": [
+      [
+       "#history-detail-spj",
+       "현용 전력의 자체보호"
+      ]
+     ],
+     "check": "company",
+     "refs": [
+      {
+       "title": "L3Harris Receives $544M Contract to Deliver Viper Shield Electronic Warfare Systems",
+       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOYUw0cC03TlVIMjZDWnV1cXR5UDl6VVJ0Z2d2Slp3bkhxeHNJd1JRZi1kSTE1eVg3ZU5LTGpOeHZiY09KdVFSMlY5ak11ZmFfUXVnTDVoVGJpaVg0WDAtY2NZdnRSYlZ4dFR6VEZCRnBZbHlEOFNjTTFobk9BUnBjdHY3TEFlYXg5NFhLQllSaW8zZF84VTlnM28xYXJYQmMtR0lyeldITjRjYVNBcThBcHdnaDRDd3p0MlVj?oc=5",
+       "src": "L3Harris® Fast. Forward.",
+       "date": "2026-12-09"
+      },
+      {
+       "title": "UK withholds F-35 electronic warfare upgrade figures",
+       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTmlnYnBuM2RXR2xRVlRMRUFWODJFX1ZnZ0VHYmhRdjk1MHJJenZuY3lUVy1kbFNCZWVPcWJRSGFkVG4xemV4THA2N1FWcnNIUTk4aFRTbEk5blhOcW9QZTI1RHlFcnEyZlJ0NTlhLUpBMXRXeDMyaE9uUnNhSFVsOThCTm1aQVc0Q0V5bEdB?oc=5",
+       "src": "UK Defence Journal",
+       "date": "2026-12-11"
+      }
+     ]
+    },
+    {
+     "sys": "soj",
+     "title": "해외 원거리 지원 계열 — 미 육군 시험 예정, 인도 획득 재추진",
+     "summary": "미 육군은 장거리 공중 전자전 체계를 내년 봄 시험할 예정이고, 인도 공군은 DRDO 체계를 단 전자전·신호정보 재밍기 3대 획득을 다시 추진한다고 보도됐습니다.",
+     "maps": [
+      [
+       "#history-detail-soj",
+       "원거리 지원(SOJ) 추진 경로"
+      ],
+      [
+       "#s-timely",
+       "주요국 확보 현황"
+      ]
+     ],
+     "check": "media",
+     "refs": [
+      {
+       "title": "Army to Test Long-Range Airborne Electronic Warfare System at Fort Bragg in Spring",
+       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQy0ybWhRc1lLQ0p4OVYyM0tnN0UyOS0zZGh0dE5EWncxbGNQMXV5d2ZXS2ZyZHE1RkFFZXFxOGo5VWFlZmJLVWJTamIyZHc3ZHA2dkhEMjBIamdNeXhkU2d1OEE2X0VYR0dpd2RjUVJpQVZ0MHc3TFFFUjM0RzVzTGwtZ0M?oc=5",
+       "src": "Wisevoter",
+       "date": "2026-12-10"
+      },
+      {
+       "title": "IAF revives bid to acquire 3 electronic warfare aircraft with indigenous DRDO systems",
+       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVWZnWDh2ZnFVWE0teldoN2F5eGtFRGw1TXpTRE9nMkp6cnBFdzZYVzR5VmZXM19WYk9NMnF3TG5QUkZvQk1ob2dHR1dRWHY1X0lyalBiSVdCd1lMMEtPZTU5UGpEb1d3eG5iNjE3MnFrbDdMbzBjQU96RlJRVm9TZlE2Z3lETDNva1FUYy1GTHBkWkNzQ2dybnhpcnVnaEstQVdzTVltb2VMSURfRTdRT0lFMUJta2_SAcQBQVVfeXFMT21PMWp1T2tRbGdfMkpOZ0oyVVJKU01IcDNJcFpJbTBxMl81UkhDZFU4eGItdGRGbWswa3BiY2k4ZnR4ZUpKSDVsMTFsaUFZMHBfUDhNa1VmR3ZTc0YxLVBOT0k5TjdEaXpvYU15WURmTzlMNFl5Mk9OeTk1d01QNGQ4b2U2SGpUSU1HcVVwSHBjVjZTRmdhSC1SOHZLdldyMGZPbW9nRkFrLVlBYUtlTURycVBwRlhQdHBVRThtM0JxcDVvWQ?oc=5",
+       "src": "The Pioneer",
+       "date": "2026-12-14"
+      }
+     ]
+    },
+    {
+     "sys": "emso",
+     "title": "전자전 소프트웨어 갱신 단축 — 미 공군 AI 도구 ‘아누비스’",
+     "summary": "전자전 소프트웨어 갱신 시간을 절반으로 줄인다는 보도입니다. ‘통합이 발명보다 어렵다’는 미 공군 EMS 우세 과제 기사와 함께, 작전사례의 기술환경 변화 흐름과 이어집니다.",
+     "maps": [
+      [
+       "#ops-tech-title",
+       "작전사례에서 본 기술환경 변화"
+      ]
+     ],
+     "check": "media",
+     "refs": [
+      {
+       "title": "Air Force To Slash Electronic Warfare Update Time In Half With New AI, ‘Anubis’",
+       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNb1M4Y0FRbDdZbVdoTm5SdkRNMU9CRTFnVWt5bTFjWnpkZk1na19JZDEtRFgxNktjRDlUMHRqal9TYjdsSFphZThVdG45RWNqdXBvUElkOTNYWjlQd1hYTjNoV2hpb2VnMWc0bVRlaDRrUzhQbEV5dkRpTDAxZ2E5elZ4Y19YQ3kya2FGcVU5UjdZS2F2RjFZ?oc=5",
+       "src": "Aero-News Network",
+       "date": "2026-12-14"
+      },
+      {
+       "title": "‘Integration is harder than invention’: Air Force faces challenges amid push for EMS superiority and software-defined systems",
+       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUEZ0T29FTnRLT25HdTJOZnZwWmtKUVFFazVrTHJSSUJpREpnSXNzVWh5dGpTY1lGZVNJN2VfZ0hsOHJmcmN6YlRqcDZ4RVV5X0lYUjg1YXNPWUIxd1M1WVRoWUNSWlAyX2JIaVhKbWRDRkMwV3dqLUJwdzRtZmxBazM2dTFQengtaUF5ZXhYM2VRdw?oc=5",
+       "src": "DefenseScoop",
+       "date": "2026-12-09"
+      }
+     ]
+    }
+   ],
+   "signals": [
+    {
+     "name": "국방기술기획서 2027판 EJ 착수 표기",
+     "state": "변화 없음",
+     "note": "이번 주 관련 정부 발표 수집 0건"
+    },
+    {
+     "name": "공식 소요 결정",
+     "state": "변화 없음",
+     "note": "KAI 콘셉트 공개는 업체 구상으로, 소요 결정과 구분"
+    },
+    {
+     "name": "EJ 예산 반영",
+     "state": "변화 없음",
+     "note": "관련 신규 수집 없음"
+    },
+    {
+     "name": "합참 전자기전 조직",
+     "state": "변화 없음",
+     "note": "관련 신규 수집 없음"
+    },
+    {
+     "name": "해외 EJ 사업 진척(독일 EK·호주 등)",
+     "state": "강화",
+     "note": "미 해군 EA-18G 운용 연장 부담·지원 계약 보도. 독일 EK·호주 신규 소식은 없음"
+    },
+    {
+     "name": "국내 업체 EJ 구상 공개",
+     "state": "새 신호",
+     "note": "KAI KF-21EJ 콘셉트(재머 3기). 공식 자료 확인 전 ⚠"
+    }
+   ],
+   "systems": {
+    "soj": "국내 신규 정부 발표 없음. 해외에서는 미 육군 장거리 공중 전자전 체계 시험 예정, 인도 재밍기 3대 획득 재추진 보도",
+    "ej": "KAI의 KF-21EJ 콘셉트가 국내외 보도의 중심. 미 해군은 F/A-XX 지연으로 EA-18G를 더 오래 운용해야 한다는 분석",
+    "spj": "L3Harris Viper Shield 5억 4,400만 달러 계약(F-16), 영국 F-35 전자전 성능개량 비용 비공개 보도"
+   },
+   "status": {
+    "gov": 0,
+    "company": 1,
+    "media": 4,
+    "candidates": [],
+    "todo": [
+     "KAI 공식 자료(K-DEX 전시 설명자료·보도자료)에서 KF-21EJ 구상 원문 확인",
+     "미 국방부 계약 공시에서 EA-18G 지원·Viper Shield 계약 원문 확인"
+    ],
+    "note": "정부 원문 확인 0건으로 이번 주 아카이브 등록 후보는 없습니다. 아래 두 건은 원문을 확인하면 후보로 올립니다."
+   },
+   "others": "이란의 미군 드론 전자전 포획 주장(이란 측 일방 주장, 검증 불가 ⚠), 러시아 해병대 드론·전자전 부대 편성, 사브의 K-방산 대드론·전자전 협력 제안, K-DEX 레이저·전자전·드론 협력 보도가 있었습니다."
+  }
+ ]
+}
