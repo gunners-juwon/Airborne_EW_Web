@@ -206,7 +206,7 @@ dialog.lb button{position:absolute;right:6px;top:6px;width:36px;height:36px;bord
 footer{border-top:1px solid var(--line);font-size:12.5px;color:var(--muted)}
 footer .in{padding-block:18px 28px}
 </style>
-<link rel="stylesheet" href="design.css?v=20261215c">
+<link rel="stylesheet" href="design.css?v=20261215d">
 <link rel="stylesheet" href="follow-up.css">
 <style>
 .detail-trigger{background:var(--surface);color:var(--soj);border:1px solid var(--line);border-radius:7px;padding:6px 10px;font:700 .83rem/1.35 var(--f-body);cursor:pointer;max-width:100%;text-align:left}
@@ -1458,7 +1458,7 @@ document.addEventListener('click',()=>{if(!pop.hidden) hide();}); document.addEv
   <div><dt>정부 발표</dt><dd data-feed="gov">—</dd></div>
  </dl>
  <section class="feed-week" data-feed="week" aria-label="이번 주 동향" hidden></section>
- <section class="feed-ana" data-feed="analysis" aria-labelledby="feed-ana-title" hidden></section>
+ <section class="feed-ana" id="feed-ana" data-feed="analysis" aria-labelledby="feed-ana-title" hidden></section>
  <div class="feed-tools" role="group" aria-label="동향 필터">
   <div class="feed-chips" data-feed="cats">
    <button type="button" class="on" data-cat="">전체</button>
@@ -1493,70 +1493,18 @@ document.addEventListener('click',()=>{if(!pop.hidden) hide();}); document.addEv
 
 <section id="s-followup" class="sec" aria-labelledby="follow-title">
  <header class="follow-head">
-  <span class="follow-kicker">제출 이후 · 공개자료 기반</span>
+  <span class="follow-kicker">제출 이후 · 공개자료 기반 · 시나리오 추적</span>
   <h2 id="follow-title">후속 연구·동향</h2>
-  <p>새 동향을 발견하면 제출본의 어느 판단과 관련 있는지 확인합니다. 근거를 확인한 뒤 판단을 유지할지, 수정할지, 추가 확인이 필요한지 기록합니다.</p>
-  <nav class="follow-nav" aria-label="후속 연구 관련 자료">
-   <a href="#s-feed">동향 수집함</a><a href="archive/index.html#archive">공개자료 아카이브</a><a href="#s-concl">제출본 결론</a>
-  </nav>
- </header>
- <ol class="follow-path" aria-label="동향 검토 절차">
-  <li><strong>동향 식별</strong><span>기존 쟁점과 연결</span></li>
-  <li><strong>원문 확인</strong><span>발표 주체·시점·확인 범위</span></li>
-  <li><strong>판단 갱신</strong><span>유지·변경·추가 확인 기록</span></li>
- </ol>
-
- <section aria-labelledby="follow-questions-title">
-  <div class="follow-overview">
-   <h3 id="follow-questions-title">어떤 논리를 축적할 것인가</h3>
-   <p>아래 세 쟁점은 제출본의 공개 근거를 바탕으로 잡은 출발점입니다. 새 원문이 확인되면 해당 쟁점에 확인 내용과 판단 변화를 덧붙입니다.</p>
-  </div>
-  <ul class="follow-jump" aria-label="쟁점 바로가기">
-   <li><a href="#follow-ej-goal">목표의 정의</a></li>
-   <li><a href="#follow-case-basis">해외 사례의 비교 기준</a></li>
-   <li><a href="#follow-research-signal">연구 관심의 변화</a></li>
-  </ul>
-
-  <article class="follow-topic" id="follow-ej-goal">
-   <span class="follow-tag open">추가 확인</span>
-   <h4>보도된 ‘2030년대 중반’은 어느 이정표인가?</h4>
-   <dl class="follow-cells">
-    <div><dt>확인된 자료</dt><dd>국정감사 보도에서 목표 시기를 확인했습니다. 기술기획서는 기술과제 단계에 대한 별도의 근거입니다.</dd></div>
-    <div><dt>현재 판단</dt><dd>보도에 나온 목표 시기와 연구 기준연도인 2035년을 구분합니다. 목표가 어떤 이정표를 가리키는지는 공개자료에서 미확인입니다.</dd></div>
-    <div><dt>판단을 갱신할 근거</dt><dd>목표 시기와 해당 이정표가 같은 공식 공개자료에 명시되면, 목표의 범위와 출처를 갱신합니다.</dd></div>
-   </dl>
-   <p class="follow-source"><a href="#ej-goal-evidence">제출본의 목표 검토</a><a class="ref" href="#언-63" aria-label="국정감사 보도 언-63">언-63</a><a class="ref off" href="#정-13" aria-label="기술기획서 정-13">정-13</a></p>
-  </article>
-
-  <article class="follow-topic" id="follow-case-basis">
-   <span class="follow-tag">판단 유지</span>
-   <h4>해외 사례에서 같은 단계끼리 비교할 수 있는가?</h4>
-   <dl class="follow-cells">
-    <div><dt>확인된 자료</dt><dd>제출본은 미국의 초도작전능력 달성 기록과 독일의 제조사 발표 인증 목표를 나란히 정리했습니다.</dd></div>
-    <div><dt>현재 판단</dt><dd>이정표의 정의와 달성 여부가 서로 다릅니다. 비교표에는 연도와 함께 단계명, 발표 주체, 목표·달성 상태를 표시합니다.</dd></div>
-    <div><dt>판단을 갱신할 근거</dt><dd>같은 의미의 이정표에 대해 양쪽의 공개 근거가 확보되면, 동일한 기준으로 비교할 수 있는 항목을 추가합니다.</dd></div>
-   </dl>
-   <p class="follow-source"><a href="#ej-case-comparison">제출본의 획득사례 비교표</a></p>
-  </article>
-
-  <article class="follow-topic" id="follow-research-signal">
-   <span class="follow-tag open">추가 확인</span>
-   <h4>학술행사의 발표 주제는 어떻게 달라지는가?</h4>
-   <dl class="follow-cells">
-    <div><dt>확인된 자료</dt><dd>제출본에서 2025–2026년 공개 발표 제목 70건을 분류한 결과, AI·인지 전자전은 15건(21%)이었습니다.</dd></div>
-    <div><dt>현재 판단</dt><dd>이 수치는 공개 행사에서 드러난 주제별 관심을 읽는 지표입니다. 집계 기준은 발표 제목과 해당 기간의 전체 발표 건수입니다.</dd></div>
-    <div><dt>판단을 갱신할 근거</dt><dd>다음 공개 프로그램을 같은 분류 기준으로 집계하고, 행사별 건수와 전체 비중을 함께 비교해 변화가 이어지는지 확인합니다.</dd></div>
-   </dl>
-   <p class="follow-source"><a href="#seminar-ranking-title">제출본의 발표 주제 집계</a><a class="ref off" href="#학-18" aria-label="학술행사 자료 학-18">학-18</a></p>
-  </article>
- </section>
-
- <section class="follow-log" aria-labelledby="follow-log-title">
-  <h3 id="follow-log-title">판단 기록</h3>
-  <ol>
-   <li><time datetime="2026-12-06">2026.12.6 자료 기준</time> · 제출본을 바탕으로 <a href="#follow-ej-goal">목표의 정의</a>, <a href="#follow-case-basis">해외 사례의 비교 기준</a>, <a href="#follow-research-signal">연구 관심의 변화</a> 세 쟁점을 등록했습니다. 위 판단은 제출본의 공개자료에 근거합니다.</li>
+  <p>제출본의 결론(시나리오 A·B, 제언 4개, 점검 일정)을 기준선으로 두고, 새로 확인한 공개자료가 결론을 어느 쪽으로 움직이는지 쌓아 갑니다.</p>
+  <ol class="fu-flow" aria-label="동향이 판단으로 이어지는 흐름">
+   <li><a href="#s-feed"><b>동향 수집함</b><span>매일 자동 수집 · 원자료</span></a></li>
+   <li><a href="#feed-ana"><b>주간 분석</b><span>매주 · 어느 신호·제언에 닿았나</span></a></li>
+   <li><a href="#follow-title"><b>후속 연구</b><span>판단이 바뀔 때 · 결론의 위치</span></a></li>
   </ol>
- </section>
+ </header>
+ <div class="fu-board" data-follow="board" hidden></div>
+ <p class="fu-fallback" data-follow="fallback">추적판을 불러오는 중입니다. 표시되지 않으면 <a href="data/followup.json">데이터(JSON)</a>를 확인하세요. 제출본의 기준은 <a href="#s-concl">결론</a>과 <a href="#s-rec">정책 제언·점검 일정</a>에 있습니다.</p>
+ <p class="fu-rule">운영 원칙: 공개자료만 씁니다. 정부 원문을 확인한 근거만 시나리오 위치를 움직이고, 업체 발표·보도는 보조 근거로만 쌓습니다. 팀 의견·협의 결과는 이 공개 화면에 두지 않습니다.</p>
 </section>
 
 <section id="s-method" class="sec">
@@ -4164,7 +4112,7 @@ d.addEventListener('click',function(e){if(e.target===d)d.close();});
 d.addEventListener('close',function(){if(last)last.focus();});})();
 </script>
 <footer><div class="in">「국방 인공지능과 디지털 기술」 개인 프로젝트 · 공개자료만 사용 · 기준일 2026.12.6 <a id="section-top-link" href="#top">맨 위로 ↑</a></div></footer>
-<script src="section-navigation.js?v=20261215c"></script>
+<script src="section-navigation.js?v=20261215d"></script>
 
 <script>
 (function () {
@@ -4179,6 +4127,7 @@ d.addEventListener('close',function(){if(last)last.focus();});})();
   details.classList.add('period-ready');
 })();
 </script>
-<script src="theme-toggle.js?v=20261215c"></script>
-<script src="ew-feed.js?v=20261215c" defer></script>
+<script src="theme-toggle.js?v=20261215d"></script>
+<script src="ew-feed.js?v=20261215d" defer></script>
+<script src="followup.js?v=20261215d" defer></script>
 </body></html>

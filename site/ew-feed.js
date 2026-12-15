@@ -101,7 +101,7 @@
       const maps = h.maps.map(([href, t]) => `<a href="${esc(href)}">${esc(t)}</a>`).join(' · ');
       const refs = h.refs.map(r => `<li><a href="${esc(r.url)}" target="_blank" rel="noopener noreferrer">${esc(r.title)}</a> <span>${esc(r.src)} · ${esc(r.date.slice(5).replace('-', '.'))}</span></li>`).join('');
       return `<li class="ana-hl s-${s[1]}"><div class="ana-hl-top"><span class="n">${i + 1}</span><span class="tag s-${s[1]}">${s[0]}</span><span class="chk ${c[1]}">${c[0]}</span></div>` +
-        `<h5>${esc(h.title)}</h5><p>${esc(h.summary)}</p><p class="map"><b>보고서 연결</b> ${maps}</p>` +
+        `<h5>${esc(h.title)}</h5><p>${esc(h.summary)}</p><p class="map"><b>보고서 연결</b> ${maps}</p>${(h.impact || []).length ? `<p class="map"><b>후속 연구</b> <a href="#follow-title">${h.impact.map(esc).join(' · ')} 근거로 반영</a></p>` : ''}` +
         `<details><summary>근거 기사 ${h.refs.length}건</summary><ul class="ana-refs">${refs}</ul></details></li>`;
     }).join('');
     const sig = w.signals.map(g => `<tr><th scope="row">${esc(g.name)}</th><td><span class="st ${ST[g.state] || 'same'}">${esc(g.state)}</span></td><td>${esc(g.note)}</td></tr>`).join('');
