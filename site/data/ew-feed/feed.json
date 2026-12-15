@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-15 07:14 KST",
+ "updated": "2026-12-15 12:53 KST",
  "today": "2026-12-15",
- "added": 11,
+ "added": 1,
  "verified": false,
  "note": "키워드 자동 수집 결과(미검증). 원문 확인 후 아카이브에 반영.",
  "labels": {
@@ -26,15 +26,15 @@
   "2026-12"
  ],
  "stats": {
-  "total": 35,
-  "last7": 32,
-  "last30": 35,
+  "total": 36,
+  "last7": 33,
+  "last30": 36,
   "gov": 0,
   "cat": {
    "soj": 1,
    "ej": 11,
    "spj": 6,
-   "emso": 17
+   "emso": 18
   },
   "region": {
    "kr": 8,
@@ -43,11 +43,32 @@
    "cn": 1,
    "ru": 1,
    "jp": 0,
-   "me": 6,
+   "me": 5,
    "nk": 0
   }
  },
  "items": [
+  {
+   "id": "ab5ef61115e4",
+   "date": "2026-12-15",
+   "time": "08:52",
+   "title": "공대 입결 상위 10곳 중 6곳은 AI·반도체·전자전기…채용연계 학과 강세",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1IQTE1aWktRmlCdDllNWxCNDFvUWZ5R1RWTEo5d0drck9VWURhenpTb05jRTlHMlk5VmZfYm9rZ2tuWVZ2ODBlWkE3X3ZNenQ3S1FCbXlpOFVnQQ?oc=5",
+   "src": "뉴스1",
+   "kind": "media",
+   "lang": "ko",
+   "excerpt": "",
+   "score": 6.5,
+   "cat": [
+    "emso"
+   ],
+   "region": [],
+   "keys": [
+    "전자전",
+    "전자전기"
+   ],
+   "first": "2026-12-15"
+  },
   {
    "id": "d052a7110e67",
    "date": "2026-12-15",
@@ -241,8 +262,7 @@
     "ej"
    ],
    "region": [
-    "kr",
-    "me"
+    "kr"
    ],
    "keys": [
     "electronic warfare",
