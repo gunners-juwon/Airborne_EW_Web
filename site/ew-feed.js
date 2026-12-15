@@ -8,10 +8,6 @@
 
   const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const safeUrl = u => /^https?:\/\//i.test(u || '') ? u : '#';
-  // 영문 기사: Google 번역으로 열기(기사 직접 링크는 페이지 번역, Google 뉴스 경유 링크는 제목 번역)
-  const koUrl = x => /^https?:\/\/news\.google\.com\//i.test(x.url || '')
-    ? 'https://translate.google.com/?sl=en&tl=ko&op=translate&text=' + encodeURIComponent(x.title)
-    : 'https://translate.google.com/translate?sl=auto&tl=ko&u=' + encodeURIComponent(x.url);
   const daysAgo = n => { const d = new Date(Date.now() + 9 * 3600e3 - n * 864e5); return d.toISOString().slice(0, 10); };
 
   function filtered() {
@@ -21,7 +17,7 @@
     return data.items.filter(x =>
       (!cat || x.cat.includes(cat)) && (!region || x.region.includes(region)) &&
       (!gov || x.kind === 'gov') && (!since || x.date >= since) &&
-      (!q || `${x.title} ${x.src} ${x.excerpt} ${(x.keys || []).join(' ')}`.toLowerCase().includes(q)));
+      (!q || `${x.title} ${x.title_ko || ''} ${x.src} ${x.excerpt} ${(x.keys || []).join(' ')}`.toLowerCase().includes(q)));
   }
 
   function render() {
@@ -35,9 +31,10 @@
         x.region.map(k => `<span>${esc(L.region[k])}</span>`).join('');
       return `<li style="--c:${CAT[c]}"><div class="meta"><time datetime="${esc(x.date)}">${esc(x.date)}</time>` +
         `<span class="${x.kind === 'gov' ? 'gov' : ''}">${x.kind === 'gov' ? '정부 발표 · ' : ''}${esc(x.src)}</span></div>` +
-        `<a class="t" href="${esc(safeUrl(x.url))}" target="_blank" rel="noopener noreferrer">${esc(x.title)}</a>` +
+        (x.title_ko ? `<a class="t has-ko" href="${esc(safeUrl(x.url))}" target="_blank" rel="noopener noreferrer" data-ko="${esc(x.title_ko)}" aria-describedby="ko-${esc(x.id)}">${esc(x.title)}</a><span class="ko-line" id="ko-${esc(x.id)}" lang="ko">${esc(x.title_ko)} <em>자동 번역</em></span>` :
+          `<a class="t" href="${esc(safeUrl(x.url))}" target="_blank" rel="noopener noreferrer">${esc(x.title)}</a>`) +
         (x.excerpt ? `<p class="ex">${esc(x.excerpt)}</p>` : '') +
-        `<div class="feed-tags">${tags}${x.lang === 'en' ? `<a class="ko" href="${esc(koUrl(x))}" target="_blank" rel="noopener noreferrer" title="Google 번역으로 열기">한글로 보기 ↗</a>` : ''}</div></li>`;
+        `<div class="feed-tags">${tags}</div></li>`;
     }).join('');
     $('empty').hidden = list.length > 0;
     $('more').hidden = list.length <= shown;

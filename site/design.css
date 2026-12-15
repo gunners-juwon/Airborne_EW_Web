@@ -1740,3 +1740,13 @@ body,body *{word-break:keep-all;overflow-wrap:break-word}
 .ana-past{font-size:12px;color:var(--muted);margin:10px 0 0}
 @media (max-width:720px){.ana-hls{grid-template-columns:1fr}.ana-sys li{grid-template-columns:1fr;gap:2px}.ana-tbl tbody th{min-width:120px}}
 @media (max-width:720px){.ana-tbl table,.ana-tbl tbody,.ana-tbl tr,.ana-tbl th,.ana-tbl td{display:block;width:auto}.ana-tbl thead{display:none}.ana-tbl tr{border-bottom:1px solid var(--line);padding:8px 0}.ana-tbl th,.ana-tbl td{border:0;padding:2px 4px;background:none!important}.ana-tbl tbody th{min-width:0}.ana-tbl td:nth-child(2){display:inline-block}.ana-tbl td:nth-child(3){color:var(--muted)}}
+/* 영문 제목 한글 자동 번역: PC는 마우스를 올리면 말풍선, 터치 기기는 제목 아래 한 줄 */
+.feed-list li{position:relative}
+.feed-list .ko-line{display:block;margin:-2px 0 4px;font-size:13px;color:var(--muted);line-height:1.45;word-break:keep-all}
+.feed-list .ko-line em{font-style:normal;font-size:11px;border:1px solid var(--line);border-radius:999px;padding:0 6px;margin-left:4px;white-space:nowrap}
+@media (hover:hover) and (pointer:fine){
+ .feed-list .ko-line{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;margin:0}
+ .feed-list a.t.has-ko{position:relative}
+ .feed-list a.t.has-ko:hover::after,.feed-list a.t.has-ko:focus-visible::after{content:attr(data-ko) "  · 자동 번역";position:absolute;left:0;top:calc(100% + 6px);z-index:20;max-width:min(640px,100%);width:max-content;padding:8px 11px;border-radius:8px;background:var(--hero);color:#fff;font-weight:500;font-size:13.5px;line-height:1.5;box-shadow:0 6px 18px rgba(0,0,0,.18);word-break:keep-all;white-space:normal;pointer-events:none}
+ .feed-list a.t.has-ko:hover{text-decoration:underline dotted}
+}

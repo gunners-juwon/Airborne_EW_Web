@@ -219,6 +219,40 @@ def collect(cfg, days, offline=None):
     return items, status
 
 
+TR_URL = "https://translate.googleapis.com/translate_a/single"
+
+
+def translate_ko(text, timeout=15):
+    """영문 제목 → 한글(무료 비공식 번역 주소). 실패하면 None — 화면에는 영문만 보임."""
+    q = urllib.parse.urlencode({"client": "gtx", "sl": "en", "tl": "ko", "dt": "t", "q": text})
+    req = urllib.request.Request(f"{TR_URL}?{q}", headers={"User-Agent": UA})
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+        data = json.loads(r.read().decode("utf-8"))
+    out = "".join(seg[0] for seg in (data[0] or []) if seg and seg[0]).strip()
+    return out or None
+
+
+def add_ko(items, limit=150, pause=0.6):
+    """한글 제목이 없는 영문 항목만 번역. 연속 3회 실패하면 이번 실행은 멈춤(다음 날 재시도)."""
+    done = fail = 0
+    for x in items:
+        if done >= limit or fail >= 3:
+            break
+        if x.get("lang") != "en" or x.get("title_ko"):
+            continue
+        try:
+            ko = translate_ko(x["title"])
+            fail = 0
+            if ko and ko != x["title"]:
+                x["title_ko"] = ko
+                done += 1
+        except Exception as e:  # 막히거나 형식이 바뀌어도 수집은 계속
+            fail += 1
+            print("  번역 실패:", type(e).__name__, str(e)[:80])
+        time.sleep(pause)
+    return done
+
+
 def reclass(cfg, lst):
     """설정이 바뀌면 저장된 항목의 분류를 다시 매기고, 제외어에 걸리면 뺀다."""
     out = []
@@ -231,6 +265,10 @@ def reclass(cfg, lst):
             x.update(cat=r["cat"], region=r["region"], keys=r["keys"])
         out.append(x)
     return out
+
+
+TRANSLATE = True
+TR_COUNT = [0]
 
 
 def merge(cfg, new):
@@ -252,6 +290,8 @@ def merge(cfg, new):
             seen[it["id"]] = dict(it, first=datetime.now(KST).strftime("%Y-%m-%d"))
             added += 1
         cur["items"] = sorted(seen.values(), key=lambda x: (x["date"], x["time"]), reverse=True)
+        if TRANSLATE:
+            TR_COUNT[0] += add_ko(cur["items"], limit=max(0, 150 - TR_COUNT[0]))
         save(p, cur)
     # 최근 keep_days 묶음
     cut = (datetime.now(KST) - timedelta(days=cfg["keep_days"])).strftime("%Y-%m")
@@ -269,7 +309,10 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--days", type=int, default=3)
     ap.add_argument("--offline", help="수집원 id.xml 샘플 폴더(시험용)")
+    ap.add_argument("--no-translate", action="store_true", help="영문 제목 한글 번역 생략")
     a = ap.parse_args()
+    global TRANSLATE
+    TRANSLATE = not (a.no_translate or a.offline)
     cfg = load(CFG, None)
     if not cfg:
         sys.exit("설정 파일을 읽을 수 없음: " + CFG)
@@ -298,7 +341,7 @@ def main():
     save(os.path.join(OUT, "feed.json"), feed)
     save(os.path.join(OUT, "status.json"), {"updated": feed["updated"], "sources": status})
     ok = sum(s["ok"] for s in status)
-    print(f"수집원 {ok}/{len(status)} 성공, 신규 {added}건, 게시 {len(items)}건")
+    print(f"수집원 {ok}/{len(status)} 성공, 신규 {added}건, 게시 {len(items)}건, 제목 번역 {TR_COUNT[0]}건")
     for s in status:
         if not s["ok"]:
             print("  실패:", s["id"], s.get("err", ""))
