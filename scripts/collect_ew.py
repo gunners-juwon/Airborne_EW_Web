@@ -219,17 +219,54 @@ def collect(cfg, days, offline=None):
     return items, status
 
 
-TR_URL = "https://translate.googleapis.com/translate_a/single"
-
-
-def translate_ko(text, timeout=15):
-    """영문 제목 → 한글(무료 비공식 번역 주소). 실패하면 None — 화면에는 영문만 보임."""
-    q = urllib.parse.urlencode({"client": "gtx", "sl": "en", "tl": "ko", "dt": "t", "q": text})
-    req = urllib.request.Request(f"{TR_URL}?{q}", headers={"User-Agent": UA})
+def _get_json(url, timeout=15):
+    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"})
     with urllib.request.urlopen(req, timeout=timeout) as r:
-        data = json.loads(r.read().decode("utf-8"))
-    out = "".join(seg[0] for seg in (data[0] or []) if seg and seg[0]).strip()
-    return out or None
+        return json.loads(r.read().decode("utf-8"))
+
+
+def _tr_gtx(text):
+    q = urllib.parse.urlencode({"client": "gtx", "sl": "en", "tl": "ko", "dt": "t", "q": text})
+    d = _get_json("https://translate.googleapis.com/translate_a/single?" + q)
+    return "".join(seg[0] for seg in (d[0] or []) if seg and seg[0])
+
+
+def _tr_dict(text):
+    q = urllib.parse.urlencode({"client": "dict-chrome-ex", "sl": "en", "tl": "ko", "q": text})
+    d = _get_json("https://clients5.google.com/translate_a/t?" + q)
+    x = d[0] if isinstance(d, list) else d
+    return x[0] if isinstance(x, list) else x
+
+
+def _tr_mymemory(text):
+    q = urllib.parse.urlencode({"q": text, "langpair": "en|ko"})
+    d = _get_json("https://api.mymemory.translated.net/get?" + q)
+    if str(d.get("responseStatus")) != "200":
+        raise RuntimeError(d.get("responseDetails", "mymemory error"))
+    return d["responseData"]["translatedText"]
+
+
+# 무료 번역 주소 — 앞의 것이 막히면(429 등) 다음 것으로 넘어감
+ENGINES = [("google", _tr_gtx), ("google-dict", _tr_dict), ("mymemory", _tr_mymemory)]
+TR_USED = {}
+
+
+def translate_ko(text):
+    """영문 제목 → 한글. 모든 주소가 실패하면 예외 — 화면에는 영문만 보임."""
+    last = None
+    while ENGINES:
+        name, fn = ENGINES[0]
+        try:
+            out = html.unescape((fn(text) or "").strip())
+            if out:
+                TR_USED[name] = TR_USED.get(name, 0) + 1
+                return out
+            raise RuntimeError("empty")
+        except Exception as e:
+            last = e
+            print(f"  번역 주소 전환: {name} 실패({type(e).__name__}: {str(e)[:60]})")
+            ENGINES.pop(0)  # 이번 실행에서는 이 주소를 다시 쓰지 않음
+    raise RuntimeError(f"모든 번역 주소 실패: {last}")
 
 
 def add_ko(items, limit=150, pause=0.6):
@@ -241,6 +278,8 @@ def add_ko(items, limit=150, pause=0.6):
         if x.get("lang") != "en" or x.get("title_ko"):
             continue
         try:
+            if not ENGINES:
+                break
             ko = translate_ko(x["title"])
             fail = 0
             if ko and ko != x["title"]:
@@ -341,7 +380,7 @@ def main():
     save(os.path.join(OUT, "feed.json"), feed)
     save(os.path.join(OUT, "status.json"), {"updated": feed["updated"], "sources": status})
     ok = sum(s["ok"] for s in status)
-    print(f"수집원 {ok}/{len(status)} 성공, 신규 {added}건, 게시 {len(items)}건, 제목 번역 {TR_COUNT[0]}건")
+    print(f"수집원 {ok}/{len(status)} 성공, 신규 {added}건, 게시 {len(items)}건, 제목 번역 {TR_COUNT[0]}건 {TR_USED}")
     for s in status:
         if not s["ok"]:
             print("  실패:", s["id"], s.get("err", ""))
