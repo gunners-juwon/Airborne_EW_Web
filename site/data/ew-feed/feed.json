@@ -26,15 +26,15 @@
   "2026-12"
  ],
  "stats": {
-  "total": 36,
-  "last7": 33,
-  "last30": 36,
+  "total": 35,
+  "last7": 32,
+  "last30": 35,
   "gov": 0,
   "cat": {
    "soj": 1,
    "ej": 11,
    "spj": 6,
-   "emso": 18
+   "emso": 17
   },
   "region": {
    "kr": 8,
@@ -48,27 +48,6 @@
   }
  },
  "items": [
-  {
-   "id": "ab5ef61115e4",
-   "date": "2026-12-15",
-   "time": "08:52",
-   "title": "공대 입결 상위 10곳 중 6곳은 AI·반도체·전자전기…채용연계 학과 강세",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1IQTE1aWktRmlCdDllNWxCNDFvUWZ5R1RWTEo5d0drck9VWURhenpTb05jRTlHMlk5VmZfYm9rZ2tuWVZ2ODBlWkE3X3ZNenQ3S1FCbXlpOFVnQQ?oc=5",
-   "src": "뉴스1",
-   "kind": "media",
-   "lang": "ko",
-   "excerpt": "",
-   "score": 6.5,
-   "cat": [
-    "emso"
-   ],
-   "region": [],
-   "keys": [
-    "전자전",
-    "전자전기"
-   ],
-   "first": "2026-12-15"
-  },
   {
    "id": "d052a7110e67",
    "date": "2026-12-15",
@@ -290,7 +269,7 @@
    "kind": "media",
    "lang": "ko",
    "excerpt": "",
-   "score": 7.0,
+   "score": 7,
    "cat": [
     "ej"
    ],
@@ -383,7 +362,7 @@
    "kind": "media",
    "lang": "en",
    "excerpt": "",
-   "score": 6.0,
+   "score": 6,
    "cat": [
     "ej"
    ],
@@ -406,7 +385,7 @@
    "kind": "media",
    "lang": "en",
    "excerpt": "",
-   "score": 5.0,
+   "score": 5,
    "cat": [
     "ej"
    ],
@@ -429,7 +408,7 @@
    "kind": "media",
    "lang": "ko",
    "excerpt": "",
-   "score": 7.0,
+   "score": 7,
    "cat": [
     "ej"
    ],
@@ -543,7 +522,7 @@
    "kind": "media",
    "lang": "en",
    "excerpt": "",
-   "score": 6.0,
+   "score": 6,
    "cat": [
     "spj"
    ],
@@ -612,7 +591,7 @@
    "kind": "media",
    "lang": "ko",
    "excerpt": "",
-   "score": 8.0,
+   "score": 8,
    "cat": [
     "ej"
    ],
@@ -660,7 +639,7 @@
    "kind": "media",
    "lang": "en",
    "excerpt": "",
-   "score": 5.0,
+   "score": 5,
    "cat": [
     "ej"
    ],
@@ -704,7 +683,7 @@
    "kind": "media",
    "lang": "en",
    "excerpt": "",
-   "score": 5.0,
+   "score": 5,
    "cat": [
     "spj"
    ],
@@ -791,7 +770,7 @@
    "kind": "media",
    "lang": "en",
    "excerpt": "",
-   "score": 6.0,
+   "score": 6,
    "cat": [
     "spj"
    ],
@@ -861,7 +840,7 @@
    "kind": "media",
    "lang": "en",
    "excerpt": "",
-   "score": 4.0,
+   "score": 4,
    "cat": [
     "emso"
    ],
