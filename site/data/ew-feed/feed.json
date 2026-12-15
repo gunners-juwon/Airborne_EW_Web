@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-16 07:23 KST",
+ "updated": "2026-12-16 07:47 KST",
  "today": "2026-12-16",
- "added": 4,
+ "added": 0,
  "verified": false,
  "note": "키워드 자동 수집 결과(미검증). 원문 확인 후 아카이브에 반영.",
  "labels": {
@@ -26,15 +26,15 @@
   "2026-12"
  ],
  "stats": {
-  "total": 39,
-  "last7": 36,
-  "last30": 39,
+  "total": 37,
+  "last7": 34,
+  "last30": 37,
   "gov": 0,
   "cat": {
    "soj": 1,
    "ej": 12,
    "spj": 6,
-   "emso": 20
+   "emso": 18
   },
   "region": {
    "kr": 10,
@@ -90,48 +90,6 @@
    ],
    "keys": [
     "전자전"
-   ],
-   "first": "2026-12-16"
-  },
-  {
-   "id": "567b07808485",
-   "date": "2026-12-15",
-   "time": "09:56",
-   "title": "공대 입결 상위 모집단위 60%가 AI·컴퓨터·반도체·전자전기",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9hb1JSd0NJQnpMNE1BcEN5Z0htV2Fhb29RejJEZjAwVEdDLTZmaVVlOWdQcktOUl9aRW5LeEVLenRyRnc2VlcydGtuY3VET0ZfSlM4RG9mbllpUVlXZWdQa0Rfd281SWc?oc=5",
-   "src": "E동아",
-   "kind": "media",
-   "lang": "ko",
-   "excerpt": "",
-   "score": 6.5,
-   "cat": [
-    "emso"
-   ],
-   "region": [],
-   "keys": [
-    "전자전",
-    "전자전기"
-   ],
-   "first": "2026-12-16"
-  },
-  {
-   "id": "ab5ef61115e4",
-   "date": "2026-12-15",
-   "time": "08:52",
-   "title": "공대 입결 상위 10곳 중 6곳은 AI·반도체·전자전기…채용연계 학과 강세",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1IQTE1aWktRmlCdDllNWxCNDFvUWZ5R1RWTEo5d0drck9VWURhenpTb05jRTlHMlk5VmZfYm9rZ2tuWVZ2ODBlWkE3X3ZNenQ3S1FCbXlpOFVnQQ?oc=5",
-   "src": "뉴스1",
-   "kind": "media",
-   "lang": "ko",
-   "excerpt": "",
-   "score": 6.5,
-   "cat": [
-    "emso"
-   ],
-   "region": [],
-   "keys": [
-    "전자전",
-    "전자전기"
    ],
    "first": "2026-12-16"
   },

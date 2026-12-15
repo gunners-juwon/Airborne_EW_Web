@@ -1,12 +1,13 @@
 {
- "updated": "2026-12-16 07:23 KST",
+ "updated": "2026-12-16 07:47 KST",
  "sources": [
   {
    "id": "af-mil",
    "name": "U.S. Air Force News",
-   "ok": true,
-   "n": 20,
-   "kept": 0
+   "ok": false,
+   "n": 0,
+   "kept": 0,
+   "err": "TimeoutError: The read operation timed out"
   },
   {
    "id": "defensenews",
@@ -68,7 +69,7 @@
    "id": "gnews-00",
    "name": "Google 뉴스 검색",
    "ok": true,
-   "n": 38,
+   "n": 41,
    "kept": 4
   },
   {
@@ -139,7 +140,7 @@
    "name": "Google 뉴스 검색",
    "ok": true,
    "n": 71,
-   "kept": 4
+   "kept": 2
   },
   {
    "id": "gnews-11",
