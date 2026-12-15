@@ -43,6 +43,30 @@
     $('more').hidden = list.length <= shown;
   }
 
+  // A안: 최근 7일 통계 배너(AI 미사용, 수집 데이터로 계산)
+  const GENERIC = /^(electronic warfare|electronic-warfare|EW|전자전|jamming|jammer|electromagnetic|spectrum|재밍|방해|electronic attack)$/i;
+  function weekly(d) {
+    const box = $('week'); if (!box || !d.items.length) return;
+    const s7 = daysAgo(6), s14 = daysAgo(13);
+    const cur = d.items.filter(x => x.date >= s7), prev = d.items.filter(x => x.date >= s14 && x.date < s7);
+    const L = d.labels, cnt = (arr, k, f) => arr.filter(x => x[f].includes(k)).length;
+    const diff = n => n > 0 ? `<span class="up">+${n}</span>` : n < 0 ? `<span class="down">${n}</span>` : '<span class="eq">±0</span>';
+    const max = Math.max(1, ...Object.keys(L.cat).map(k => cnt(cur, k, 'cat')));
+    const cats = Object.keys(L.cat).map(k => {
+      const c = cnt(cur, k, 'cat'), p = cnt(prev, k, 'cat');
+      return `<li><span class="nm">${esc(L.cat[k])}</span><span class="bar" style="background:linear-gradient(90deg, ${CAT[k]} ${Math.round(c / max * 100)}%, var(--soft) 0)"></span><b>${c}</b>${diff(c - p)}</li>`;
+    }).join('');
+    const regs = Object.keys(L.region).map(k => [k, cnt(cur, k, 'region')]).filter(r => r[1]).sort((a, b) => b[1] - a[1]).slice(0, 4)
+      .map(([k, n]) => `<span class="chip">${esc(L.region[k])} ${n}</span>`).join('') || '<span class="chip">—</span>';
+    const kc = {}; cur.forEach(x => (x.keys || []).forEach(k => { if (!GENERIC.test(k)) kc[k] = (kc[k] || 0) + 1; }));
+    const keys = Object.entries(kc).sort((a, b) => b[1] - a[1]).slice(0, 6).map(([k, n]) => `<span class="chip k">${esc(k)} ${n}</span>`).join('') || '<span class="chip">—</span>';
+    const fmt = s => s.slice(5).replace('-', '.');
+    box.innerHTML = `<h3>이번 주 동향 <small>${fmt(s7)}~${fmt(daysAgo(0))} · 최근 7일 ${cur.length}건 ${diff(cur.length - prev.length)} <em>전주 대비</em></small></h3>` +
+      `<div class="wk-grid"><ul class="wk-cats">${cats}</ul><div class="wk-side"><p><b>많이 나온 지역</b>${regs}</p><p><b>자주 나온 용어</b>${keys}</p></div></div>` +
+      `<p class="wk-note">수집 데이터로 자동 계산한 통계(AI 요약 아님) · 한 기사가 여러 분류에 걸릴 수 있음</p>`;
+    box.hidden = false;
+  }
+
   function reset() { shown = PAGE; render(); }
 
   function init(d) {
@@ -65,6 +89,7 @@
     $('govonly').addEventListener('change', reset);
     $('q').addEventListener('input', reset);
     $('more').addEventListener('click', () => { shown += PAGE; render(); });
+    weekly(d);
     render();
   }
 
