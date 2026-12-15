@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15 12:53 KST",
+ "updated": "2026-12-15 13:02 KST",
  "sources": [
   {
    "id": "af-mil",
@@ -95,9 +95,10 @@
   {
    "id": "gnews-04",
    "name": "Google 뉴스 검색",
-   "ok": true,
+   "ok": false,
    "n": 0,
-   "kept": 0
+   "kept": 0,
+   "err": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "id": "gnews-05",
@@ -109,16 +110,18 @@
   {
    "id": "gnews-06",
    "name": "Google 뉴스 검색",
-   "ok": true,
-   "n": 6,
-   "kept": 4
+   "ok": false,
+   "n": 0,
+   "kept": 0,
+   "err": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "id": "gnews-07",
    "name": "Google 뉴스 검색",
-   "ok": true,
-   "n": 1,
-   "kept": 0
+   "ok": false,
+   "n": 0,
+   "kept": 0,
+   "err": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "id": "gnews-08",
@@ -138,22 +141,24 @@
    "id": "gnews-10",
    "name": "Google 뉴스 검색",
    "ok": true,
-   "n": 71,
+   "n": 72,
    "kept": 2
   },
   {
    "id": "gnews-11",
    "name": "Google 뉴스 검색",
-   "ok": true,
+   "ok": false,
    "n": 0,
-   "kept": 0
+   "kept": 0,
+   "err": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "id": "gnews-12",
    "name": "Google 뉴스 검색",
-   "ok": true,
+   "ok": false,
    "n": 0,
-   "kept": 0
+   "kept": 0,
+   "err": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "id": "gnews-13",
