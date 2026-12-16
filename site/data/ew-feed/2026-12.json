@@ -2,6 +2,95 @@
  "month": "2026-12",
  "items": [
   {
+   "id": "ae76dd45df7c",
+   "date": "2026-12-16",
+   "time": "21:28",
+   "title": "SRC Shows Vehicle-Ready Protean EW System for Counter-UAS",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQNi1BREZSTFpOckRzcVA2aGJOT1YydmlocGtkWWU5dk9ZSlY2R0F4TTRNR2FsNnllNkdYMDlvd0RQY3RjcllKNzQ0OXNfbUVlREowMXhPX1BBU19NOGVVZ0M4R2l3aEQtZ0UxLXJraVBmZlc4VXB3cDhRRzBnUFFkNUluNmREUQ?oc=5",
+   "src": "DroneXL",
+   "kind": "media",
+   "lang": "en",
+   "excerpt": "",
+   "score": 3.5,
+   "cat": [
+    "emso"
+   ],
+   "region": [],
+   "keys": [
+    "EW "
+   ],
+   "first": "2026-12-17",
+   "title_ko": "SRC, 대UAS용 차량용 Protean EW 시스템 선보여"
+  },
+  {
+   "id": "d92cfb3d7a2d",
+   "date": "2026-12-16",
+   "time": "21:22",
+   "title": "SRC demonstrates vehicle-ready Protean electronic warfare system for counter-UAS missions",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNa1dhZVRxa3RWdUVUR294UUN1aVBaV3FTcTVGSGJXRVZac0xkdElwOUw0Z1p1T29NNE1RcjNBOURzMV80TlZWSUtQV3VNcTN1WngzWUJnVElsYWJvd3FZVWtxSmJRUDFubVg0RUxHLXJFMlNWU3Q4NWdfS1BZR3ZNOHMtcUJmMkpSWUhGZm5lMXRkLUQ3ODN0SHQ2T1ZhRU1aUTg5MHA0RFJLeUEyVTdxVVFVcTBGN1lXV1BPcDI1dWFYLUZhUDFra1J6U1NpeGVKVTB2UDlKVnR5WkRBU2tEMGY0MU83Q1pYa2lvVE9R?oc=5",
+   "src": "Unmanned airspace",
+   "kind": "media",
+   "lang": "en",
+   "excerpt": "",
+   "score": 3.5,
+   "cat": [
+    "emso"
+   ],
+   "region": [],
+   "keys": [
+    "electronic warfare"
+   ],
+   "first": "2026-12-17",
+   "title_ko": "SRC, 대UAS 임무를 위한 차량용 Protean 전자전 시스템 시연"
+  },
+  {
+   "id": "2f2ab1d5b296",
+   "date": "2026-12-16",
+   "time": "12:02",
+   "title": "Germany Will Turn Three VIP Bombardier Global 6000 Jets Into Spy Planes, Doubling Its PEGASUS SIGINT Fleet to Six Aircraft",
+   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOUFpWandCMjF2T0N1cm1JNkJSVHlYdTA5RHlpWFBDZzBEYVJVVHloRUxnVjBKRTNCWWlsYi15b2ZPbnBUQkZPajlvTjdoZ09SOWRFRUpneXB3a2wyeDlfTTk2QWZueGgxSTljS1JyVXVaeTVnWXQ3S3lKdHI2SnFKSEU4STItdXhMT1pIYVBta1Q0a2tCbl9mMGpadG1mdDZZRnNjZFlCc3Y5bVVyaGJNaV9xcGRQRG5sUWQ0UktKOE9ob3VFeU1OOEVHQTBhZnlQRWU2Q0JINHpBZTAtbHJrejNlaV9vZWNUWEtlRk8wNnRPZUJNRm1lbWtrLWk2Zw?oc=5",
+   "src": "Defense Express",
+   "kind": "media",
+   "lang": "en",
+   "excerpt": "",
+   "score": 4.0,
+   "cat": [
+    "emso"
+   ],
+   "region": [
+    "eu"
+   ],
+   "keys": [
+    "SIGINT"
+   ],
+   "first": "2026-12-17",
+   "title_ko": "독일, VIP Bombardier Global 6000 제트기 3대를 정찰기로 전환하고 PEGASUS SIGINT 보유 항공기를 6대로 두 배로 늘릴 예정"
+  },
+  {
+   "id": "73ab9e465198",
+   "date": "2026-12-16",
+   "time": "11:02",
+   "title": "KAI, 전방 전자전기 KF-21EJ 모형 공개…무인기·FA-50 이어 하늘 전선 넓힌다",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPczdQcFhwamFCank3ZGVtS3lqTWgzTlhUMGtta2tib19IR0VTVGFlV19rbG8yYm4xaGRGTEltcVRBRHUtUlNlTHVtTl9tY3E3Z29ndmhFbTBFc0ZvV1NiVVZlR3Q5UjY3WU9nUG9tWnFrT1BJRy1wN2FJelBLeFJPMmdhSnVlUQ?oc=5",
+   "src": "글로벌이코노믹",
+   "kind": "media",
+   "lang": "ko",
+   "excerpt": "",
+   "score": 10.0,
+   "cat": [
+    "ej"
+   ],
+   "region": [
+    "kr"
+   ],
+   "keys": [
+    "KF-21EJ",
+    "전자전",
+    "전자전기"
+   ],
+   "first": "2026-12-17"
+  },
+  {
    "id": "5b95466b7ab3",
    "date": "2026-12-16",
    "time": "03:18",

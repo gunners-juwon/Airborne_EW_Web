@@ -1,13 +1,12 @@
 {
- "updated": "2026-12-16 07:47 KST",
+ "updated": "2026-12-17 06:45 KST",
  "sources": [
   {
    "id": "af-mil",
    "name": "U.S. Air Force News",
-   "ok": false,
-   "n": 0,
-   "kept": 0,
-   "err": "TimeoutError: The read operation timed out"
+   "ok": true,
+   "n": 20,
+   "kept": 0
   },
   {
    "id": "defensenews",
@@ -27,7 +26,7 @@
    "id": "twz",
    "name": "The War Zone",
    "ok": true,
-   "n": 34,
+   "n": 37,
    "kept": 0
   },
   {
@@ -41,7 +40,7 @@
    "id": "defenseone",
    "name": "Defense One",
    "ok": true,
-   "n": 23,
+   "n": 24,
    "kept": 0
   },
   {
@@ -69,28 +68,28 @@
    "id": "gnews-00",
    "name": "Google 뉴스 검색",
    "ok": true,
-   "n": 41,
-   "kept": 4
+   "n": 43,
+   "kept": 6
   },
   {
    "id": "gnews-01",
    "name": "Google 뉴스 검색",
    "ok": true,
-   "n": 2,
-   "kept": 2
+   "n": 1,
+   "kept": 1
   },
   {
    "id": "gnews-02",
    "name": "Google 뉴스 검색",
    "ok": true,
-   "n": 8,
-   "kept": 1
+   "n": 9,
+   "kept": 0
   },
   {
    "id": "gnews-03",
    "name": "Google 뉴스 검색",
    "ok": true,
-   "n": 0,
+   "n": 3,
    "kept": 0
   },
   {
@@ -125,8 +124,8 @@
    "id": "gnews-08",
    "name": "Google 뉴스 검색",
    "ok": true,
-   "n": 5,
-   "kept": 1
+   "n": 10,
+   "kept": 2
   },
   {
    "id": "gnews-09",
@@ -139,7 +138,7 @@
    "id": "gnews-10",
    "name": "Google 뉴스 검색",
    "ok": true,
-   "n": 71,
+   "n": 70,
    "kept": 2
   },
   {
@@ -153,8 +152,8 @@
    "id": "gnews-12",
    "name": "Google 뉴스 검색",
    "ok": true,
-   "n": 1,
-   "kept": 1
+   "n": 0,
+   "kept": 0
   },
   {
    "id": "gnews-13",
@@ -167,14 +166,14 @@
    "id": "gnews-14",
    "name": "Google 뉴스 검색",
    "ok": true,
-   "n": 2,
-   "kept": 2
+   "n": 3,
+   "kept": 3
   },
   {
    "id": "gnews-15",
    "name": "Google 뉴스 검색",
    "ok": true,
-   "n": 35,
+   "n": 90,
    "kept": 0
   },
   {
@@ -188,7 +187,7 @@
    "id": "gnews-17",
    "name": "Google 뉴스 검색",
    "ok": true,
-   "n": 4,
+   "n": 3,
    "kept": 3
   }
  ]
