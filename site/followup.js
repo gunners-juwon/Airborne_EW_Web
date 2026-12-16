@@ -42,7 +42,7 @@
 
     const log = `<div class="fu-card fu-log"><h3><span class="fu-n">⑤</span> 판단 기록 <small>최신이 위</small></h3><ol>${d.log.map(l => `<li><span class="date">${esc(l.date)}</span><span class="fu-kind">${esc(l.kind)}</span><b>${esc(l.title)}</b><p>${esc(l.text)} ${lnk(l.link, l.linkText)}</p></li>`).join('')}</ol></div>`;
 
-    box.innerHTML = `<p class="fu-upd">${esc(d.basis)} · 최근 판단 갱신 ${esc(d.updated)}</p>` + gauge + msBox + recBox + `<div class="fu-two">${qs}${log}</div>`;
+    box.innerHTML = `<p class="fu-upd">${esc(d.basis)} · 최근 판단 갱신 ${esc(d.updated)}${d.report ? ` · <a href="${esc(d.report.src)}" target="_blank" rel="noopener">${esc(d.report.label)} ↗</a>` : ''}</p>` + gauge + msBox + recBox + `<div class="fu-two">${qs}${log}</div>`;
     box.hidden = false;
     const fb = document.querySelector('[data-follow="fallback"]'); if (fb) fb.hidden = true;
   }

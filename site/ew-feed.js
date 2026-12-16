@@ -109,7 +109,8 @@
     const st = w.status;
     const cand = st.candidates.length ? `<ul>${st.candidates.map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : '';
     const todo = st.todo.length ? `<ul class="ana-todo">${st.todo.map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : '';
-    return `<p class="ana-lead">${esc(w.lead)}</p>` +
+    const img = w.img ? `<figure class="ana-img"><a href="${esc(w.img.src)}" target="_blank" rel="noopener"><img src="${esc(w.img.thumb || w.img.src)}" alt="${esc(w.label)} 주간 분석 한 장 요약" loading="lazy" width="480" height="270"></a><figcaption>한 장 요약 이미지 — 눌러서 크게 보기·내려받기(팀 공유용)</figcaption></figure>` : '';
+    return `<div class="ana-top">${img}<p class="ana-lead">${esc(w.lead)}</p></div>` +
       `<h4>① 이번 주 핵심 ${w.highlights.length}건</h4><ol class="ana-hls">${hl}</ol>` +
       `<h4>② 관찰 신호 점검</h4><div class="ana-tbl"><table><thead><tr><th scope="col">신호</th><th scope="col">이번 주</th><th scope="col">근거</th></tr></thead><tbody>${sig}</tbody></table></div>` +
       `<h4>③ 하위전력체계별 동향</h4><ul class="ana-sys">${sy}</ul>` +

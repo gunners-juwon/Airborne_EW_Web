@@ -1750,3 +1750,16 @@ body,body *{word-break:keep-all;overflow-wrap:break-word}
  .feed-list a.t.has-ko:hover::after,.feed-list a.t.has-ko:focus-visible::after{content:attr(data-ko) "  · 자동 번역";position:absolute;left:0;top:calc(100% + 6px);z-index:20;max-width:min(640px,100%);width:max-content;padding:8px 11px;border-radius:8px;background:var(--hero);color:#fff;font-weight:500;font-size:13.5px;line-height:1.5;box-shadow:0 6px 18px rgba(0,0,0,.18);word-break:keep-all;white-space:normal;pointer-events:none}
  .feed-list a.t.has-ko:hover{text-decoration:underline dotted}
 }
+/* 주간 분석 한 장 요약 이미지 */
+.ana-top{display:grid;grid-template-columns:300px minmax(0,1fr);gap:14px;align-items:start;margin-top:8px}
+.ana-top .ana-lead{margin:0}
+.ana-img{margin:0}
+.ana-img img{display:block;width:100%;height:auto;border-radius:8px;border:1px solid var(--line)}
+.ana-img figcaption{font-size:12px;color:var(--muted);margin-top:4px;word-break:keep-all}
+@media (max-width:720px){.ana-top{grid-template-columns:1fr}}
+/* 도식 아래 자료 표기(인포그래픽 공통 문법) */
+.fig-src{font-size:12.5px;color:var(--muted);margin:8px 0 0;max-width:none;word-break:keep-all;line-height:1.5}
+.summary-ig{position:relative;z-index:1;margin:0;padding:4px 18px 18px;font-size:13.5px;display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center}
+.summary-ig a{display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.45);color:#fff;border-radius:999px;padding:5px 12px;font-weight:700;text-decoration:none;white-space:nowrap}
+.summary-ig a:hover{background:rgba(255,255,255,.24)}
+.summary-ig span{color:rgba(255,255,255,.75);font-size:12.5px;word-break:keep-all}

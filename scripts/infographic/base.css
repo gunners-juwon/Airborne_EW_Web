@@ -1,0 +1,190 @@
+/* nsp-infographic base.css
+   국회도서관 국가전략포털 '이슈 인포그래픽' 문법을 HTML/CSS로 옮긴 공용 스타일.
+   테마는 <body class="th-teal|th-navy|th-data|th-index|th-card|th-fact"> 로 고른다. */
+
+:root{
+  --font: "맑은 고딕","Malgun Gothic","Noto Sans CJK KR","Noto Sans KR",sans-serif;
+  --ink:#1F2933; --sub:#5B6470; --muted:#8A929C; --line:#D6DCE2; --paper:#FFFFFF; --bg:#FFFFFF;
+  /* 테마 토큰 (기본 = 현안이슈 청록) */
+  --c1:#12A3B4;      /* 섹션 띠·강조 */
+  --c1-d:#0E7F8D;    /* 진한 강조 */
+  --c1-l:#E7F6F8;    /* 연한 패널 */
+  --c2:#1F4E79;      /* 비교 A (남색) */
+  --c3:#A8915F;      /* 비교 B (금색) */
+  --warm:#FFF6DA;    /* 도식 배경(크림) */
+  --hero-from:#0B4F6C; --hero-to:#12A3B4;
+}
+.th-navy{ --c1:#1E40AF; --c1-d:#172E7A; --c1-l:#EAF1FB; --c2:#1E3A8A; --c3:#7C3AED; --hero-from:#0B1F4D; --hero-to:#1E40AF; }
+.th-data{ --c1:#1497A6; --c1-d:#0F7480; --c1-l:#E9F6F4; --c2:#2E8B57; --c3:#8C6B2E; --warm:#F4EFE3; --hero-from:#8C6B2E; --hero-to:#9C7A38; }
+.th-index{ --c1:#0F2A5B; --c1-d:#0A1E42; --c1-l:#EEF2F8; --c2:#1E7B4B; --c3:#1C7C8C; --bg:#F2F3F5; --hero-from:#0F2A5B; --hero-to:#0F2A5B; }
+.th-fact{ --c1:#4FA38A; --c1-d:#2F7D66; --c1-l:#EEF6F2; --c2:#4FA38A; --c3:#C9814A; }
+.th-card{ --c1:#2FD4F0; --c1-d:#14A9C4; --c1-l:#E6FAFD; --c2:#0E1A2B; --c3:#F5C542; }
+
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{font-family:var(--font);color:var(--ink);background:var(--bg);
+  word-break:keep-all;overflow-wrap:break-word;line-break:strict;-webkit-font-smoothing:antialiased}
+.sheet{width:1600px;margin:0 auto;background:var(--paper)}
+.wrap{padding:0 64px}
+b,strong{font-weight:800}
+.hl{color:var(--c1-d);font-weight:800}           /* 본문 속 핵심어 */
+.src{font-size:15px;color:var(--muted);margin:10px 0 0}   /* 자료: … */
+.unit{font-size:15px;color:var(--muted);text-align:right;margin:0 0 6px}
+
+/* ── 히어로 (현안이슈) ─────────────────────────── */
+.hero{position:relative;color:#fff;padding:72px 64px 56px;
+  background:linear-gradient(160deg,var(--hero-from),var(--hero-to));overflow:hidden}
+.hero.photo{background-size:cover;background-position:center}
+.hero.photo::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.35),rgba(0,0,0,.1) 40%,rgba(0,0,0,.35))}
+.hero > *{position:relative}
+.hero h1{font-size:68px;line-height:1.15;margin:0;font-weight:900;letter-spacing:-1px}
+.hero .sub{font-size:36px;font-weight:800;margin:10px 0 0}
+.hero .summary{margin:36px 0 0;background:#fff;color:var(--ink);border-radius:14px;padding:26px 32px;font-size:21px;line-height:1.65}
+.hero .summary li{margin:4px 0}
+.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:56px}
+.kpi{background:rgba(255,255,255,.82);border-radius:12px;text-align:center;padding:18px 14px 20px;color:var(--ink);box-shadow:0 4px 18px rgba(0,0,0,.12)}
+.kpi .ic{font-size:44px;line-height:1;color:var(--c1-d)}
+.kpi .big{font-size:38px;font-weight:900;color:var(--c1-d);border-top:2px solid var(--c1-l);border-bottom:2px solid var(--c1-l);margin:12px 0 10px;padding:6px 0}
+.kpi .cap{font-size:20px;line-height:1.45}
+
+/* ── 섹션 띠 / 소제목 ───────────────────────────── */
+.band{background:var(--c1);color:#fff;font-size:40px;font-weight:900;padding:28px 64px;margin:0}
+.band.grey{background:#5F6F7E}
+.sec{padding:44px 64px 56px}
+.sh{display:flex;align-items:center;gap:14px;font-size:30px;font-weight:800;margin:0 0 22px}
+.sh .no{color:#A9B1BA;font-weight:700}
+.sh .no::after{content:"|";margin-left:14px;color:#A9B1BA}
+.sh .kw{color:var(--c1-d)}
+.pill-h{display:inline-block;background:var(--c1-d);color:#fff;border-radius:999px;padding:8px 22px;font-size:22px;font-weight:800;margin:0 0 18px}
+.divider{height:2px;background:var(--line);margin:40px 0}
+.chev{display:block;margin:18px auto;width:0;height:0;border-left:16px solid transparent;border-right:16px solid transparent;border-top:16px solid var(--line)}
+
+/* 정의 행: 둥근 라벨 + 설명 */
+.defrow{display:grid;grid-template-columns:200px 1fr;align-items:center;gap:18px;border:2px solid var(--c1-l);border-radius:14px;padding:14px 20px;margin:0 0 12px;font-size:20px}
+.defrow .lab{display:flex;align-items:center;gap:10px;justify-content:center;background:var(--c1-l);color:var(--c1-d);border-radius:10px;padding:10px;font-weight:800;text-align:center}
+
+/* 불릿 문단 */
+.bul{margin:0;padding:0;list-style:none;font-size:21px;line-height:1.7}
+.bul li{position:relative;padding-left:22px;margin:0 0 8px}
+.bul li::before{content:"";position:absolute;left:4px;top:.72em;width:7px;height:7px;border-radius:50%;background:var(--c1)}
+.chk li::before{content:"✓";background:none;width:auto;height:auto;top:0;left:0;color:var(--c1-d);font-weight:900}
+
+/* 비교표 (A vs B 머리 pill + 행 라벨) */
+.cmp{display:grid;grid-template-columns:220px 1fr 1fr;gap:10px 14px;font-size:19px}
+.cmp .h{border-radius:14px;color:#fff;font-weight:800;text-align:center;padding:14px;font-size:21px}
+.cmp .h.a{background:var(--c2)} .cmp .h.b{background:var(--c3)}
+.cmp .lab{background:var(--c1-l);color:var(--c1-d);border-radius:12px;text-align:center;padding:12px;font-weight:800}
+.cmp .cell{border:1.5px solid var(--line);border-radius:12px;padding:12px 16px;display:flex;align-items:center;gap:10px}
+.cmp .cell.b{color:#8A7444}
+.minibar{flex:1;height:14px;background:#E6E9ED;border-radius:8px;overflow:hidden}
+.minibar i{display:block;height:100%;background:var(--c2);border-radius:8px}
+.cmp .cell.b .minibar i{background:var(--c3)}
+
+/* 숫자 카드 (아이콘 + 큰 숫자 + 단위) */
+.stats{display:grid;grid-template-columns:repeat(var(--n,3),1fr);gap:18px}
+.stat{border:2px solid var(--c1-l);border-radius:16px;padding:18px 20px;text-align:center;background:#fff}
+.stat .lab{font-size:19px;color:var(--sub);font-weight:700}
+.stat .num{font-size:52px;font-weight:900;color:var(--c1-d);line-height:1.1;margin:6px 0}
+.stat .num small{font-size:22px;font-weight:800;margin-left:2px}
+.stat .note{font-size:16px;color:var(--muted)}
+
+/* 사진/아이콘 타일 + 불릿 카드 */
+.tilecard{display:grid;grid-template-columns:220px 1fr;gap:22px;border:1.5px solid var(--line);border-radius:14px;padding:16px;margin:0 0 14px;align-items:center}
+.tilecard .tile{height:140px;border-radius:10px;background:var(--c1-l);display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden;position:relative}
+.tilecard .tile .ic{position:absolute;top:18px;left:0;right:0;text-align:center;font-size:52px}
+.tilecard .tile .cap{background:var(--c1-d);color:#fff;text-align:center;font-weight:800;font-size:19px;padding:8px}
+.tilecard .bul{font-size:19px}
+
+/* 국가 카드 (국기 + 큰 숫자) */
+.ctry{display:grid;grid-template-columns:1fr 300px;gap:18px;border-top:2px solid var(--line);padding:18px 0}
+.ctry .name{display:flex;align-items:center;gap:12px;font-size:26px;font-weight:900;color:var(--c2)}
+.ctry .name .flag{font-size:38px}
+.ctry .name .num{color:var(--c1-d)}
+.ctry .side{background:var(--c1-l);border-radius:14px;padding:16px;font-size:18px}
+
+/* 타임라인 (날짜 pill + 국가 태그 + 내용) */
+.tl{display:grid;grid-template-columns:170px 90px 1fr;gap:10px 14px;font-size:18px;align-items:center}
+.tl .d{background:var(--c2);color:#fff;border-radius:999px;text-align:center;padding:6px 8px;font-weight:800}
+.tl .t{border:1.5px solid var(--c1);color:var(--c1-d);border-radius:8px;text-align:center;padding:4px;font-weight:800}
+
+/* 위계 도식 (목표 → 과제 → 기반) */
+.goal{border:2px solid var(--c1);border-radius:999px;text-align:center;padding:18px;background:linear-gradient(90deg,#fff,var(--c1-l),#fff)}
+.goal .t{font-size:30px;font-weight:900;color:var(--c2)}
+.goal .s{font-size:19px;color:var(--c1-d);font-weight:700}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.box{border:1.5px solid var(--line);border-radius:14px;overflow:hidden;background:#fff}
+.box .bh{background:var(--c1);color:#fff;font-weight:800;text-align:center;padding:10px;font-size:20px}
+.box .bb{padding:14px 18px;font-size:18px;line-height:1.6}
+.callout{background:var(--c1-l);border-left:8px solid var(--c1);border-radius:10px;padding:18px 22px;font-size:20px;line-height:1.6}
+.refs{border-top:2px solid var(--line);margin-top:40px;padding-top:20px;font-size:15px;color:var(--sub);line-height:1.7}
+.refs h4{display:inline-block;margin:0 0 8px;color:var(--c1-d);font-size:19px;border:1.5px solid var(--c1);border-radius:999px;padding:4px 16px}
+
+/* ── Data+ 보고서형 ───────────────────────────── */
+.dp-head{background:var(--hero-from);color:#fff;position:relative;padding:40px 64px 46px;text-align:center}
+.dp-head .tab{position:absolute;left:48px;top:0;width:170px;background:#5E4516;border-radius:0 0 18px 18px;padding:24px 10px 18px;text-align:center;font-size:17px;font-weight:800;line-height:1.4}
+.dp-head .tab .logo{font-size:40px;display:block;margin-bottom:6px}
+.dp-head .meta{display:flex;justify-content:flex-end;gap:40px;font-size:19px;border-top:1px solid rgba(255,255,255,.6);padding-top:10px;margin:0 0 0 220px}
+.dp-head .brand{position:absolute;right:64px;top:84px;font-size:40px;font-weight:900;font-style:italic}
+.dp-head h1{font-size:58px;line-height:1.25;margin:60px 0 0;font-weight:900;color:#fff;text-shadow:0 2px 0 rgba(0,0,0,.08)}
+.dp-sum{margin:-22px 64px 0;position:relative;background:#fff;border:3px solid var(--c1);border-radius:6px 20px 6px 6px;box-shadow:6px 6px 0 var(--c1-l);padding:22px 30px;font-size:20px;line-height:1.7}
+.dp-h{display:inline-block;font-size:28px;font-weight:900;color:var(--c1-d);border:3px solid var(--c1);border-bottom:none;border-radius:16px 16px 0 0;padding:8px 22px 6px;margin:44px 0 0;position:relative}
+.dp-h + .dp-rule{height:3px;background:var(--c1);margin:0 0 18px}
+.dp-ct{font-size:21px;font-weight:900;color:var(--c1-d);margin:18px 0 10px}
+.dp-ct::before,.dp-ct::after{content:"|";margin:0 8px;color:var(--c1)}
+.cols2{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+
+/* 막대그래프 (가로/세로) */
+.hbar{display:grid;grid-template-columns:150px 1fr 70px;gap:8px 10px;align-items:center;font-size:17px}
+.hbar .lab{background:var(--c2);color:#fff;border-radius:4px;padding:4px 10px;font-weight:700;white-space:nowrap}
+.hbar .bar{height:26px;background:var(--c1);border-radius:0 4px 4px 0}
+.hbar .v{font-weight:800;color:var(--c1-d)}
+.vbars{display:flex;align-items:flex-end;gap:12px;height:280px;border-bottom:2px solid var(--line);padding:0 6px}
+.vbars .b{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%}
+.vbars .b i{display:block;width:70%;background:var(--c2);border-radius:4px 4px 0 0}
+.vbars .b.hot i{background:var(--c1)}
+.vbars .b span{font-size:16px;font-weight:800;margin-bottom:4px}
+.vlabels{display:flex;gap:12px;padding:6px 6px 0;font-size:15px;color:var(--sub)}
+.vlabels span{flex:1;text-align:center}
+.chevrons{display:flex;gap:0;margin:8px 0}
+.chevrons div{flex:1;background:var(--c2);color:#fff;padding:12px 18px 12px 28px;font-size:16px;line-height:1.35;clip-path:polygon(0 0,92% 0,100% 50%,92% 100%,0 100%,8% 50%)}
+.chevrons div:nth-child(even){background:var(--c1-d)}
+.chevrons b{display:block;font-size:19px;color:#FDE68A}
+
+/* ── 국력평가형 ─────────────────────────────── */
+.ix-title{background:var(--c1);color:#fff;text-align:center;padding:30px;margin:0 64px;border-radius:0 0 4px 4px}
+.ix-title h1{margin:0;font-size:60px;font-weight:900}
+.ix-title p{margin:4px 0 0;font-size:24px}
+.ix-org{font-size:26px;font-weight:900;border-left:6px solid var(--c1);padding-left:14px;margin:34px 0 14px}
+.ix-h{text-align:center;font-size:32px;font-weight:900;margin:46px 0 22px}
+.ix-h span{background:linear-gradient(transparent 62%,#C9D2E0 62%);padding:0 10px}
+.icards{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
+.icard{background:#fff;border-radius:10px;box-shadow:0 2px 8px rgba(0,0,0,.08);text-align:center;padding:0 10px 14px;position:relative;margin-top:30px}
+.icard .ic{width:64px;height:64px;border-radius:50%;background:var(--c1);color:#fff;font-size:30px;line-height:64px;margin:-30px auto 8px}
+.icard .lab{font-size:16px;color:var(--sub)}
+.icard .num{font-size:30px;font-weight:900;color:var(--c1)}
+.icard .foot{background:#EEF2F8;border-radius:6px;font-size:14px;padding:6px;margin-top:8px}
+.rank{width:100%;border-collapse:collapse;font-size:18px;background:#fff}
+.rank td{border-bottom:1px solid var(--line);padding:12px 14px}
+.rank td.r{background:var(--c1);color:#fff;font-weight:900;text-align:center;width:90px}
+.rank td.n{font-weight:900;width:150px}
+.rank tr.me td.r{background:#C0392B}
+
+/* ── 카드뉴스 (1080×1080) ───────────────────── */
+.cards{display:flex;flex-wrap:wrap;gap:24px;padding:24px;background:#333}
+.card{width:1080px;height:1080px;position:relative;overflow:hidden;color:#fff;
+  background:radial-gradient(120% 90% at 70% 10%,#1E3C5A,#0E1A2B 70%);padding:96px 84px;display:flex;flex-direction:column;justify-content:center}
+.card .logo{position:absolute;top:18px;right:40px;font-size:22px;font-weight:800;opacity:.9}
+.card h2{font-size:72px;line-height:1.28;font-weight:900;margin:0;text-align:center}
+.card .k{color:var(--c1)}
+.card .lead{font-size:38px;line-height:1.5;text-align:center;font-weight:800}
+.card .panel{background:#fff;color:var(--ink);border-radius:18px;padding:30px 36px;font-size:30px;line-height:1.55}
+.card .panel b{color:var(--c1-d)}
+.card .dot{display:inline-flex;align-items:center;justify-content:center;width:52px;height:52px;border-radius:50%;background:var(--c1);color:#0E1A2B;font-weight:900;margin-right:14px}
+.card .foot{position:absolute;bottom:34px;left:84px;right:84px;font-size:20px;opacity:.75;text-align:center}
+.card .frame{position:absolute;inset:64px;border:2px solid rgba(47,212,240,.55);pointer-events:none}
+
+/* ── 팩트북 장 리본 ─────────────────────────── */
+.ribbon{display:flex;align-items:center;gap:0;margin:40px 0 22px}
+.ribbon .n{width:76px;height:76px;border-radius:50%;border:3px solid var(--c1);color:var(--c1-d);font-size:32px;font-weight:900;display:flex;align-items:center;justify-content:center;background:#fff;position:relative;z-index:1}
+.ribbon .t{background:var(--c1);color:#fff;font-size:30px;font-weight:900;padding:14px 60px 14px 34px;margin-left:-14px;clip-path:polygon(0 0,95% 0,100% 50%,95% 100%,0 100%)}

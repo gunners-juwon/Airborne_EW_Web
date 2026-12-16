@@ -1,0 +1,10 @@
+/* 공중 전자전 웹페이지 색에 맞춘 인포그래픽 테마 (nsp-infographic base.css 위에 덧씀) */
+.th-ew{ --c1:#0d7f78; --c1-d:#086e68; --c1-l:#E6F3F1; --c2:#102d36; --c3:#865c16; --hero-from:#0b2229; --hero-to:#14454d;
+  --soj:#086e68; --ej:#865c16; --spj:#454b96; }
+.sheet.wide{width:1920px}
+.sheet.slide{width:1920px;height:1080px;display:flex;flex-direction:column;overflow:hidden}
+.tag{display:inline-block;font-size:15px;font-weight:800;padding:2px 10px;border-radius:999px;border:1.5px solid var(--line);white-space:nowrap;vertical-align:2px}
+.tag.soj{color:var(--soj);border-color:var(--soj)} .tag.ej{color:var(--ej);border-color:var(--ej)} .tag.spj{color:var(--spj);border-color:var(--spj)} .tag.emso{color:var(--sub)}
+.tag.gov{background:var(--soj);border-color:var(--soj);color:#fff} .tag.co{color:var(--spj);border-color:var(--spj)} .tag.md{color:var(--ej);border-color:var(--ej);border-style:dashed}
+.st{display:inline-block;min-width:96px;text-align:center;font-size:16px;font-weight:800;padding:3px 10px;border-radius:999px;border:1.5px solid var(--line);color:var(--sub);white-space:nowrap}
+.st.up{color:#fff;background:var(--soj);border-color:var(--soj)} .st.down{color:#fff;background:#B04A3A;border-color:#B04A3A} .st.new{color:#fff;background:var(--spj);border-color:var(--spj)}
