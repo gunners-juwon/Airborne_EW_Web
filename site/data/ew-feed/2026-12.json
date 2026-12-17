@@ -2,6 +2,73 @@
  "month": "2026-12",
  "items": [
   {
+   "id": "e5593c536014",
+   "date": "2026-12-18",
+   "time": "04:03",
+   "title": "US Navy shows Growler EW aircraft with AIM-9X missile and drone kill marking — The War Zone",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMjFTODRrQ3VJWHFxb1V2dDcyNjBYWWtaVldXQlZmM1hjQnJadENSY3ZwX3pZenNJaFJsaUdGM0UwVnhTU3BNbmNUWTZ3Q2k4UFFXME5heXc4UHRrd3Yzd1RyYXBiQnhvdXVCbUhlYWZoa25tY05wQXRqWTFYQ0g4YUNGWjRUV29Yd0tCdGt1WDA4cGVCSzFQTE9oUi1naml4TEMyZU5vQ05tbTIwS292bUIwYl91Ym82ZmhPel80dkdIV0dyNlE?oc=5",
+   "src": "UA.NEWS",
+   "kind": "media",
+   "lang": "en",
+   "excerpt": "",
+   "score": 7.0,
+   "cat": [
+    "ej"
+   ],
+   "region": [
+    "us"
+   ],
+   "keys": [
+    "EW ",
+    "Growler"
+   ],
+   "first": "2026-12-18",
+   "title_ko": "미 해군, AIM-9X 미사일과 드론 킬 표시가 있는 Growler EW 항공기 공개 — The War Zone"
+  },
+  {
+   "id": "73a4dc5bedb2",
+   "date": "2026-12-18",
+   "time": "03:47",
+   "title": "EA-18G Growler Now Armed With AIM-9X Sidewinder Spotted Wearing Drone Kill Mark",
+   "url": "https://www.twz.com/air/ea-18g-growler-now-armed-with-aim-9x-sidewinder-spotted-wearing-drone-kill-mark",
+   "src": "The War Zone",
+   "kind": "media",
+   "lang": "en",
+   "excerpt": "",
+   "score": 8.5,
+   "cat": [
+    "ej"
+   ],
+   "region": [],
+   "keys": [
+    "EA-18G",
+    "Growler"
+   ],
+   "first": "2026-12-18",
+   "title_ko": "AIM-9X 사이드와인더로 무장한 EA-18G 그라울러, 드론 킬 마크 장착 발견"
+  },
+  {
+   "id": "c4fdcf5656ba",
+   "date": "2026-12-17",
+   "time": "20:35",
+   "title": "The Aperture Question: CASDIC Builds the Ears of the Su-30MKI’s Indigenous EW Suite, Out to 40 GHz",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9fd3hFZGxMMGY4MkpDUmZUdFphNjhmZ0YwY1FucVdyTzA5TEl6VFNFWEFZQjYtRWJfU29R?oc=5",
+   "src": "Howl.Link",
+   "kind": "media",
+   "lang": "en",
+   "excerpt": "",
+   "score": 3.5,
+   "cat": [
+    "spj"
+   ],
+   "region": [],
+   "keys": [
+    "EW "
+   ],
+   "first": "2026-12-18",
+   "title_ko": "조리개 질문: CASDIC는 Su-30MKI의 고유 EW 제품군을 최대 40GHz까지 구축합니다."
+  },
+  {
    "id": "ae76dd45df7c",
    "date": "2026-12-16",
    "time": "21:28",

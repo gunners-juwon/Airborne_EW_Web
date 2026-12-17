@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17 06:45 KST",
+ "updated": "2026-12-18 06:44 KST",
  "sources": [
   {
    "id": "af-mil",
@@ -26,8 +26,8 @@
    "id": "twz",
    "name": "The War Zone",
    "ok": true,
-   "n": 37,
-   "kept": 0
+   "n": 38,
+   "kept": 1
   },
   {
    "id": "airandspace",
@@ -68,28 +68,28 @@
    "id": "gnews-00",
    "name": "Google 뉴스 검색",
    "ok": true,
-   "n": 43,
-   "kept": 6
+   "n": 46,
+   "kept": 4
   },
   {
    "id": "gnews-01",
    "name": "Google 뉴스 검색",
    "ok": true,
-   "n": 1,
-   "kept": 1
+   "n": 0,
+   "kept": 0
   },
   {
    "id": "gnews-02",
    "name": "Google 뉴스 검색",
    "ok": true,
-   "n": 9,
-   "kept": 0
+   "n": 8,
+   "kept": 2
   },
   {
    "id": "gnews-03",
    "name": "Google 뉴스 검색",
    "ok": true,
-   "n": 3,
+   "n": 1,
    "kept": 0
   },
   {
@@ -110,21 +110,21 @@
    "id": "gnews-06",
    "name": "Google 뉴스 검색",
    "ok": true,
-   "n": 6,
-   "kept": 2
+   "n": 5,
+   "kept": 1
   },
   {
    "id": "gnews-07",
    "name": "Google 뉴스 검색",
    "ok": true,
-   "n": 1,
+   "n": 0,
    "kept": 0
   },
   {
    "id": "gnews-08",
    "name": "Google 뉴스 검색",
    "ok": true,
-   "n": 10,
+   "n": 9,
    "kept": 2
   },
   {
@@ -139,7 +139,7 @@
    "name": "Google 뉴스 검색",
    "ok": true,
    "n": 70,
-   "kept": 2
+   "kept": 1
   },
   {
    "id": "gnews-11",
@@ -166,14 +166,14 @@
    "id": "gnews-14",
    "name": "Google 뉴스 검색",
    "ok": true,
-   "n": 3,
-   "kept": 3
+   "n": 2,
+   "kept": 2
   },
   {
    "id": "gnews-15",
    "name": "Google 뉴스 검색",
    "ok": true,
-   "n": 90,
+   "n": 54,
    "kept": 0
   },
   {
@@ -188,7 +188,7 @@
    "name": "Google 뉴스 검색",
    "ok": true,
    "n": 3,
-   "kept": 3
+   "kept": 2
   }
  ]
 }
