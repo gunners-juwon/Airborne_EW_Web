@@ -2,6 +2,72 @@
  "month": "2026-12",
  "items": [
   {
+   "id": "2972c20c0d31",
+   "date": "2026-12-18",
+   "time": "17:59",
+   "title": "Astra Microwave in Focus on DRDO Su-30MKI EW Antenna Tender",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPODZ4RWFQaHllRFQtQk85VHpSRllCbXpCQnZKeDdIcERpcVVkbEdya3E4VFVGRFVoZXFkT285WXk4dE9lN0dabWhtU0N2dXVkSlZXeWtZN0U0ajZJcEJPbkIyUWpsZTVsRGJTVlRibXhWOVdObm5aMG1qbkwwWTNwVXRPSFpSVzZ3WDNsWDZpaVF6RjdDckprd21IRFFRQWdBLVgxUDBqNjRQVDN1cURiSHZKMkhPRWlpMFJlRjh4U0M?oc=5",
+   "src": "Business Upturn",
+   "kind": "media",
+   "lang": "en",
+   "excerpt": "",
+   "score": 3.5,
+   "cat": [
+    "emso"
+   ],
+   "region": [],
+   "keys": [
+    "EW "
+   ],
+   "first": "2026-12-19",
+   "title_ko": "DRDO Su-30MKI EW 안테나 입찰에 초점을 맞춘 Astra 마이크로파"
+  },
+  {
+   "id": "ddb3254321b7",
+   "date": "2026-12-18",
+   "time": "17:01",
+   "title": "EA-18G Growler Flies With AIM-9X Sidewinder and a Drone Kill Mark",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNcnlNQl92b25Hcmg5NEZyZnpqOVlFLXVIRmxuR2lQMld4SnhHdHRYRVloWDdnMzZVdm5neTdJUnlhX3g4eTVBOHh2NmpFVE1VVXZrVl9WWHpHNThWa0oyTG1iRlhhVktPdm92NURGdGx3QWRIRFlqeS0yMF8zTlhVdEJpSEFXWDZVRTRKdFhVeTVZbTVNY1FsS0RR?oc=5",
+   "src": "MiGFlug",
+   "kind": "media",
+   "lang": "en",
+   "excerpt": "",
+   "score": 8.5,
+   "cat": [
+    "ej"
+   ],
+   "region": [],
+   "keys": [
+    "EA-18G",
+    "Growler"
+   ],
+   "first": "2026-12-19",
+   "title_ko": "EA-18G Growler는 AIM-9X Sidewinder와 드론 킬 마크를 사용하여 비행합니다."
+  },
+  {
+   "id": "2984bbb4a534",
+   "date": "2026-12-18",
+   "time": "09:22",
+   "title": "KF-21 어디까지 진화하나…전자전기·5세대 스텔스기 개발 추진 [박수찬의 軍]",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9fQk9jdDVvWV90RW1BWWJEX3BTb3hwcWhvQ3J3aHNZOUc4ZUlkT2h0cXhJMTdMYkU4MHF4eTA4aE5OR2dXa3phdHRrY3VRaTcxNFhURDJ0WUJNQWlpNWlaY0JTY0YwMEVaakFr?oc=5",
+   "src": "세계일보",
+   "kind": "media",
+   "lang": "ko",
+   "excerpt": "",
+   "score": 7.0,
+   "cat": [
+    "emso"
+   ],
+   "region": [
+    "kr"
+   ],
+   "keys": [
+    "전자전",
+    "전자전기"
+   ],
+   "first": "2026-12-19"
+  },
+  {
    "id": "e5593c536014",
    "date": "2026-12-18",
    "time": "04:03",
@@ -46,6 +112,29 @@
    ],
    "first": "2026-12-18",
    "title_ko": "AIM-9X 사이드와인더로 무장한 EA-18G 그라울러, 드론 킬 마크 장착 발견"
+  },
+  {
+   "id": "592691106500",
+   "date": "2026-12-18",
+   "time": "00:21",
+   "title": "Iran Claims Electronic Warfare System Downed Another US MQM-170 Aircraft Near Qeshm Island",
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQbG1WeEJjWDdGcnpWSEJUMjdfcXUwbmloS0dSazdrNEQ2X1dEU19RbFAzOUMzVTNCRlhIQTRicmQ4VjI2WkphTlZ6YThJc0ozWmRNRG9iYl95UHM3RnRGam1LaTZ2bVhFUERLY3hLN1Mwd2lvUUVjb3dBMUpzZWZLLWJ2LUg0LThJdi15NW1Hb0pFajZMY0hUdHh3T1lZczlJcFZ6SWh3SGx5ZHp0VXVLaV85dFduN3RqYXUyTmV5enVldGNmU0NuSVZyYnhIeFRBVUppQ3NyX3dhVU9xeTRmdHFtNlZ1bTd1aWFBc0ZKRmwxMjhZ0gH6AUFVX3lxTFAxZEpoc2hRX2hTWExlNmNvLTlKczhmY0FTNzl6QmpyODJRaTJUNGRMRWpLbWFNUzltV0l5eTVfSkVCYTVZRGN6M0dNc2dJZzlacEZEYWZwZjZHczBxbkgxTjZKQnBtcWlpd3NVUk1LNjdibnBUd09wakROZ2pMOUhyQS1CaVRDdHJRWHFjejBZV1NtZVlLM0JWcm5Ncy14bEhkVDJyUXRUY2djMV90eUNWNk9MZVZvMFVMVkoxQnB3RkRzNkFacU1Zb3ZPSTdySGUxemtRWVRiNTgwNUFKbkU3bkd1QTFmcFluZmNGcTRqTGQxQm1IZm53QVE?oc=5",
+   "src": "The Times of India",
+   "kind": "media",
+   "lang": "en",
+   "excerpt": "",
+   "score": 3.5,
+   "cat": [
+    "emso"
+   ],
+   "region": [
+    "me"
+   ],
+   "keys": [
+    "electronic warfare"
+   ],
+   "first": "2026-12-19",
+   "title_ko": "이란, 전자전 시스템이 Qeshm 섬 근처에서 또 다른 미국 MQM-170 항공기를 격추했다고 주장"
   },
   {
    "id": "c4fdcf5656ba",
@@ -109,6 +198,30 @@
    ],
    "first": "2026-12-17",
    "title_ko": "SRC, 대UAS 임무를 위한 차량용 Protean 전자전 시스템 시연"
+  },
+  {
+   "id": "0685ba3fa750",
+   "date": "2026-12-16",
+   "time": "14:16",
+   "title": "Computer vision technology helps Ukrainian UAVs neutralize electronic warfare (EW) and penetrate Russian air defenses.",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPN21JZy0zQlFlT3E4aHNLYlppZGR6QUw3OEVlbm02WjZqUnhiYjZneC0xRjVuVmNXdVpwNWY4dlBFTHBRM3NPV1pBOHdHcVg1QTh5QWpkTzZZLXliNXdBdzFab25NaC1CdlV5bFgtcHFEaDkyQnZjQXZwUlRhaUpCRGduWjA4cTdvOTc4VkxKdjNDQ2h5OHpJMm5ndzNMU3VNbDc0Y2ZoNGs4aWx3Uk5DTU5VNA?oc=5",
+   "src": "Vietnam.vn",
+   "kind": "media",
+   "lang": "en",
+   "excerpt": "",
+   "score": 4.5,
+   "cat": [
+    "emso"
+   ],
+   "region": [
+    "ru"
+   ],
+   "keys": [
+    "EW ",
+    "electronic warfare"
+   ],
+   "first": "2026-12-19",
+   "title_ko": "컴퓨터 비전 기술은 우크라이나 UAV가 전자전(EW)을 무력화하고 러시아 방공망을 뚫는 데 도움이 됩니다."
   },
   {
    "id": "2f2ab1d5b296",
