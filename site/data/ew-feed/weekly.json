@@ -1,6 +1,171 @@
 {
- "updated": "2026.12.15",
+ "updated": "2026.12.19",
  "weeks": [
+  {
+   "week": "2026-12-15~2026-12-20",
+   "label": "12.15~12.20",
+   "written": "2026.12.19",
+   "total": 15,
+   "gov": 0,
+   "lead": "KF-21EJ 후속 보도가 이어졌지만 군의 소요 결정·예산·기술과제 같은 공식 신호는 바뀌지 않았습니다. 미 해군 EA-18G의 공대공 무장 장착이 새로 눈에 띕니다.",
+   "highlights": [
+    {
+     "sys": "ej",
+     "title": "KF-21EJ 후속 보도 — 일정·대수는 익명 인용, 개발은 미확정",
+     "summary": "세계일보는 2030년대 중반·약 20대 구상을 전하면서 개발은 확정되지 않았고 개발비도 정해지지 않았다고 보도했습니다. KAI가 초기 연구를 자체 투자로 진행 중이라는 내용도 있습니다. 군 공식 문서 인용은 없습니다.",
+     "maps": [
+      [
+       "#history-detail-ej",
+       "근접 호위(EJ) 추진 경로"
+      ],
+      [
+       "#ej-case-comparison",
+       "획득사례 비교"
+      ]
+     ],
+     "check": "media",
+     "refs": [
+      {
+       "title": "KF-21 어디까지 진화하나…전자전기·5세대 스텔스기 개발 추진 [박수찬의 軍]",
+       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9fQk9jdDVvWV90RW1BWWJEX3BTb3hwcWhvQ3J3aHNZOUc4ZUlkT2h0cXhJMTdMYkU4MHF4eTA4aE5OR2dXa3phdHRrY3VRaTcxNFhURDJ0WUJNQWlpNWlaY0JTY0YwMEVaakFr?oc=5",
+       "src": "세계일보",
+       "date": "2026-12-18"
+      },
+      {
+       "title": "KAI, 전방 전자전기 KF-21EJ 모형 공개…무인기·FA-50 이어 하늘 전선 넓힌다",
+       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPczdQcFhwamFCank3ZGVtS3lqTWgzTlhUMGtta2tib19IR0VTVGFlV19rbG8yYm4xaGRGTEltcVRBRHUtUlNlTHVtTl9tY3E3Z29ndmhFbTBFc0ZvV1NiVVZlR3Q5UjY3WU9nUG9tWnFrT1BJRy1wN2FJelBLeFJPMmdhSnVlUQ?oc=5",
+       "src": "글로벌이코노믹",
+       "date": "2026-12-16"
+      }
+     ],
+     "impact": [
+      "제언 1"
+     ]
+    },
+    {
+     "sys": "ej",
+     "title": "미 해군 EA-18G, AIM-9X 장착과 드론 격추 표식 포착",
+     "summary": "미 해군 중부사령부가 공개한 사진에서 확인됐습니다. AIM-9X로 격추했다는 주장은 해군이 확인하지 않았습니다. 호위 전자전기의 자체방어 무장을 비교할 때 참고할 사례입니다.",
+     "maps": [
+      [
+       "#ea18g-evidence-summary",
+       "EA-18G 비교 근거"
+      ]
+     ],
+     "check": "media",
+     "refs": [
+      {
+       "title": "EA-18G Growler Now Armed With AIM-9X Sidewinder Spotted Wearing Drone Kill Mark",
+       "url": "https://www.twz.com/air/ea-18g-growler-now-armed-with-aim-9x-sidewinder-spotted-wearing-drone-kill-mark",
+       "src": "The War Zone",
+       "date": "2026-12-17"
+      }
+     ],
+     "impact": []
+    },
+    {
+     "sys": "spj",
+     "title": "인도 Su-30MKI 국산 전자전 장비 — 안테나 입찰 보도",
+     "summary": "인도 DRDO 계열의 Su-30MKI 전자전 장비 개발과 안테나 입찰이 보도됐습니다. 기존 전투기의 자체보호 장비를 국산화하는 해외 사례이며, 제목 수준만 확인했습니다.",
+     "maps": [
+      [
+       "#history-detail-spj",
+       "현용 전력의 자체보호"
+      ]
+     ],
+     "check": "media",
+     "refs": [
+      {
+       "title": "Astra Microwave in Focus on DRDO Su-30MKI EW Antenna Tender",
+       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPODZ4RWFQaHllRFQtQk85VHpSRllCbXpCQnZKeDdIcERpcVVkbEdya3E4VFVGRFVoZXFkT285WXk4dE9lN0dabWhtU0N2dXVkSlZXeWtZN0U0ajZJcEJPbkIyUWpsZTVsRGJTVlRibXhWOVdObm5aMG1qbkwwWTNwVXRPSFpSVzZ3WDNsWDZpaVF6RjdDckprd21IRFFRQWdBLVgxUDBqNjRQVDN1cURiSHZKMkhPRWlpMFJlRjh4U0M?oc=5",
+       "src": "Business Upturn",
+       "date": "2026-12-18"
+      },
+      {
+       "title": "The Aperture Question: CASDIC Builds the Ears of the Su-30MKI’s Indigenous EW Suite, Out to 40 GHz",
+       "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9fd3hFZGxMMGY4MkpDUmZUdFphNjhmZ0YwY1FucVdyTzA5TEl6VFNFWEFZQjYtRWJfU29R?oc=5",
+       "src": "Howl.Link",
+       "date": "2026-12-17"
+      }
+     ],
+     "impact": []
+    },
+    {
+     "sys": "emso",
+     "title": "독일, PEGASUS 신호정보 수집기 3대에서 6대로 확대 보도",
+     "summary": "독일이 VIP 항공기 3대를 신호정보 수집기로 개조한다는 보도입니다. 재밍 전력이 아니라 위협신호를 수집하는 기반 전력의 사례로 구분해야 합니다. 제목 수준만 확인했습니다.",
+     "maps": [
+      [
+       "#ops-tech-title",
+       "작전사례에서 본 기술환경 변화"
+      ]
+     ],
+     "check": "media",
+     "refs": [
+      {
+       "title": "Germany Will Turn Three VIP Bombardier Global 6000 Jets Into Spy Planes, Doubling Its PEGASUS SIGINT Fleet to Six Aircraft",
+       "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOUFpWandCMjF2T0N1cm1JNkJSVHlYdTA5RHlpWFBDZzBEYVJVVHloRUxnVjBKRTNCWWlsYi15b2ZPbnBUQkZPajlvTjdoZ09SOWRFRUpneXB3a2wyeDlfTTk2QWZueGgxSTljS1JyVXVaeTVnWXQ3S3lKdHI2SnFKSEU4STItdXhMT1pIYVBta1Q0a2tCbl9mMGpadG1mdDZZRnNjZFlCc3Y5bVVyaGJNaV9xcGRQRG5sUWQ0UktKOE9ob3VFeU1OOEVHQTBhZnlQRWU2Q0JINHpBZTAtbHJrejNlaV9vZWNUWEtlRk8wNnRPZUJNRm1lbWtrLWk2Zw?oc=5",
+       "src": "Defense Express",
+       "date": "2026-12-16"
+      }
+     ],
+     "impact": []
+    }
+   ],
+   "signals": [
+    {
+     "name": "국방기술기획서 2027판 EJ 착수 표기",
+     "state": "변화 없음",
+     "note": "이번 주 2027판 공개 확인 안 됨"
+    },
+    {
+     "name": "공식 소요 결정",
+     "state": "변화 없음",
+     "note": "보도는 \"개발 미확정\"으로 전함. 군 공식 결정 없음"
+    },
+    {
+     "name": "EJ 예산 반영",
+     "state": "변화 없음",
+     "note": "개발비 미정, 업체 자체 투자 단계(보도 ⚠)"
+    },
+    {
+     "name": "합참 전자기전 조직",
+     "state": "변화 없음",
+     "note": "관련 신규 수집 없음"
+    },
+    {
+     "name": "해외 EJ 사업 진척(독일 EK·호주 등)",
+     "state": "변화 없음",
+     "note": "EA-18G 무장 사례 외 독일 EK·호주 신규 소식 없음"
+    },
+    {
+     "name": "국내 업체 EJ 구상 공개",
+     "state": "변화 없음",
+     "note": "지난주 공개 구상의 후속 보도. 새 공식 자료 없음 ⚠"
+    }
+   ],
+   "systems": {
+    "soj": "이번 주 새로 수집된 국내 정부 발표와 해외 원거리 지원 사업 소식 없음",
+    "ej": "KF-21EJ 후속 보도 지속(일정·대수는 보도 기준). 미 해군 EA-18G의 AIM-9X 장착 사진 공개",
+    "spj": "인도 Su-30MKI 국산 전자전 장비와 안테나 입찰 보도. 국내 신규 소식 없음"
+   },
+   "status": {
+    "gov": 0,
+    "company": 0,
+    "media": 4,
+    "candidates": [],
+    "todo": [
+     "KAI 공식 자료에서 KF-21EJ 대수·일정 원문 확인",
+     "미 해군의 EA-18G 격추 관련 공식 확인 여부"
+    ],
+    "note": "정부 원문 확인 0건으로 이번 주 아카이브 등록 후보는 없습니다."
+   },
+   "others": "이란의 미군 드론 전자전 격추 주장(일방 주장, 검증 불가 ⚠), 미국 SRC의 차량 탑재 대드론 전자전 장비 시연, 우크라이나 무인기의 전자전 회피 기술 보도가 있었습니다.",
+   "img": {
+    "src": "data/ew-feed/img/weekly-2026-12-20.jpg",
+    "thumb": "data/ew-feed/img/t-weekly-2026-12-20.jpg"
+   }
+  },
   {
    "week": "2026-12-08~2026-12-14",
    "label": "12.8~12.14",
