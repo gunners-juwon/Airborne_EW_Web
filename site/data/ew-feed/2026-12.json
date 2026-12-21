@@ -2,6 +2,53 @@
  "month": "2026-12",
  "items": [
   {
+   "id": "68bd9e1869ae",
+   "date": "2026-12-22",
+   "time": "05:58",
+   "title": "Navy Growler Jammer Shows Up With a Sidewinder and a Drone Kill Mark",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1HQWtTUE9INzRDV3YxYjlPOFRwUUg0bGN5OTFiNHJxZ1N1TXlZejVmQzM2ckVnc09odTFFS0M4aDhyQzRfcFdnQjZNOWxLeEpaUjhlOENKRkplNDFOYi1SdXdYMVpqQXI4OTdQWENTcXBkOXZSU0RpNUNEeHoydw?oc=5",
+   "src": "DroneXL",
+   "kind": "media",
+   "lang": "en",
+   "excerpt": "",
+   "score": 6.5,
+   "cat": [
+    "ej"
+   ],
+   "region": [
+    "us"
+   ],
+   "keys": [
+    "Growler",
+    "jammer"
+   ],
+   "first": "2026-12-22",
+   "title_ko": "해군 Growler Jammer가 Sidewinder와 Drone Kill Mark와 함께 나타납니다."
+  },
+  {
+   "id": "d3e3bb9c6f47",
+   "date": "2026-12-21",
+   "time": "12:35",
+   "title": "ACE Technologies Joins Joint Development of KAI KF-21 Boramae Electronic Warfare Antennas, Expanding Defense Business",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9ERHRhb1g4S0N4bVpWSEx0aWQ2dWtqZ1lEOUtWVE5VWXpnZzhGelRCUkZ2MWpNWEJDLTR5MWpiZUlQTnljZGt1MUwwUWQ0WjA?oc=5",
+   "src": "매일경제",
+   "kind": "media",
+   "lang": "en",
+   "excerpt": "",
+   "score": 3.5,
+   "cat": [
+    "emso"
+   ],
+   "region": [
+    "kr"
+   ],
+   "keys": [
+    "electronic warfare"
+   ],
+   "first": "2026-12-22",
+   "title_ko": "에이스테크놀로지스, KAI KF-21 보라매 전자전 안테나 공동개발 합류, 방산사업 확대"
+  },
+  {
    "id": "cedd18484f7a",
    "date": "2026-12-20",
    "time": "11:25",
@@ -72,6 +119,29 @@
    ],
    "first": "2026-12-20",
    "title_ko": "최후의 전선: 이탈리아의 Tornado ECR과 155th Gruppo \"Pantere Nere\""
+  },
+  {
+   "id": "3700cff2e936",
+   "date": "2026-12-19",
+   "time": "08:59",
+   "title": "Report links Iran war to crash of Whidbey Growlers",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdng4UVl0ZDVHRHlIdDItcEZDeHpYTmMxVUlPd2J4TGlfVlY4ZUEyTldJRVl6Y003cGhGSDF1TUdVZ2dXb0xETHFDSFdvTkZuVWs5Rzhwem84VjVRUkQ3Y0duT1VjYWpod0o5eUFrZWdEY0RlNDB3aE9MSEpuNFRJOWs1S1dDQnFMVnN0eUROemE5SkpEX09fcmU1NGF1QQ?oc=5",
+   "src": "South Whidbey Record",
+   "kind": "media",
+   "lang": "en",
+   "excerpt": "",
+   "score": 5.0,
+   "cat": [
+    "ej"
+   ],
+   "region": [
+    "me"
+   ],
+   "keys": [
+    "Growler"
+   ],
+   "first": "2026-12-22",
+   "title_ko": "보고서는 이란 전쟁을 Whidbey Growlers의 추락과 연관시킵니다."
   },
   {
    "id": "2972c20c0d31",
