@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-22 06:47 KST",
- "today": "2026-12-22",
- "added": 3,
+ "updated": "2026-12-23 10:19 KST",
+ "today": "2026-12-23",
+ "added": 2,
  "verified": false,
  "note": "키워드 자동 수집 결과(미검증). 원문 확인 후 아카이브에 반영.",
  "labels": {
@@ -26,18 +26,18 @@
   "2026-12"
  ],
  "stats": {
-  "total": 55,
+  "total": 57,
   "last7": 21,
-  "last30": 55,
+  "last30": 57,
   "gov": 0,
   "cat": {
    "soj": 1,
-   "ej": 20,
+   "ej": 22,
    "spj": 7,
    "emso": 27
   },
   "region": {
-   "kr": 13,
+   "kr": 15,
    "us": 15,
    "eu": 4,
    "cn": 1,
@@ -48,6 +48,54 @@
   }
  },
  "items": [
+  {
+   "id": "94ac3646b804",
+   "date": "2026-12-22",
+   "time": "16:34",
+   "title": "\"도입되면 北 하늘은 우리 것\"…한국형 전자전기 'KF-21EJ' 공개 [케방정]",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAxMENKb2trei1TdlVEMVNFYlhPQndnTFBwcV96NWJjYWRkWER5c2V1UFBiUExTNUlscGt5cmg5d01LRkc2R0F1STFRTDhoY0FIX09ONlhnMXpYNGpvTWhVdUJRRzZ1RlU?oc=5",
+   "src": "뉴스1",
+   "kind": "media",
+   "lang": "ko",
+   "excerpt": "",
+   "score": 9.5,
+   "cat": [
+    "ej"
+   ],
+   "region": [
+    "kr"
+   ],
+   "keys": [
+    "KF-21EJ",
+    "전자전",
+    "전자전기"
+   ],
+   "first": "2026-12-23"
+  },
+  {
+   "id": "4283b91f42d2",
+   "date": "2026-12-22",
+   "time": "16:30",
+   "title": "\"도입되면 北 하늘은 우리 것\"…한국형 전자전기 'KF-21EJ' 공개 [케방정 EP.02]",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9vU3BEa3hOQWpGZFR4dS1seFlpS3hZZXAyVms1Skk3VHZ6d3ZRcHVHc2dXX0lBanBGTnNJTl9zWlBwc1pjZmNydA?oc=5",
+   "src": "뉴스1",
+   "kind": "media",
+   "lang": "ko",
+   "excerpt": "",
+   "score": 9.5,
+   "cat": [
+    "ej"
+   ],
+   "region": [
+    "kr"
+   ],
+   "keys": [
+    "KF-21EJ",
+    "전자전",
+    "전자전기"
+   ],
+   "first": "2026-12-23"
+  },
   {
    "id": "68bd9e1869ae",
    "date": "2026-12-22",
