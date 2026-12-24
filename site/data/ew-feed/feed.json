@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-23 10:19 KST",
- "today": "2026-12-23",
- "added": 2,
+ "updated": "2026-12-24 10:24 KST",
+ "today": "2026-12-24",
+ "added": 3,
  "verified": false,
  "note": "키워드 자동 수집 결과(미검증). 원문 확인 후 아카이브에 반영.",
  "labels": {
@@ -26,28 +26,98 @@
   "2026-12"
  ],
  "stats": {
-  "total": 57,
-  "last7": 21,
-  "last30": 57,
+  "total": 60,
+  "last7": 18,
+  "last30": 60,
   "gov": 0,
   "cat": {
    "soj": 1,
-   "ej": 22,
+   "ej": 24,
    "spj": 7,
-   "emso": 27
+   "emso": 28
   },
   "region": {
    "kr": 15,
-   "us": 15,
-   "eu": 4,
+   "us": 17,
+   "eu": 5,
    "cn": 1,
    "ru": 2,
    "jp": 0,
-   "me": 7,
+   "me": 8,
    "nk": 0
   }
  },
  "items": [
+  {
+   "id": "0c85bd79d11a",
+   "date": "2026-12-24",
+   "time": "08:20",
+   "title": "The Italian Air Force Retires Its Tornado ECRs As The SEAD Mission Moves To The F-35A",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9Vbm43d0hDaWFmRXB2b2pTZmwyNmoyUTZnZFRaNWduZnUtdWZPNXJjQ2s4N3NzYjBVSlVUMWRtQlRWV1phLTZRZnlKemp5T1JTSnA1dHlkbVU3a3NodjdEZ051c0VneWVFUVFVb2Iwa0VGQzhfSVFwTA?oc=5",
+   "src": "The Aviationist",
+   "kind": "media",
+   "lang": "en",
+   "excerpt": "",
+   "score": 7.0,
+   "cat": [
+    "ej"
+   ],
+   "region": [
+    "us"
+   ],
+   "keys": [
+    "SEAD",
+    "Tornado ECR"
+   ],
+   "first": "2026-12-24",
+   "title_ko": "이탈리아 공군은 SEAD 임무가 F-35A로 이동함에 따라 Tornado ECR을 폐기합니다."
+  },
+  {
+   "id": "30843f8c29df",
+   "date": "2026-12-24",
+   "time": "03:55",
+   "title": "Italy retires radar-hunting Tornado ECR after nearly 29 years",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOY1ZRMk1nN180eDFxbnQ3djJiemQ3RXJJX1p4Mmx1MkN5SG5lRGp5Y05WdmVsZTBIMU4tX1lhTVQwRHdsSnozbU00VjhkcFdTOFB4bVR2MXBQdnRSRzVMc2ZTUTlZQ0s2b3o0bUpsU0Y2R2o4REZySVFJUFpuejVkcUZzcEx5Qmt4VmJrR3QxRE3SAZYBQVVfeXFMTjBkRkVucTNOSHpUbk05NjRfTTdjdnNMT2R4VHpaVkpvLWtuWUcyRkVHZmtwdEhad2UyUUR6Y01uelJPTE5aN3JveENWUHVYODZNZTZaWWN4blBmeVB2bFl5TVFIb196NFpkZUZITkhrUjQ5S1U4anQ3MzJ6dmktWFVabkZkZF9PQmFhODlCVVJoeENfMTdn?oc=5",
+   "src": "The Defence Blog",
+   "kind": "media",
+   "lang": "en",
+   "excerpt": "",
+   "score": 5.0,
+   "cat": [
+    "ej"
+   ],
+   "region": [
+    "eu"
+   ],
+   "keys": [
+    "Tornado ECR"
+   ],
+   "first": "2026-12-24",
+   "title_ko": "이탈리아, 레이더 사냥 토네이도 ECR 거의 29년 만에 퇴역"
+  },
+  {
+   "id": "2ea41a637a4b",
+   "date": "2026-12-23",
+   "time": "22:05",
+   "title": "이란은 전자전 전술을 통해 미국 정찰 ​​드론 13대를 나포했다고 주장했습니다.",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxON2ttUG1wVjRNMzlYbldDVUxkV0pSRnAzMGhhSFVXVEl3OWVsci0xWGFuTlFlSzNGZ0JHWE5pbXJ2YmlxaXo2SC1JMEp1VHFLd1FNdEMtSTdrUFRuZ3NiQ2l0MEg4TDdpSFZMbnNobkZYVzRLaFBiYTlWUUJxQWdvenRlZjJHZVEzRkF5TUIyMnRnakM3cVJ5LTMwSUFwZw?oc=5",
+   "src": "Vietnam.vn",
+   "kind": "media",
+   "lang": "ko",
+   "excerpt": "",
+   "score": 3.5,
+   "cat": [
+    "emso"
+   ],
+   "region": [
+    "us",
+    "me"
+   ],
+   "keys": [
+    "전자전"
+   ],
+   "first": "2026-12-24"
+  },
   {
    "id": "94ac3646b804",
    "date": "2026-12-22",
