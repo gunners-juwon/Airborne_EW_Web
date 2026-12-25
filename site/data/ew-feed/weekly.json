@@ -1,6 +1,161 @@
 {
- "updated": "2026.12.19",
+ "updated": "2026.12.26",
  "weeks": [
+  {
+   "week": "2026-12-21~2026-12-27",
+   "label": "12.21~12.26",
+   "written": "2026.12.26",
+   "total": 15,
+   "gov": 0,
+   "lead": "이번 주 수집 15건은 모두 보도이고 정부 원문 확인은 없었습니다. 수출형 KF-21 전자전 개조개발 과제에 안테나 업체가 참여한다는 업체 발표와, 이탈리아가 SEAD 임무를 F-35A로 넘기며 Tornado ECR을 퇴역시킨 소식이 눈에 띕니다.",
+   "highlights": [
+    {
+     "sys": "spj",
+     "title": "수출형 KF-21 정보융합·전자전 개조개발 — 에이스테크놀로지 안테나 공동개발 참여",
+     "summary": "KAI가 주관하는 '2026년 무기체계 개조개발 지원사업' 과제 「수출형 KF-21 정보융합 및 전자전 개조개발」에 에이스테크놀로지가 레이더경보수신기(RWR) 안테나와 저·고대역 배열 안테나 개발로 참여한다고 밝혔습니다. 기간은 2026년 12월부터 2030년 11월까지 48개월이며 계약금액은 공개되지 않았습니다. 업체 발표 기준이고 방사청 원문은 확인하지 않았습니다.",
+     "maps": [
+      [
+       "#history-detail-spj",
+       "현용 전력의 자체보호"
+      ]
+     ],
+     "check": "company",
+     "refs": [
+      {
+       "title": "에이스테크놀로지, KF-21 전자전 안테나 공동개발 참여",
+       "url": "https://newspim.com/news/view/20261221000484",
+       "src": "뉴스핌",
+       "date": "2026-12-21"
+      },
+      {
+       "title": "Ace Technologies joins KAI-led KF-21 export electronic-warfare modification project",
+       "url": "https://www.seoulz.com/news/ace-technologies-joins-kai-led-kf-21-export-electronic-warfare",
+       "src": "Seoulz",
+       "date": "2026-12-21"
+      }
+     ],
+     "impact": []
+    },
+    {
+     "sys": "ej",
+     "title": "이탈리아 공군 Tornado ECR 퇴역 — SEAD 임무는 F-35A로",
+     "summary": "마지막 Tornado ECR 2대가 12.16 비행을 마쳤고, 이탈리아 공군은 SEAD 능력이 이미 F-35로 넘어갔다고 밝혔습니다(The Aviationist 보도, 공군 발표 인용). 다만 F-35에는 아직 대레이더미사일(AARGM-ER)이 통합되지 않았습니다. 전용 전자전·SEAD 기체 없이 스텔스기로 임무를 넘기는 사례로 비교에 쓸 수 있습니다.",
+     "maps": [
+      [
+       "#ej-case-comparison",
+       "획득사례 비교"
+      ]
+     ],
+     "check": "media",
+     "refs": [
+      {
+       "title": "The Italian Air Force Retires Its Tornado ECRs As The SEAD Mission Moves To The F-35A",
+       "url": "https://theaviationist.com/2026/12/24/italian-tornado-ecr-retirement/",
+       "src": "The Aviationist",
+       "date": "2026-12-24"
+      }
+     ],
+     "impact": []
+    },
+    {
+     "sys": "ej",
+     "title": "KF-21EJ 소개 영상 보도 — 새 공식 자료 없음",
+     "summary": "뉴스1이 KAI가 공개한 KF-21EJ 개념을 영상으로 다시 소개했습니다. 군의 소요 결정·예산·일정에 관한 새 공식 자료는 없으며, 지난주까지 보도된 구상의 재소개 수준입니다.",
+     "maps": [
+      [
+       "#history-detail-ej",
+       "근접 호위(EJ) 추진 경로"
+      ]
+     ],
+     "check": "media",
+     "refs": [
+      {
+       "title": "\"도입되면 北 하늘은 우리 것\"…한국형 전자전기 'KF-21EJ' 공개 [케방정]",
+       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAxMENKb2trei1TdlVEMVNFYlhPQndnTFBwcV96NWJjYWRkWER5c2V1UFBiUExTNUlscGt5cmg5d01LRkc2R0F1STFRTDhoY0FIX09ONlhnMXpYNGpvTWhVdUJRRzZ1RlU?oc=5",
+       "src": "뉴스1",
+       "date": "2026-12-22"
+      }
+     ],
+     "impact": []
+    },
+    {
+     "sys": "soj",
+     "title": "튀르키예 HAVA SOJ, KAAN 시제기와 같은 날 비행",
+     "summary": "튀르키예 국방매체가 원거리 지원 전자전기 HAVA SOJ의 비행 장면을 KAAN P1 시제기·괴크베이 헬기와 함께 전했습니다. 시험비행 진행 상황을 보여 주는 보도이며 제목 수준만 확인했습니다.",
+     "maps": [
+      [
+       "#history-detail-soj",
+       "원거리 지원(SOJ) 추진 경로"
+      ]
+     ],
+     "check": "media",
+     "refs": [
+      {
+       "title": "Turkey flies HAVA SOJ electronic warfare jet, KAAN P1 prototype, and Gokbey helicopter on same day",
+       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQRmNjRm01SHRleGZwQkgtNkgxMXB4Q3hmVXlybm1DOVlMS2VaaXZfSkRNV1JYdkxKdkh0azQ4Z1g1N3lza1FNV0RFa2RaS0w1d1FER093VHYwZ0lwX1VWamhvVzVkNWotdzVyeUhrRm94SXplZGg0SmJEdTljcnViZkNEWjBhQWJPVGdFd2FDQXo3X1JFYXF6eU55RkNaYWsyeHlIS3VMQjg2TUFad2kwMjcxRkRlak1UZnRmOFVqR3V5NEp1ZndlbHpWZVZPWnFlNnJocGxDUEl1M0k?oc=5",
+       "src": "SavunmaSanayiST (ssbulten)",
+       "date": "2026-12-25"
+      }
+     ],
+     "impact": []
+    }
+   ],
+   "signals": [
+    {
+     "name": "국방기술기획서 2027판 EJ 착수 표기",
+     "state": "변화 없음",
+     "note": "이번 주 2027판 공개 확인 안 됨"
+    },
+    {
+     "name": "공식 소요 결정",
+     "state": "변화 없음",
+     "note": "군 공식 결정 없음. 영상 보도는 기존 구상 재소개"
+    },
+    {
+     "name": "EJ 예산 반영",
+     "state": "변화 없음",
+     "note": "'27 확정 예산에서 EJ 항목 확인되지 않음"
+    },
+    {
+     "name": "합참 전자기전 조직",
+     "state": "변화 없음",
+     "note": "신임 합참의장(12.22 취임)이 청문회에서 사이버·전자기를 '신영역'으로 언급했으나 조직 관련 발표 없음"
+    },
+    {
+     "name": "해외 EJ 사업 진척(독일 EK·호주 등)",
+     "state": "변화 없음",
+     "note": "독일 EK·호주 신규 소식 없음. 이탈리아는 SEAD를 F-35A로 넘기며 Tornado ECR 퇴역"
+    },
+    {
+     "name": "국내 업체 EJ 구상 공개",
+     "state": "변화 없음",
+     "note": "KF-21EJ 영상 재소개(보도 ⚠). 별도로 수출형 KF-21 전자전 개조개발 과제가 업체 발표로 확인됨(자체보호 쪽)"
+    }
+   ],
+   "systems": {
+    "soj": "튀르키예 HAVA SOJ 비행 보도. 국내 정부 발표 없음",
+    "ej": "KF-21EJ 영상 재소개(새 공식 자료 없음). 이탈리아 Tornado ECR 퇴역 — SEAD는 F-35A로",
+    "spj": "수출형 KF-21 정보융합·전자전 개조개발에 RWR·배열 안테나 공동개발 업체 참여(2026.12~2030.11, 업체 발표)"
+   },
+   "status": {
+    "gov": 0,
+    "company": 1,
+    "media": 14,
+    "candidates": [
+     "수출형 KF-21 정보융합 및 전자전 개조개발(무기체계 개조개발 지원사업) — 방사청 원문 확인 후 아카이브 등록 검토"
+    ],
+    "todo": [
+     "방사청 '2026년 무기체계 개조개발 지원사업' 선정 공고에서 과제명·기간·지원액 원문 확인",
+     "이탈리아 공군 Tornado ECR 퇴역 발표 원문(Aeronautica Militare) 확인"
+    ],
+    "note": "정부 원문 확인 0건으로 시나리오 위치·후속 연구 판에는 반영하지 않았습니다. 업체 발표 1건은 정부 원문 확인 전까지 아카이브 등록 후보로만 둡니다."
+   },
+   "others": "미 해군 EA-18G의 AIM-9X 장착·드론 격추 표식 후속 보도가 이어졌고, 미 지역지는 이란 전쟁과 Whidbey 기지 그라울러 추락을 연결한 보고서를 전했습니다. 이란은 전자전으로 걸프 상공 미 드론을 격추·나포했다고 주장했으나 일방 주장으로 검증되지 않았습니다(⚠).",
+   "img": {
+    "src": "data/ew-feed/img/weekly-2026-12-27.jpg",
+    "thumb": "data/ew-feed/img/t-weekly-2026-12-27.jpg"
+   }
+  },
   {
    "week": "2026-12-15~2026-12-20",
    "label": "12.15~12.20",
