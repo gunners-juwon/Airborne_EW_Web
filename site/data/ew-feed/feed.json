@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-25 10:17 KST",
- "today": "2026-12-25",
- "added": 6,
+ "updated": "2026-12-26 10:07 KST",
+ "today": "2026-12-26",
+ "added": 2,
  "verified": false,
  "note": "키워드 자동 수집 결과(미검증). 원문 확인 후 아카이브에 반영.",
  "labels": {
@@ -26,19 +26,19 @@
   "2026-12"
  ],
  "stats": {
-  "total": 66,
-  "last7": 23,
-  "last30": 66,
+  "total": 68,
+  "last7": 19,
+  "last30": 68,
   "gov": 0,
   "cat": {
    "soj": 2,
-   "ej": 27,
+   "ej": 28,
    "spj": 7,
-   "emso": 30
+   "emso": 31
   },
   "region": {
    "kr": 15,
-   "us": 18,
+   "us": 19,
    "eu": 7,
    "cn": 1,
    "ru": 2,
@@ -48,6 +48,50 @@
   }
  },
  "items": [
+  {
+   "id": "88042e708c7c",
+   "date": "2026-12-26",
+   "time": "02:05",
+   "title": "In 1998, the Italian Air Force received its first Tornado ECRs; today, it is replacing them with F-35 Lightning II fighters",
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxORGN0ZUpOcHd0ZG50d1Bfd3VoRjlCSHA0RnFGVHFVcHVKVnFsQ2p0OHZod0VBOVJEV01KbTlOSzJncFprUmNHMmlRbzQ5dVdCQVpHMEhIb2tmVnBmUnFubWk2NzNzbEFKYmpNcEY5UFl5RllPSkw4czJCZW9LclJsUi1UbUxkekNrNDZ2Yk1XSmdQRTNaWDQ1NWJEbnJpZGs0NFU5dWc2TUhIQlUzV2dkRjY5dGlaZS01M3kySzg2RzZIZVdueGQtcDFIM3YyU09sQ2VON0VDTEJfNDN1NDFRdTRsX2EwWXpTd2pDOWNhNXZTN2h4cVcw?oc=5",
+   "src": "Zona Militar",
+   "kind": "media",
+   "lang": "en",
+   "excerpt": "",
+   "score": 6.5,
+   "cat": [
+    "ej"
+   ],
+   "region": [
+    "us"
+   ],
+   "keys": [
+    "Tornado ECR"
+   ],
+   "first": "2026-12-26",
+   "title_ko": "1998년에 이탈리아 공군은 최초의 Tornado ECR을 받았습니다. 오늘은 F-35 라이트닝 II 전투기로 교체하고 있습니다."
+  },
+  {
+   "id": "9792d6b28521",
+   "date": "2026-12-26",
+   "time": "00:18",
+   "title": "IRGC claims US drone crashed after 90-minute electronic warfare operation",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQXzMwZ1dKbUJwaHVscDlYOG4wSG5FbmtpRmJQV3pBUk5ZWGdMbjFnQmtieWtseF83UGY1UHdIemdTSkN0b0xxN0ROSXMtWm5fRWY2TUpEUDRoZktkMDF1UXNjWEpsUzlrOEZja1gwN0QyM0ZYZUJjbThhclJtOFFMRG5hbDB2anJPRTRyNndJWWxVRUZrUkRKb0RGa1lzRnpEUTBQTG9tazNZcUkxOWlv0gFWQVVfeXFMTVhoX3d5R0p5Zy16d2o3c1hBbURyZGM2clVWYXVSV1E5cEhSSXhBRGRRSWR0TFdjUnJLQ0pOVkRGMnp4akZqZWVEVmdvdXAtM3JfWVRQU1E?oc=5",
+   "src": "Dunya News",
+   "kind": "media",
+   "lang": "en",
+   "excerpt": "",
+   "score": 3.5,
+   "cat": [
+    "emso"
+   ],
+   "region": [],
+   "keys": [
+    "electronic warfare"
+   ],
+   "first": "2026-12-26",
+   "title_ko": "IRGC는 미국 드론이 90분간의 전자전 작전 끝에 추락했다고 주장했습니다."
+  },
   {
    "id": "e4c5761b0f3e",
    "date": "2026-12-25",
