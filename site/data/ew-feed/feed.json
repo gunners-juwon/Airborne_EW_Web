@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-26 10:07 KST",
- "today": "2026-12-26",
- "added": 2,
+ "updated": "2026-12-27 09:41 KST",
+ "today": "2026-12-27",
+ "added": 1,
  "verified": false,
  "note": "키워드 자동 수집 결과(미검증). 원문 확인 후 아카이브에 반영.",
  "labels": {
@@ -26,20 +26,20 @@
   "2026-12"
  ],
  "stats": {
-  "total": 68,
+  "total": 69,
   "last7": 19,
-  "last30": 68,
+  "last30": 69,
   "gov": 0,
   "cat": {
    "soj": 2,
-   "ej": 28,
+   "ej": 29,
    "spj": 7,
    "emso": 31
   },
   "region": {
    "kr": 15,
-   "us": 19,
-   "eu": 7,
+   "us": 20,
+   "eu": 8,
    "cn": 1,
    "ru": 2,
    "jp": 0,
@@ -48,6 +48,30 @@
   }
  },
  "items": [
+  {
+   "id": "42d04d81c874",
+   "date": "2026-12-27",
+   "time": "07:58",
+   "title": "Italian Air Force retires last Tornado ECR jets after nearly 29 years, handing SEAD role to F-35A",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZVYyckxUeGEtMWxaNFJmdDFlalhTMnpUR0U3Q0IzcklVVTBacEVYaGJxUUtYV2dKdHp4bC12Q0xLREJqM2dCeHllMW5Db0hvVDhmZHZkVFhJdXRRc3VsQXpBVXg1aWNqTUdHc1ViYVhNcHV5N0tXQVJ0UkRiWFpiZ21rV3ZmTDZuTENUWExUZFhvRjAzdUNCVFR4MTNNU01mTzJaMWFmS0ZRQ3hha3RQWV9mUl9yUWp2TUJ5QmlFVEhqdW8?oc=5",
+   "src": "Defence Industry Europe",
+   "kind": "media",
+   "lang": "en",
+   "excerpt": "",
+   "score": 7.5,
+   "cat": [
+    "ej"
+   ],
+   "region": [
+    "us",
+    "eu"
+   ],
+   "keys": [
+    "SEAD",
+    "Tornado ECR"
+   ],
+   "first": "2026-12-27"
+  },
   {
    "id": "88042e708c7c",
    "date": "2026-12-26",

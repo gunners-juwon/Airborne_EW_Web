@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26 10:07 KST",
+ "updated": "2026-12-27 09:41 KST",
  "sources": [
   {
    "id": "af-mil",
@@ -62,14 +62,14 @@
    "name": "The Aviationist",
    "ok": true,
    "n": 15,
-   "kept": 1
+   "kept": 0
   },
   {
    "id": "gnews-00",
    "name": "Google 뉴스 검색",
    "ok": true,
-   "n": 48,
-   "kept": 7
+   "n": 44,
+   "kept": 6
   },
   {
    "id": "gnews-01",
@@ -82,7 +82,7 @@
    "id": "gnews-02",
    "name": "Google 뉴스 검색",
    "ok": true,
-   "n": 9,
+   "n": 6,
    "kept": 0
   },
   {
@@ -96,8 +96,8 @@
    "id": "gnews-04",
    "name": "Google 뉴스 검색",
    "ok": true,
-   "n": 6,
-   "kept": 6
+   "n": 4,
+   "kept": 4
   },
   {
    "id": "gnews-05",
@@ -110,7 +110,7 @@
    "id": "gnews-06",
    "name": "Google 뉴스 검색",
    "ok": true,
-   "n": 5,
+   "n": 4,
    "kept": 1
   },
   {
@@ -124,8 +124,8 @@
    "id": "gnews-08",
    "name": "Google 뉴스 검색",
    "ok": true,
-   "n": 5,
-   "kept": 0
+   "n": 6,
+   "kept": 1
   },
   {
    "id": "gnews-09",
@@ -138,15 +138,15 @@
    "id": "gnews-10",
    "name": "Google 뉴스 검색",
    "ok": true,
-   "n": 72,
+   "n": 70,
    "kept": 0
   },
   {
    "id": "gnews-11",
    "name": "Google 뉴스 검색",
    "ok": true,
-   "n": 3,
-   "kept": 1
+   "n": 1,
+   "kept": 0
   },
   {
    "id": "gnews-12",
@@ -159,7 +159,7 @@
    "id": "gnews-13",
    "name": "Google 뉴스 검색",
    "ok": true,
-   "n": 1,
+   "n": 0,
    "kept": 0
   },
   {
@@ -173,7 +173,7 @@
    "id": "gnews-15",
    "name": "Google 뉴스 검색",
    "ok": true,
-   "n": 0,
+   "n": 2,
    "kept": 0
   },
   {
