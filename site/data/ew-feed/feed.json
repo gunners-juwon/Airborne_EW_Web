@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-27 09:41 KST",
- "today": "2026-12-27",
- "added": 1,
+ "updated": "2026-12-28 10:00 KST",
+ "today": "2026-12-28",
+ "added": 10,
  "verified": false,
  "note": "키워드 자동 수집 결과(미검증). 원문 확인 후 아카이브에 반영.",
  "labels": {
@@ -26,28 +26,240 @@
   "2026-12"
  ],
  "stats": {
-  "total": 69,
-  "last7": 19,
-  "last30": 69,
+  "total": 79,
+  "last7": 26,
+  "last30": 79,
   "gov": 0,
   "cat": {
    "soj": 2,
-   "ej": 29,
+   "ej": 32,
    "spj": 7,
-   "emso": 31
+   "emso": 38
   },
   "region": {
    "kr": 15,
-   "us": 20,
-   "eu": 8,
+   "us": 21,
+   "eu": 15,
    "cn": 1,
-   "ru": 2,
+   "ru": 9,
    "jp": 0,
    "me": 10,
    "nk": 0
   }
  },
  "items": [
+  {
+   "id": "411dd33525b8",
+   "date": "2026-12-28",
+   "time": "08:14",
+   "title": "X-BAT Revealed: AI UAV that can fly without a runway, defying electronic warfare.",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQN0Z2NzV3VVNYb05WekhOaFVBVUs0SkxuSm5BOHUyMVY0SmpoaWo1RS1sSW90aXowQjUxR0xyVlh6cnI3cUVfMldQLUVKUXAwNkZyQVBVbGdSZDY3V1otdnhzZjE4T3ZqZWxoWXFOenJkNFVmTGxaRGlwODZrYWF4Wm0zR2MtRE1SVFp6UkU1blhpYTVu?oc=5",
+   "src": "Vietnam.vn",
+   "kind": "media",
+   "lang": "en",
+   "excerpt": "",
+   "score": 3.5,
+   "cat": [
+    "emso"
+   ],
+   "region": [],
+   "keys": [
+    "electronic warfare"
+   ],
+   "first": "2026-12-28",
+   "title_ko": "X-BAT 공개: 전자전을 무시하고 활주로 없이 비행할 수 있는 AI UAV입니다."
+  },
+  {
+   "id": "3e41cda42822",
+   "date": "2026-12-28",
+   "time": "02:03",
+   "title": "Italy Retires Its Last Two Panavia Tornado ECR Air Defense Suppression Jets While Eurofighter Transfer To Ukraine Remains Unclear",
+   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNNFQ5RGU1bmtId0xzT0xsTllCUjlxOTljU1l4Q1lYZkdObTF2anpqR2RsazI4TWU2V29LaTJrVDdwaTBmYlFBb1ZKWVdfMnBMYkIxX2pRSW9uQklnd3p3Q2I4UlJhN3BNRnZnVzUtQmV4RThBRlZHdkhiREJvZzRjUmI3bnZPLWRTR2tRQjZjLWNrQmZKYVZ4bDlUdzYxWG9sQmJ5V2lnNnpjMS1paXFnUE9PZEVmQU5ZMlkwR2tJUXF6U0NjU0tWTzhDWW5IM21BZ25PSTZaZ1V0dms3bnRZc2Y3X3dRX0Y0N1h4TWp4dzNVcnFZUVlOXzZUcjVkaTFx?oc=5",
+   "src": "Defense Express",
+   "kind": "media",
+   "lang": "en",
+   "excerpt": "",
+   "score": 6.0,
+   "cat": [
+    "ej"
+   ],
+   "region": [
+    "eu",
+    "ru"
+   ],
+   "keys": [
+    "Tornado ECR"
+   ],
+   "first": "2026-12-28",
+   "title_ko": "이탈리아, 마지막 두 대의 파나비아 토네이도 ECR 방공 전투기 퇴역"
+  },
+  {
+   "id": "5265d1c964b2",
+   "date": "2026-12-27",
+   "time": "23:32",
+   "title": "Italy Retires Tornado ECR Jets, Hands Air Defense Suppression to F-35A",
+   "url": "https://thedefensepost.com/2026/12/27/italy-retires-tornado-ecr-jets-hands-air-defense-suppression-to-f-35a/",
+   "src": "The Defense Post",
+   "kind": "media",
+   "lang": "en",
+   "excerpt": "",
+   "score": 6.5,
+   "cat": [
+    "ej"
+   ],
+   "region": [
+    "eu"
+   ],
+   "keys": [
+    "Tornado ECR"
+   ],
+   "first": "2026-12-28",
+   "title_ko": "이탈리아, 토네이도 ECR 제트기를 퇴역시키고 F-35A에 방공 억제권 부여"
+  },
+  {
+   "id": "e6624de58cb5",
+   "date": "2026-12-27",
+   "time": "22:17",
+   "title": "Ukrainian electronic warfare interrupted flight of Russian drone that fell in Poland, DM says",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZ0c0S200U1JsX00wQW83anZzWmMtV0Y5ZVZpb3ljNVFDaXh2S3dUZXFkXzNFNTczSWI3eXBzUWNpbGVPbHN6R2Mwc3BLTURLX1ZXejhZaU0tSk5aUmRlZC0taGVibGYyNThjZHdRbThRWUJCd200V2dBRWtiZkIwYkRQSnBNY3lKa0M3aHFIMmI3YWR5NzNHN1FrM2djRGo1aHVkN2JMX194RWZkaFZJTFFpQndiZEplVHJCMGdhd09fc2vSAb8BQVVfeXFMT2RiNTRFX1E3TXEtaEZ1SHFQNkcxM0pVc3JLM0FZcFFxR2dBVkVBeHBMWWhaN2E0SXItREw5UEtyRFNMNGh6NFJ5a0VfdXpibXJKWl9vdF9DLTFJd0JsVTNxazQ3SjRjZUM3R2FUTFFLSEdrVGZFZG43ekpmaE53U3FLNTU4VGFUeDc4RnRZUTYtZHlybnVVVEd5Z3NIbUtLZGpJVHBtdzZhTGxJdnVqTWdUanBHZXhEYnFJWnZ3WWs?oc=5",
+   "src": "The New Voice of Ukraine",
+   "kind": "media",
+   "lang": "en",
+   "excerpt": "",
+   "score": 3.5,
+   "cat": [
+    "emso"
+   ],
+   "region": [
+    "eu",
+    "ru"
+   ],
+   "keys": [
+    "electronic warfare"
+   ],
+   "first": "2026-12-28",
+   "title_ko": "DM은 우크라이나 전자전이 폴란드에 떨어진 러시아 드론의 비행을 방해했다고 말했습니다."
+  },
+  {
+   "id": "786124106bd1",
+   "date": "2026-12-27",
+   "time": "18:55",
+   "title": "Poland Finds Russian Drone Disrupted by Ukrainian Electronic Warfare",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNelV5TG15Z091RzF5OTN5cXdvZXhMWlJ3d3lEU3Y1UkNrZVFtRVFCa3BFRXZuaC1NNFNORzFDLXA0eVR1cE1IaFNieVVnTGlLZmVTd3dFbDJSREJRRnF6dkpSVVAzQVhLbXltSUw1Z0l0bHkyVEVOcGFKRzFtQ2wtM2taVmNSUHRhVWRwLUdhOE9BQ3NlY0JuQUFyMnBvWW9renc?oc=5",
+   "src": "BeritaJejaring.co.id",
+   "kind": "media",
+   "lang": "en",
+   "excerpt": "",
+   "score": 3.5,
+   "cat": [
+    "emso"
+   ],
+   "region": [
+    "eu",
+    "ru"
+   ],
+   "keys": [
+    "electronic warfare"
+   ],
+   "first": "2026-12-28",
+   "title_ko": "폴란드, 우크라이나 전자전으로 인해 러시아 드론이 교란된 것을 발견"
+  },
+  {
+   "id": "ede5e10a6b18",
+   "date": "2026-12-27",
+   "time": "18:49",
+   "title": "Poland Finds Russian Drone After Ukrainian Electronic Warfare Disruption",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUExzNFNJUUNOazNEdnExOEpvbkVjYjRGb2IyOHdqT3JJRFBNTUZFd0VJb1p6bnlUdy13SWtuVXpJdHRtSnF0VzNjeEF0Rjdjall6bEw3VVU1MVJweVpoSThkTmZDVUFzODE1LW95Z0R3V09nVkdPUGtzMHBySk5wTnhtcmtFbzhIYlRnaDdEYk5od1hkWkVQOW5qRkVub0FEdWc?oc=5",
+   "src": "Demokratis.co.id",
+   "kind": "media",
+   "lang": "en",
+   "excerpt": "",
+   "score": 3.5,
+   "cat": [
+    "emso"
+   ],
+   "region": [
+    "eu",
+    "ru"
+   ],
+   "keys": [
+    "electronic warfare"
+   ],
+   "first": "2026-12-28",
+   "title_ko": "폴란드, 우크라이나 전자전 교란 후 러시아 드론 발견"
+  },
+  {
+   "id": "71bb89c0efd0",
+   "date": "2026-12-27",
+   "time": "18:47",
+   "title": "Poland Says Ukrainian Jamming Diverted Russian Drone",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ZZXJZTmRCRFNYVTkxYmhENVFQNVF4Y1lqNW5xTVFBWW5kS3ZRQU0yVGNXZ1VDWFVFWGIxcDlmQWVoZUxXUnNxMmwwVE9oUWZ2ZjZpZ2FqUG5TMkhpaU1pRw?oc=5",
+   "src": "cwibc.co.id",
+   "kind": "media",
+   "lang": "en",
+   "excerpt": "",
+   "score": 3.5,
+   "cat": [
+    "emso"
+   ],
+   "region": [
+    "eu",
+    "ru"
+   ],
+   "keys": [
+    "jamming"
+   ],
+   "first": "2026-12-28",
+   "title_ko": "폴란드, 우크라이나의 전파 교란이 러시아 드론의 방향을 전환했다고 밝혔습니다"
+  },
+  {
+   "id": "02167e3b7a4e",
+   "date": "2026-12-27",
+   "time": "10:15",
+   "title": "A Russian drone entered Poland due to the operation of Ukrainian electronic warfare systems – Polish military theory",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNR0p6WV9LWjd2aW1OYnA0LXRFYjJEbnRyT0ZnWkEwNjhGU3Y1THlkNXBsckZXalg1Wk9FNGVPX0tCWUozQUxzLTBiVHlyYVI4aW1JMm1HWWQwNGswMGpQdUhrSG9Wc0R6cmw4WFNCaVBuRlluUXpEU0Y4Y1BSdGdRNWV3aTM3TEFVXzhZZ1laLVR0VkprV2FFUTUzOUthZlRqUTFqMjEtVkplWVdsVzJSQzZQOXplRVphRHlSVW9uSFIyWTJhdGozUk9UT2FEVEgwWVA00gHSAUFVX3lxTE5DX0E0OU5sUUJmV1JKRWNLVXpGM3d0MmN0ZlM3Z1ZfRndQbUlzdi1Sb2ZrTmU2T25Jd21qdzY4R3RFVjRIOHAzZzFqbi0yUHpBeTZXbm40a1p6WTYyNUU4alQ0dHRPMmE0YnkwN2hFeFZkeF85VXFSZXFkNDJkTUxkVEpJYmVFekJKREx6NEZMckJYejBDNkVXYmVHakJ5YXNlS2RtcW85NFptY203d2psWnRJLXlzODB0ZFBzbHo0V1hFb2NRQlV0TDNEWTlzTDFXZw?oc=5",
+   "src": "Українські Національні Новини (УНН)",
+   "kind": "media",
+   "lang": "en",
+   "excerpt": "",
+   "score": 3.5,
+   "cat": [
+    "emso"
+   ],
+   "region": [
+    "eu",
+    "ru"
+   ],
+   "keys": [
+    "electronic warfare"
+   ],
+   "first": "2026-12-28",
+   "title_ko": "우크라이나 전자전 시스템 가동으로 러시아 드론이 폴란드에 진입 - 폴란드 군사 이론"
+  },
+  {
+   "id": "0a6d1812aac0",
+   "date": "2026-12-27",
+   "time": "09:43",
+   "title": "Suspected Russian Drone Crashes in Poland After Entering Airspace; Polish Military Suspects Ukrainian Electronic Warfare Interference",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9ZR3JfLUtxUmg5MWVIWFZyam8wb19MT3cxRXNwUlI4eDg3MThkSHNiXzI1UVJQamIxUUJNSXMweWc2T2RtR296eFFCWlNxU3BPOFZiQUswLW5PSE5yaTc0ZjVqZmU3Y0NSbzBnSzhqU0RvUjBrdTJBeno2WQ?oc=5",
+   "src": "VOCO News",
+   "kind": "media",
+   "lang": "en",
+   "excerpt": "",
+   "score": 3.5,
+   "cat": [
+    "emso"
+   ],
+   "region": [
+    "eu",
+    "ru"
+   ],
+   "keys": [
+    "electronic warfare"
+   ],
+   "first": "2026-12-28",
+   "title_ko": "러시아 드론이 영공 진입 후 폴란드에 추락한 것으로 의심됨; 폴란드군, 우크라이나 전자전 간섭 의심"
+  },
   {
    "id": "42d04d81c874",
    "date": "2026-12-27",
@@ -63,14 +275,37 @@
     "ej"
    ],
    "region": [
-    "us",
-    "eu"
+    "us"
    ],
    "keys": [
     "SEAD",
     "Tornado ECR"
    ],
-   "first": "2026-12-27"
+   "first": "2026-12-27",
+   "title_ko": "이탈리아 공군, 거의 29년 만에 마지막 Tornado ECR 제트기를 퇴역시키고 SEAD 역할을 F-35A에 넘겨줌"
+  },
+  {
+   "id": "83d63f39889f",
+   "date": "2026-12-26",
+   "time": "02:15",
+   "title": "Italian Air Force Retires Its Last Two Panavia Tornado ECRs",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNV2RnOG5IQ3JvYjVJRlk5VW1GcVE3azluWVo4eFg4YWotek9jWlpNSDdJNTFEU1NxLUhya0tOU254d1A3Qk9sUDVtUEVxVmRZOUU5czMxTlNvWlYxTE40RjVadTlYaVpHMW45ZHhkSDdoSzQ0UDFkU2c5VkdwY2pWSVR3c0FhcG5GYklPdGFTdw?oc=5",
+   "src": "SSBCrack",
+   "kind": "media",
+   "lang": "en",
+   "excerpt": "",
+   "score": 5.5,
+   "cat": [
+    "ej"
+   ],
+   "region": [
+    "us"
+   ],
+   "keys": [
+    "Tornado ECR"
+   ],
+   "first": "2026-12-28",
+   "title_ko": "이탈리아 공군, 마지막 두 대의 Panavia Tornado ECR 퇴역"
   },
   {
    "id": "88042e708c7c",
