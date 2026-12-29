@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-28 10:00 KST",
- "today": "2026-12-28",
- "added": 10,
+ "updated": "2026-12-29 12:40 KST",
+ "today": "2026-12-29",
+ "added": 9,
  "verified": false,
  "note": "키워드 자동 수집 결과(미검증). 원문 확인 후 아카이브에 반영.",
  "labels": {
@@ -26,28 +26,230 @@
   "2026-12"
  ],
  "stats": {
-  "total": 79,
-  "last7": 26,
-  "last30": 79,
+  "total": 88,
+  "last7": 34,
+  "last30": 88,
   "gov": 0,
   "cat": {
    "soj": 2,
-   "ej": 32,
-   "spj": 7,
-   "emso": 38
+   "ej": 38,
+   "spj": 8,
+   "emso": 40
   },
   "region": {
    "kr": 15,
-   "us": 21,
-   "eu": 15,
+   "us": 23,
+   "eu": 19,
    "cn": 1,
-   "ru": 9,
+   "ru": 10,
    "jp": 0,
    "me": 10,
    "nk": 0
   }
  },
  "items": [
+  {
+   "id": "647dd1b24fed",
+   "date": "2026-12-29",
+   "time": "06:32",
+   "title": "This NATO Country Just Retired Its Last Panavia Tornado ECR Fighters",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdm84T2Rib0Vhc1E4ZHl5b1ZyNk1nNG5UVVBjTFVGa3JHMGFEQmRJdGFKbTRhcFpnMFZMMGdfdHdWU2R3V0tvSjNhODNvQXprcFUtRGllYzhQaDRmM1VrMTBSV2Q1QzNBWXhvenhoYWNTemM3VjhpMWtrZnpSc0VrLV9DNUVUSkpVZUo4U0h2QVE3UC04REVxVmQ3U0ZMYlBTaFVDbHk2dGJLRlFWMHdwVW1fOA?oc=5",
+   "src": "The National Interest",
+   "kind": "media",
+   "lang": "en",
+   "excerpt": "",
+   "score": 5.5,
+   "cat": [
+    "ej"
+   ],
+   "region": [
+    "eu"
+   ],
+   "keys": [
+    "Tornado ECR"
+   ],
+   "first": "2026-12-29",
+   "title_ko": "이 NATO 국가는 마지막 Panavia Tornado ECR 전투기를 퇴역시켰습니다"
+  },
+  {
+   "id": "1a72b5e25fb6",
+   "date": "2026-12-29",
+   "time": "05:22",
+   "title": "Getting to Know EPAWSS Technology on the F-15 Eagle Fighter Aircraft",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeVRoUTdmOWM1MzF3V1NYd2N5VUtRakh3OXg0Z2NSS2ZHUFZ0cmNHTmNyb3A3OTlVZDlQSVZfLUdZcFkwbDYwYmVHSEpDVWpubm5XRk9lb1hHY0V5R0Jsakphdm5kUzI3Y2ZCUG1WcmpLS3hNMzkzZWZudnFGREdmRHJNa1Y0MVlVV1hNOXB0V0MtcWNuT25XSEQ2NldIeS03blNyQWh0V0ZfX1U?oc=5",
+   "src": "www.hobbymiliter.com",
+   "kind": "media",
+   "lang": "en",
+   "excerpt": "",
+   "score": 6.5,
+   "cat": [
+    "spj"
+   ],
+   "region": [],
+   "keys": [
+    "EPAWSS"
+   ],
+   "first": "2026-12-29",
+   "title_ko": "F-15 이글 전투기의 EPAWSS 기술 알아보기"
+  },
+  {
+   "id": "c8b87fe5b179",
+   "date": "2026-12-29",
+   "time": "03:50",
+   "title": "Italy retires Tornado ECR after nearly 29 years as F-35A takes over",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTzFpejRuNXpUVmtZSVVBSWlnbzRabThlLXhWdXhQOTZSRHZsRGNOMGpmbU92LWdWaWJhVVZVQTN3LTdBeVRLclE5ZVc3M1Iyc2l6Y3RaV2xOeWhrMHo0ekNXWU5PTnFSckxaM2NuRFZuVHBhTTJmbDEyMVhUVjdndUNPcUIxR2M4ZG5lRHZKcDlNenBTclpaSnVvTjR5WGQxTGc?oc=5",
+   "src": "Geo News",
+   "kind": "media",
+   "lang": "en",
+   "excerpt": "",
+   "score": 5.5,
+   "cat": [
+    "ej"
+   ],
+   "region": [
+    "eu"
+   ],
+   "keys": [
+    "Tornado ECR"
+   ],
+   "first": "2026-12-29",
+   "title_ko": "이탈리아, F-35A 인수로 거의 29년 만에 Tornado ECR 퇴역"
+  },
+  {
+   "id": "481eee023849",
+   "date": "2026-12-28",
+   "time": "20:58",
+   "title": "Italian Air Force Retires Tornado ECR as F-35 Takes Over Its Missions",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOaUtSZkpNbEFDU252V2RIbUJDSWJ4RmRYRzhJaGRFQk0xMHJXQUZ0WnRBd2Nfak1MWHZvUjBjQ0otMVpQQnNPdVhOVnVkYUxDMExxUEZPWVF6Nmlzb05xQUlFT1BYWGx3RWZvb2ZuNU4zeWNoUDE3eUtVRXl5dWJZUjk2c1pYUWFhX0xrT000SGZHODJnbTNLTGhndjJjQ0Jv?oc=5",
+   "src": "BGNES",
+   "kind": "media",
+   "lang": "en",
+   "excerpt": "",
+   "score": 6.0,
+   "cat": [
+    "ej"
+   ],
+   "region": [
+    "us"
+   ],
+   "keys": [
+    "Tornado ECR"
+   ],
+   "first": "2026-12-29",
+   "title_ko": "이탈리아 공군, F-35가 임무를 맡으면서 Tornado ECR 퇴역"
+  },
+  {
+   "id": "9ad6a59d97e0",
+   "date": "2026-12-28",
+   "time": "19:29",
+   "title": "Italy retires Tornado ECR specialized aircraft",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNc09GSlNwb1FRaW9pbGZSZ1NVa2Vaa1pnZlZsV0dXVEozNXd5N3hsRGpNdllEd3hpV3Q3VkZHWkdUNVJRQXJoV1E3eFJOS2daT0J1NTVTdUl1T1UzVkNQMGxDSzFYVmp2d3ExeXA3Sl8xS1VVVndxTTkybG42SWI3b3JyT09WdElMcWxRRGZJdFoyRzd3a0lRM0xTZEhlRWpXeUxoMHNhOHJwRVl50gGyAUFVX3lxTE0xd3VJeHBrTTIzYjB5T1BhVWJXLU1hRXpWZ1Zmak00YjF1WndCaDV2S3l1N2FOYzhUOXUzQVQzWnFuX21tV1k1RUJoN3hoMmhmM1NJWE9zVUh5ZVBOblAyUDd1NjdJcElITV9LRU54Q1MyeEx1T1FlQkJ3d29uVHFEWDdqcHRQeWpheVg3MTlUNWhZVGFNNWdQdi1uZU9QekRkcGhndmFDVDd6RzIzck5FUGc?oc=5",
+   "src": "BurgasMedia",
+   "kind": "media",
+   "lang": "en",
+   "excerpt": "",
+   "score": 5.5,
+   "cat": [
+    "ej"
+   ],
+   "region": [
+    "eu"
+   ],
+   "keys": [
+    "Tornado ECR"
+   ],
+   "first": "2026-12-29",
+   "title_ko": "이탈리아, Tornado ECR 특수 항공기 퇴역"
+  },
+  {
+   "id": "15557802eccc",
+   "date": "2026-12-28",
+   "time": "19:16",
+   "title": "Italian Air Force retires Tornado ECR as the F-35 inherits its missions",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSVNrbEkxWEZvVHREV3lCT3F5V29rY0J6MWhNZnpxME8tZ0E3TmdGZEtRQ0c0M01QVW94SHJHdGs1eldiTUZyOVJPYVhOdVVYRjhfT3NMNmIycWw0bFFnZVc2RHo1cE93OGRrLWRxRUZqb1JBWEtuN3A3SXBLRjdOR0xGNG1Ed2tJWU9yZkpRc3pzVlJPa0JFdnhTNkJYLVVlTDdSQVl0YWtZdEtXYTRveEZR?oc=5",
+   "src": "Newswav",
+   "kind": "media",
+   "lang": "en",
+   "excerpt": "",
+   "score": 6.0,
+   "cat": [
+    "ej"
+   ],
+   "region": [
+    "us"
+   ],
+   "keys": [
+    "Tornado ECR"
+   ],
+   "first": "2026-12-29",
+   "title_ko": "이탈리아 공군, F-35의 임무 계승으로 Tornado ECR 퇴역"
+  },
+  {
+   "id": "f12730cd9673",
+   "date": "2026-12-28",
+   "time": "13:47",
+   "title": "Italy Retires Last Tornado ECR Jets, Hands Radar-Hunting Role to F-35A",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUUlUQk16aXBWeldsVGhWZ2pBSnRJZHVDeGtvbm52TER3U0Fra1pmc3VHZEs1V3NRck5obm5INmRaa0pCNGFRMVVNTDdjaXFpVWpxczhfTV9HOXBieHViM0owc1NqVVVNWlBGZjNyM093bTF5ZjBwMW5GeklmcFZFa29icGI4RnRvZGhkMzlYczhQaFdsRUE?oc=5",
+   "src": "The SOFX Report",
+   "kind": "media",
+   "lang": "en",
+   "excerpt": "",
+   "score": 6.0,
+   "cat": [
+    "ej"
+   ],
+   "region": [
+    "eu"
+   ],
+   "keys": [
+    "Tornado ECR"
+   ],
+   "first": "2026-12-29",
+   "title_ko": "이탈리아, 마지막 토네이도 ECR 제트기를 퇴역시키고 레이더 사냥 역할을 F-35A에 넘겨줌"
+  },
+  {
+   "id": "cae0aa15f270",
+   "date": "2026-12-28",
+   "time": "12:37",
+   "title": "Ukraine to reinforce Zaporizhzhia air defence with EW systems and jet-powered interceptors",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQYlpXNEdUS2FzV3FCRFVEbm5XdVJjdGhLWDVtV1B1LTU3Qm9sLVdmVkozRERBSDhUTWpHV3JvTjJydmtuYVViZ3V1MERRd3llWFcxYlFXeFlHZmswZGl1dHJQVjlBeDc0VEtVVXpidWY5bmFMX0NqYjBDYjhaV3NsSndoM1FiTGJSamRGWFhnUXJtMkx0Y0xYQjlxMkVKT1o0NG54bHNKaThxM0VKTlRXSTd6MEt3SVJqTThtcWlLSDZ5bUhfZFpfdzFtUllmVkdsXzlUV2VZVktvQm5WUlFIMWJNWUlmOGNS?oc=5",
+   "src": "Unmanned airspace",
+   "kind": "media",
+   "lang": "en",
+   "excerpt": "",
+   "score": 3.5,
+   "cat": [
+    "emso"
+   ],
+   "region": [
+    "ru"
+   ],
+   "keys": [
+    "EW "
+   ],
+   "first": "2026-12-29",
+   "title_ko": "우크라이나, EW 시스템과 제트추진 요격기로 Zaporizhzhia 방공 강화"
+  },
+  {
+   "id": "3ee3846d4b60",
+   "date": "2026-12-28",
+   "time": "09:13",
+   "title": "X-BAT 공개: 활주로 없이 비행하고 전자전을 무력화할 수 있는 AI 무인 항공기.",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOV1YtQ1l5dFByd1l4ODBaTGhJc0M4ZVhKdG52dEVVOUw4WUluNU5yQUVKVjNYd0dPSXcwbk5jOTZKTVZ2UkRJUEZmTWt1YUx1TjM1TC0xbnFrNUd6Uy15NHFEelRtWVJGRU5WQjE0bXVUMHVtS0o1RFZiaV9RSG4yNFU1dVlPc2tRcmt6NS1nd3dTZ2Ut?oc=5",
+   "src": "Vietnam.vn",
+   "kind": "media",
+   "lang": "ko",
+   "excerpt": "",
+   "score": 4.5,
+   "cat": [
+    "emso"
+   ],
+   "region": [],
+   "keys": [
+    "전자전"
+   ],
+   "first": "2026-12-29"
+  },
   {
    "id": "411dd33525b8",
    "date": "2026-12-28",
