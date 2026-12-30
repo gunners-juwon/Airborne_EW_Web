@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-29 12:40 KST",
- "today": "2026-12-29",
- "added": 9,
+ "updated": "2026-12-30 10:52 KST",
+ "today": "2026-12-30",
+ "added": 3,
  "verified": false,
  "note": "키워드 자동 수집 결과(미검증). 원문 확인 후 아카이브에 반영.",
  "labels": {
@@ -26,20 +26,20 @@
   "2026-12"
  ],
  "stats": {
-  "total": 88,
+  "total": 91,
   "last7": 34,
-  "last30": 88,
+  "last30": 91,
   "gov": 0,
   "cat": {
    "soj": 2,
-   "ej": 38,
+   "ej": 41,
    "spj": 8,
    "emso": 40
   },
   "region": {
    "kr": 15,
-   "us": 23,
-   "eu": 19,
+   "us": 24,
+   "eu": 20,
    "cn": 1,
    "ru": 10,
    "jp": 0,
@@ -48,6 +48,53 @@
   }
  },
  "items": [
+  {
+   "id": "ded8e355be8d",
+   "date": "2026-12-29",
+   "time": "21:00",
+   "title": "Italian Air Force retires Tornado ECR",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA2RmtxVUJlYUljb0xtUlZBMFZXRzV4MlE2NDBBZ1NfWEp5bXZpbzhFSFhjZW5jRTV6UHBWLXN1bXh6N01XbUY1RUNXOG1kMWMwRzlVRzNHUGM0STRjZ1U4YkFNaHZoQkVkaWdDSDhpQV9jUC1U?oc=5",
+   "src": "Key Aero",
+   "kind": "media",
+   "lang": "en",
+   "excerpt": "",
+   "score": 5.5,
+   "cat": [
+    "ej"
+   ],
+   "region": [
+    "us"
+   ],
+   "keys": [
+    "Tornado ECR"
+   ],
+   "first": "2026-12-30",
+   "title_ko": "이탈리아 공군, Tornado ECR 퇴역"
+  },
+  {
+   "id": "c2ef5b904dc7",
+   "date": "2026-12-29",
+   "time": "20:53",
+   "title": "Italy retires Tornado ECR as SEAD role transitions to F-35A",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVkVsYllZUVE2Q1QtSllpUDZjbmxOSTJyNXBHa0JCZ1gtRTd6ZTA3UmFPREdxVk9SMnpSWVZxVEpuQjRWMGtYamowaXEyZ0dKMVVaY09JTzBhdnA2UldtcnlsVHBVTkxjTHdpakxDdDREVHBtX1BoUms0a0dPVldaNmZvbkphWU1sR3k4TVEweXRIdkNUeGVTdTFSZW1zSXo0VHdaNmJ5aVJ3TTFfMVFjaDdVcXU0Z0dzbzRreUpkbTNWUkp1cFBz?oc=5",
+   "src": "Janes Defence Intelligence",
+   "kind": "media",
+   "lang": "en",
+   "excerpt": "",
+   "score": 6.5,
+   "cat": [
+    "ej"
+   ],
+   "region": [
+    "eu"
+   ],
+   "keys": [
+    "SEAD",
+    "Tornado ECR"
+   ],
+   "first": "2026-12-30",
+   "title_ko": "이탈리아, SEAD 역할이 F-35A로 전환됨에 따라 Tornado ECR 퇴역"
+  },
   {
    "id": "647dd1b24fed",
    "date": "2026-12-29",
@@ -183,6 +230,28 @@
    ],
    "first": "2026-12-29",
    "title_ko": "이탈리아 공군, F-35의 임무 계승으로 Tornado ECR 퇴역"
+  },
+  {
+   "id": "20a22d44b6f8",
+   "date": "2026-12-28",
+   "time": "19:05",
+   "title": "2026 Man of the Year: The EA-18G Growler",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQM3h3MnRsXzkzVTl0ejRPNzFuWlFvbU5DODNVODZocFk1cnZaVU00UUxydDNtZU13a245VVF0TGtQQVBuQkZ4cU1ZdnhqVm90dnlzcmJOa1lxeGFLaDJDX0pUckJKS2tMWU9vQXZmeXc5cVo5eV91X254UlhWeV9nWEE2OGd1dw?oc=5",
+   "src": "freebeacon.com",
+   "kind": "media",
+   "lang": "en",
+   "excerpt": "",
+   "score": 8.0,
+   "cat": [
+    "ej"
+   ],
+   "region": [],
+   "keys": [
+    "EA-18G",
+    "Growler"
+   ],
+   "first": "2026-12-30",
+   "title_ko": "2026년 올해의 남자: EA-18G Growler"
   },
   {
    "id": "f12730cd9673",
