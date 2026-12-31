@@ -2,6 +2,77 @@
  "month": "2026-12",
  "items": [
   {
+   "id": "e719f8158524",
+   "date": "2026-12-31",
+   "time": "07:21",
+   "title": "RTX wins $548M Navy contract for Next Generation Jammer",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZndydE82X0xaLTIxWFlzMlRPYTlmb19yWVl3YS0tZmNyMU1HMDFwb2FBaEYyOFVXMFhxLVY5aV95TTI0anYzNmZVZ2E5VjJDbjJwbFhaVmpUVGhZSHZRaWdrWGtZQUVuYmVxS1hXZ2ZZVmh0ek1TQ3BUNzBvNW9FdzJtR0Q3QllvNDBBbzcxdXVDOU9Wb19oMzBtUjZtaU9DVkZwVHlqU29WNVdqTkxaVE04cVBsb3M?oc=5",
+   "src": "StreetInsider",
+   "kind": "media",
+   "lang": "en",
+   "excerpt": "",
+   "score": 6.0,
+   "cat": [
+    "ej"
+   ],
+   "region": [
+    "us"
+   ],
+   "keys": [
+    "Next Generation Jammer",
+    "jammer"
+   ],
+   "first": "2026-12-31",
+   "title_ko": "RTX는 차세대 방해기(Next Generation Jammer)를 위해 5억 4,800만 달러 규모의 해군 계약을 체결했습니다."
+  },
+  {
+   "id": "782e893d0d0b",
+   "date": "2026-12-30",
+   "time": "16:16",
+   "title": "Italy retires Tornado ECR electronic warfare aircraft — Defence24",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPNXBvbWtqMTFQaU15QTgtb1NvblRhNjNxU0VRQmdJUExmZ2JEbmxKUElyeGs3V1NFTmlhTE9qOVRTX0hOUFBkTzdoRGFYaGxkczRqMEdyelN3WTZJNDZzRklDYkU4cVJWV0FFSFZwSXp0bmdlQkRTTUJfYjJacGZsay1uWWc5QVAyY1hrLWViaU81VE5faThnUQ?oc=5",
+   "src": "UA.NEWS",
+   "kind": "media",
+   "lang": "en",
+   "excerpt": "",
+   "score": 6.5,
+   "cat": [
+    "ej"
+   ],
+   "region": [
+    "eu"
+   ],
+   "keys": [
+    "Tornado ECR",
+    "electronic warfare"
+   ],
+   "first": "2026-12-31",
+   "title_ko": "이탈리아, 토네이도 ECR 전자전 항공기 퇴역"
+  },
+  {
+   "id": "5557961cc0f3",
+   "date": "2026-12-30",
+   "time": "14:26",
+   "title": "Raytheon Wins $137.4 Million Navy Contract for F/A-18 Radar Warning Receiver Support",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVENheWNhajctb0pxc3hpV3BVOURhYkRWaGtQZFRmMGFBTmhaLVRkM015dURRZzZwaF9wWUNnRGh6RVdpMVI3NUhPMk9yQzExR2thbnM2TWduV0xTemFDMTJUYTNaVGwwckYtcURjbUNMYkNKTldlMnFXYm9DMVpQRExPUzFIdGw1UEpJTw?oc=5",
+   "src": "The Defense Watch",
+   "kind": "media",
+   "lang": "en",
+   "excerpt": "",
+   "score": 3.5,
+   "cat": [
+    "spj"
+   ],
+   "region": [
+    "us"
+   ],
+   "keys": [
+    "radar warning"
+   ],
+   "first": "2026-12-31",
+   "title_ko": "Raytheon, F/A-18 레이더 경고 수신기 지원을 위해 1억 3,740만 달러 규모의 해군 계약 체결"
+  },
+  {
    "id": "ded8e355be8d",
    "date": "2026-12-29",
    "time": "21:00",
