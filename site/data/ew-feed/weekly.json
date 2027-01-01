@@ -1,6 +1,199 @@
 {
- "updated": "2026.12.26",
+ "updated": "2027.01.02",
  "weeks": [
+  {
+   "week": "2026-12-28~2027-01-03",
+   "label": "12.28~1.2",
+   "written": "2027.01.02",
+   "total": 23,
+   "gov": 2,
+   "lead": "이번 주 수집 23건은 모두 보도이고, 정부 원문은 아카이브 로그의 방사청 보도자료 2건(P-3C 항재밍 통신체계 개발, 국방과학기술조사서)으로 확인했습니다. 미 해군의 차세대 재머(NGJ-MB) 12세트 추가 주문과 이탈리아 Tornado ECR 퇴역 후속 보도가 수집분의 대부분을 차지했고, 국내 EJ·SOJ 관련 공식 진전은 없었습니다.",
+   "highlights": [
+    {
+     "sys": "ej",
+     "title": "미 해군, 차세대 재머(NGJ-MB) 12세트 5억 4,850만달러 주문 — Raytheon",
+     "summary": "미 해군이 EA-18G용 차세대 재머 중대역(NGJ-MB) 12개 세트(shipset)를 Raytheon에 약 5억 4,850만달러로 주문했다고 여러 매체가 전했습니다(12.30~1.1). 미 국방부 계약 공고 원문은 확인하지 않았습니다. 그라울러 전자공격 포드의 양산이 계속 이어지고 있다는 점에서 EA-18G 비교 근거를 보강하는 자료입니다.",
+     "maps": [
+      [
+       "#ea18g-evidence-summary",
+       "EA-18G 비교 근거"
+      ]
+     ],
+     "check": "media",
+     "refs": [
+      {
+       "title": "Raytheon Wins $548M US Navy Deal for 12 Growler Jammer Shipsets",
+       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5WYmx4ZmhJOTdHc0xkSnlTS1h0X1JmZHQ1MzFjX0IyMzJsT3FCOEwyT0xtQThUZFV2cTJyeFhhOE95ZmZZVWJESFJNVnVlcU1fcmV5TVFvc2o3QjByV2Q3UFc4alVYTS1adkNuTERiVlRxS0FidVE?oc=5",
+       "src": "The Defense Post",
+       "date": "2026-12-31"
+      },
+      {
+       "title": "U.S. Navy orders new Growler jamming pods in $548M Raytheon deal",
+       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNNVk4cTBVRmo4Y3EzNzVLN2s3SXV3Rzk2Y0RJYzZKZU5YZ2ExNTU1dFRuYzlQejJLcVNSS1Q3SmhlOThObHBabENEVS02YUs5NHJDMHN5MHZLajh1Z0drQU91RTNsajJTSUN3eUhiWmFqdXNVbXVlYjFnNGhTdnVBVkZicVA3cjdpNWJnNmhfTHVrUdIBlwFBVV95cUxNZEVpX2lXVXctdFBqR1FwbmF3ZE5HS1Noa05GaWo4ZzZoMlpFTWNSdVFmb3lGdDlhaU5lS3NqQjBtNkNTeWFoaEhPNkx1YWJxS1FUQkU3Q2g4MG9uVUhoOWN6a0RHRnREb0htdjE3SWI4N2J2S2N5dDZiRy1Ld1dYMS1iekwtS2twR0JvNEFMRE81SVBYOXFz?oc=5",
+       "src": "The Defence Blog",
+       "date": "2026-12-31"
+      }
+     ],
+     "impact": []
+    },
+    {
+     "sys": "emso",
+     "title": "방사청, P-3C 해상초계기 Link-22·SATURN 체계개발 착수 — 1,390억원, 항재밍 음성통신",
+     "summary": "방위사업청은 대한항공과 약 1,390억원 규모로 P-3C의 전술데이터링크를 Link-11에서 Link-22로, 무전기를 Have Quick-Ⅱ에서 항재밍·보안 음성통신 SATURN으로 바꾸는 체계개발 계약을 맺었습니다('27 예산 약 106억원, 2030년 개발 완료). 방사청은 '전자전 위협에 대응'하는 사업이라고 설명했습니다(보도자료, 정책브리핑 12.28 게시).",
+     "maps": [
+      [
+       "#ops-tech-title",
+       "작전사례에서 본 기술환경 변화"
+      ]
+     ],
+     "check": "gov",
+     "refs": [
+      {
+       "title": "해군 P-3C 해상초계기 통신체계 현대화 본격 추진",
+       "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795521",
+       "src": "방위사업청(정책브리핑)",
+       "date": "2026-12-28"
+      },
+      {
+       "title": "해군 P-3C 해상초계기 통신체계 현대화…Link-22·SATURN 도입",
+       "url": "https://www.newsis.com/view/NISX20261223_0003920513",
+       "src": "뉴시스",
+       "date": "2026-12-23"
+      }
+     ],
+     "impact": []
+    },
+    {
+     "sys": "emso",
+     "title": "국방과학기술조사서 2026 — 고정익 격차 분야(엔진·저피탐·무장제어)와 확보 과제(항재밍 통신 등)",
+     "summary": "방위사업청(국기연)이 「2026 국방과학기술조사서」 발간을 보도자료로 공식 발표했습니다(12.30 정책브리핑 게시). 전자전체계 중분류 기술수준 비교(2023→2026)는 이미 12.29에 이 웹페이지 출처 블록(정-16)에 반영했고, 이번 주에는 고정익 분야 결언을 따로 확인했습니다. 결언은 두 가지를 나눠 적습니다. ① 선진국과 격차·해외 의존이 있는 분야: 항공엔진 등 추진기관, 일부 핵심 구성품, 고도화된 저피탐 설계, 첨단 항공전자, 무장제어. ② 앞으로 확보할 기반기술(제언): 개방형 임무체계, 항재밍 통신, 무장 통합, 유무인 협업. KF-21은 전투기급 기체구조·항공전자 통합기술을 쌓은 사례로 언급됐습니다.",
+     "maps": [
+      [
+       "#source-metrics",
+       "전자전체계 기술수준과 연구 지표"
+      ]
+     ],
+     "check": "gov",
+     "refs": [
+      {
+       "title": "[국기연] 우리나라 국방과학기술 수준, 선진권 이상 기술 58%로 향상",
+       "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795989",
+       "src": "방위사업청(정책브리핑)",
+       "date": "2026-12-30"
+      },
+      {
+       "title": "2026 국방과학기술조사서 제1권 총론",
+       "url": "https://krit.re.kr/common/download.do?atchFileId=F20261228090341541&fileSn=0",
+       "src": "국방기술진흥연구소",
+       "date": "2026-12"
+      }
+     ],
+     "impact": []
+    },
+    {
+     "sys": "spj",
+     "title": "미 해군, F/A-18 레이더 경보수신기(RWR) 지원 1억 3,740만달러 — Raytheon",
+     "summary": "미 해군이 F/A-18의 레이더 경보수신기 지원을 위해 Raytheon과 약 1억 3,740만달러 계약을 맺었다고 보도됐습니다(12.30). 제목 수준만 확인했고 대상 기종 형상(ALR-67 계열 여부)과 계약 원문은 확인하지 않았습니다.",
+     "maps": [
+      [
+       "#history-detail-spj",
+       "현용 전력의 자체보호"
+      ]
+     ],
+     "check": "media",
+     "refs": [
+      {
+       "title": "Raytheon Wins $137.4 Million Navy Contract for F/A-18 Radar Warning Receiver Support",
+       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVENheWNhajctb0pxc3hpV3BVOURhYkRWaGtQZFRmMGFBTmhaLVRkM015dURRZzZwaF9wWUNnRGh6RVdpMVI3NUhPMk9yQzExR2thbnM2TWduV0xTemFDMTJUYTNaVGwwckYtcURjbUNMYkNKTldlMnFXYm9DMVpQRExPUzFIdGw1UEpJTw?oc=5",
+       "src": "The Defense Watch",
+       "date": "2026-12-30"
+      }
+     ],
+     "impact": []
+    },
+    {
+     "sys": "ej",
+     "title": "이탈리아 Tornado ECR 퇴역 후속 보도 — 'SEAD는 F-35A로'",
+     "summary": "지난주 전한 이탈리아 공군 Tornado ECR 퇴역을 Janes·Key Aero 등 10여 개 매체가 이어 보도했습니다. Janes는 SEAD 역할이 F-35A로 넘어간다고 정리했습니다. 전용 전자전·SEAD 기체 없이 스텔스기로 임무를 넘기는 사례로 획득사례 비교에 참고할 수 있으나, 공군 발표 원문은 아직 확인하지 않았습니다.",
+     "maps": [
+      [
+       "#ej-case-comparison",
+       "획득사례 비교"
+      ]
+     ],
+     "check": "media",
+     "refs": [
+      {
+       "title": "Italy retires Tornado ECR as SEAD role transitions to F-35A",
+       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVkVsYllZUVE2Q1QtSllpUDZjbmxOSTJyNXBHa0JCZ1gtRTd6ZTA3UmFPREdxVk9SMnpSWVZxVEpuQjRWMGtYamowaXEyZ0dKMVVaY09JTzBhdnA2UldtcnlsVHBVTkxjTHdpakxDdDREVHBtX1BoUms0a0dPVldaNmZvbkphWU1sR3k4TVEweXRIdkNUeGVTdTFSZW1zSXo0VHdaNmJ5aVJ3TTFfMVFjaDdVcXU0Z0dzbzRreUpkbTNWUkp1cFBz?oc=5",
+       "src": "Janes",
+       "date": "2026-12-29"
+      },
+      {
+       "title": "Italian Air Force retires Tornado ECR",
+       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA2RmtxVUJlYUljb0xtUlZBMFZXRzV4MlE2NDBBZ1NfWEp5bXZpbzhFSFhjZW5jRTV6UHBWLXN1bXh6N01XbUY1RUNXOG1kMWMwRzlVRzNHUGM0STRjZ1U4YkFNaHZoQkVkaWdDSDhpQV9jUC1U?oc=5",
+       "src": "Key Aero",
+       "date": "2026-12-29"
+      }
+     ],
+     "impact": []
+    }
+   ],
+   "signals": [
+    {
+     "name": "국방기술기획서 2027판 EJ 착수 표기",
+     "state": "변화 없음",
+     "note": "2027판 공개 확인 안 됨. 국방과학기술조사서 2026(12월 발간)은 기술수준 진단서로, EJ 착수 표기와는 별개"
+    },
+    {
+     "name": "공식 소요 결정",
+     "state": "변화 없음",
+     "note": "군 공식 결정·발표 없음"
+    },
+    {
+     "name": "EJ 예산 반영",
+     "state": "변화 없음",
+     "note": "'27 확정 예산에서 EJ 항목 확인되지 않음. 1월 방사청 업무계획 대기"
+    },
+    {
+     "name": "합참 전자기전 조직",
+     "state": "변화 없음",
+     "note": "관련 발표 없음"
+    },
+    {
+     "name": "해외 EJ 사업 진척(독일 EK·호주 등)",
+     "state": "변화 없음",
+     "note": "독일 EK·호주 신규 소식 없음. 미 해군 NGJ-MB 12세트 추가 주문(보도 ⚠)은 기존 EA-18G 양산 흐름"
+    },
+    {
+     "name": "국내 업체 EJ 구상 공개",
+     "state": "변화 없음",
+     "note": "이번 주 새 구상 공개 없음"
+    }
+   ],
+   "systems": {
+    "soj": "이번 주 국내외 새 소식 없음(전자전기 업체선정 관련 사안은 제외)",
+    "ej": "미 해군 NGJ-MB 12세트 5억 4,850만달러 주문(보도 ⚠), 이탈리아 Tornado ECR 퇴역 후속 보도. 국내 EJ 공식 진전 없음",
+    "spj": "미 해군 F/A-18 레이더 경보수신기(RWR) 지원 계약(보도 ⚠). 국내 자체보호 관련 공식 진전 없음"
+   },
+   "status": {
+    "gov": 2,
+    "company": 0,
+    "media": 23,
+    "candidates": [],
+    "todo": [
+     "미 국방부 계약 공고(12.29~12.31)에서 NGJ-MB 12세트·F/A-18 RWR 지원 계약 원문 확인",
+     "이탈리아 공군 Tornado ECR 퇴역 발표 원문(Aeronautica Militare) 확인",
+     "국방기술기획서 2027판 공개 여부(매년 상반기)"
+    ],
+    "note": "수집 23건은 모두 보도이고, 정부 원문 2건(방사청 보도자료 — P-3C 항재밍 통신체계, 국방과학기술조사서)은 수집분이 아닌 이번 주 아카이브 로그(12.29·12.30 카드)에서 확인한 것으로 이미 아카이브에 등록돼 있어 새 등록 후보는 없습니다. 시나리오 위치를 움직일 근거는 없어 후속 연구 판은 그대로 둡니다."
+   },
+   "others": "우크라이나는 자포리자 방공에 전자전 체계와 제트 추진 요격기를 보강한다고 전해졌고, 미 해군은 F/A-18·EA-18G 비행조종면 수리 계약(968만달러)을 맺었다고 보도됐습니다. 미국 한 매체는 EA-18G를 '2026년 올해의 인물'로 꼽았고, 베트남 매체는 X-BAT 무인기의 전자전 대응 능력을 소개했습니다(모두 보도 기준 ⚠). F-15 EPAWSS 해설 기사도 있었으나 새 공식 자료는 아닙니다. 국내에서는 국방과학기술조사서 2026이 고정익 확보 과제로 항재밍 통신을 제언했습니다(정부 원문, 핵심 3번).",
+   "img": {
+    "src": "data/ew-feed/img/weekly-2027-01-03.jpg",
+    "thumb": "data/ew-feed/img/t-weekly-2027-01-03.jpg"
+   }
+  },
   {
    "week": "2026-12-21~2026-12-27",
    "label": "12.21~12.26",
