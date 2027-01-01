@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-31 10:41 KST",
- "today": "2026-12-31",
- "added": 3,
+ "updated": "2027-01-01 10:54 KST",
+ "today": "2027-01-01",
+ "added": 6,
  "verified": false,
  "note": "키워드 자동 수집 결과(미검증). 원문 확인 후 아카이브에 반영.",
  "labels": {
@@ -23,23 +23,24 @@
   }
  },
  "months": [
+  "2027-01",
   "2026-12"
  ],
  "stats": {
-  "total": 94,
-  "last7": 36,
-  "last30": 94,
+  "total": 100,
+  "last7": 37,
+  "last30": 100,
   "gov": 0,
   "cat": {
    "soj": 2,
-   "ej": 43,
+   "ej": 48,
    "spj": 9,
-   "emso": 40
+   "emso": 41
   },
   "region": {
    "kr": 15,
-   "us": 26,
-   "eu": 21,
+   "us": 31,
+   "eu": 22,
    "cn": 1,
    "ru": 10,
    "jp": 0,
@@ -48,6 +49,103 @@
   }
  },
  "items": [
+  {
+   "id": "60a248b1161c",
+   "date": "2027-01-01",
+   "time": "00:40",
+   "title": "RTX's Raytheon lands $548.5M order for 12 EA-18G Growler jammer shipsets",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdE5ycDhCWTF1Qk5WX1JjWEZUeWtRVmJsZzRRWjNFMVpjSTVsMHc4Q093ZVdSSWxrYVNST1ZtbUpDWHVwa0xOdm5KczhfZ0U1QXNveFlTZzBHd3pYQjZGYlVCTDZwYWdsV3BtbXphUTAwY3ZSRGM3TUhjc01hRDR6bTY3b0pTVEZNa1YwbERnSDdsZjRB?oc=5",
+   "src": "MLQ.ai",
+   "kind": "media",
+   "lang": "en",
+   "excerpt": "",
+   "score": 9.0,
+   "cat": [
+    "ej"
+   ],
+   "region": [
+    "us"
+   ],
+   "keys": [
+    "EA-18G",
+    "Growler",
+    "jammer"
+   ],
+   "first": "2027-01-01",
+   "title_ko": "RTX의 Raytheon, EA-18G Growler 재머 선박 세트 12대에 대해 5억 4,850만 달러 규모 주문 체결"
+  },
+  {
+   "id": "0fdad7af5659",
+   "date": "2026-12-31",
+   "time": "19:08",
+   "title": "Raytheon Wins $548M US Navy Deal for 12 Growler Jammer Shipsets",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5WYmx4ZmhJOTdHc0xkSnlTS1h0X1JmZHQ1MzFjX0IyMzJsT3FCOEwyT0xtQThUZFV2cTJyeFhhOE95ZmZZVWJESFJNVnVlcU1fcmV5TVFvc2o3QjByV2Q3UFc4alVYTS1adkNuTERiVlRxS0FidVE?oc=5",
+   "src": "The Defense Post",
+   "kind": "media",
+   "lang": "en",
+   "excerpt": "",
+   "score": 6.0,
+   "cat": [
+    "ej"
+   ],
+   "region": [
+    "us"
+   ],
+   "keys": [
+    "Growler",
+    "jammer"
+   ],
+   "first": "2027-01-01",
+   "title_ko": "Raytheon, 12척의 Growler Jammer Shipset에 대한 5억 4,800만 달러 규모의 미 해군 거래 성사"
+  },
+  {
+   "id": "40c057ec9033",
+   "date": "2026-12-31",
+   "time": "17:50",
+   "title": "U.S. Navy orders new Growler jamming pods in $548M Raytheon deal",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNNVk4cTBVRmo4Y3EzNzVLN2s3SXV3Rzk2Y0RJYzZKZU5YZ2ExNTU1dFRuYzlQejJLcVNSS1Q3SmhlOThObHBabENEVS02YUs5NHJDMHN5MHZLajh1Z0drQU91RTNsajJTSUN3eUhiWmFqdXNVbXVlYjFnNGhTdnVBVkZicVA3cjdpNWJnNmhfTHVrUdIBlwFBVV95cUxNZEVpX2lXVXctdFBqR1FwbmF3ZE5HS1Noa05GaWo4ZzZoMlpFTWNSdVFmb3lGdDlhaU5lS3NqQjBtNkNTeWFoaEhPNkx1YWJxS1FUQkU3Q2g4MG9uVUhoOWN6a0RHRnREb0htdjE3SWI4N2J2S2N5dDZiRy1Ld1dYMS1iekwtS2twR0JvNEFMRE81SVBYOXFz?oc=5",
+   "src": "The Defence Blog",
+   "kind": "media",
+   "lang": "en",
+   "excerpt": "",
+   "score": 6.5,
+   "cat": [
+    "ej"
+   ],
+   "region": [
+    "us"
+   ],
+   "keys": [
+    "Growler",
+    "jamming"
+   ],
+   "first": "2027-01-01",
+   "title_ko": "미 해군, Raytheon과 5억 4,800만 달러 계약으로 새로운 Growler 재밍 포드 주문"
+  },
+  {
+   "id": "07a5749df4f8",
+   "date": "2026-12-31",
+   "time": "16:45",
+   "title": "Raytheon secures $548 million Next Generation Jammer deal",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWTJCUVRhNjlhNndVV1VoUjd0QlZwMWJzWFZVQkFkODM4TXl1cW5mVmVTWkpBbkI5RHBJNTRQRklXYXFmYTJHY3VtMTU0SS12SjY0Yy1JbGEyellOSWwxVERFdUtxTGZGMGU0YzdCUC1GdGp1RmFPc1IwdlhMdFdDZmNUR0Y1VzJnVmE1czdB?oc=5",
+   "src": "Envanter Medya",
+   "kind": "media",
+   "lang": "en",
+   "excerpt": "",
+   "score": 6.0,
+   "cat": [
+    "ej"
+   ],
+   "region": [
+    "us"
+   ],
+   "keys": [
+    "Next Generation Jammer",
+    "jammer"
+   ],
+   "first": "2027-01-01",
+   "title_ko": "Raytheon, 5억 4,800만 달러 규모의 차세대 방해 전파 계약 체결"
+  },
   {
    "id": "e719f8158524",
    "date": "2026-12-31",
@@ -95,6 +193,52 @@
    ],
    "first": "2026-12-31",
    "title_ko": "이탈리아, 토네이도 ECR 전자전 항공기 퇴역"
+  },
+  {
+   "id": "454d6e21a1b1",
+   "date": "2026-12-30",
+   "time": "16:16",
+   "title": "Italy retires Tornado electronic warfare aircraft — Defence24",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPNXBvbWtqMTFQaU15QTgtb1NvblRhNjNxU0VRQmdJUExmZ2JEbmxKUElyeGs3V1NFTmlhTE9qOVRTX0hOUFBkTzdoRGFYaGxkczRqMEdyelN3WTZJNDZzRklDYkU4cVJWV0FFSFZwSXp0bmdlQkRTTUJfYjJacGZsay1uWWc5QVAyY1hrLWViaU81VE5faThnUQ?oc=5",
+   "src": "UA.NEWS",
+   "kind": "media",
+   "lang": "en",
+   "excerpt": "",
+   "score": 3.5,
+   "cat": [
+    "emso"
+   ],
+   "region": [
+    "eu"
+   ],
+   "keys": [
+    "electronic warfare"
+   ],
+   "first": "2027-01-01",
+   "title_ko": "이탈리아, 토네이도 전자전 항공기 퇴역"
+  },
+  {
+   "id": "093a82e3d2a4",
+   "date": "2026-12-30",
+   "time": "15:05",
+   "title": "Boeing Wins $9.68 Million Navy Contract to Repair F/A-18 and EA-18G Flight Control Surfaces",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOYzRQMWVaTXoxSmRxMWZnSG50NFZkb04zMTZqcmxzM0RORlhua1N0MDIwQUJVY2pCZy1mY0ttR3U5S3lJeVNJOEhBd1hfN0FmcVNNZE5sSXo3QkFWTS0yNWtDM05pOWFidWJFODBwOHg2TTNuTDdnWnIzTTlfRmRtX0JoMUZUZ0JzTjdnNnN3Q2RVMmxWazBrUA?oc=5",
+   "src": "The Defense Watch",
+   "kind": "media",
+   "lang": "en",
+   "excerpt": "",
+   "score": 5.5,
+   "cat": [
+    "ej"
+   ],
+   "region": [
+    "us"
+   ],
+   "keys": [
+    "EA-18G"
+   ],
+   "first": "2027-01-01",
+   "title_ko": "보잉, F/A-18 및 EA-18G 비행 조종 표면 수리를 위한 968만 달러 규모의 해군 계약 체결"
   },
   {
    "id": "5557961cc0f3",
