@@ -1,7 +1,7 @@
 {
- "updated": "2027-01-01 10:54 KST",
- "today": "2027-01-01",
- "added": 6,
+ "updated": "2027-01-02 10:58 KST",
+ "today": "2027-01-02",
+ "added": 3,
  "verified": false,
  "note": "키워드 자동 수집 결과(미검증). 원문 확인 후 아카이브에 반영.",
  "labels": {
@@ -27,28 +27,99 @@
   "2026-12"
  ],
  "stats": {
-  "total": 100,
+  "total": 103,
   "last7": 37,
-  "last30": 100,
+  "last30": 103,
   "gov": 0,
   "cat": {
    "soj": 2,
-   "ej": 48,
+   "ej": 50,
    "spj": 9,
-   "emso": 41
+   "emso": 42
   },
   "region": {
    "kr": 15,
-   "us": 31,
-   "eu": 22,
+   "us": 32,
+   "eu": 23,
    "cn": 1,
-   "ru": 10,
+   "ru": 11,
    "jp": 0,
    "me": 10,
    "nk": 0
   }
  },
  "items": [
+  {
+   "id": "6b5e0789e165",
+   "date": "2027-01-02",
+   "time": "03:41",
+   "title": "US Navy expands Growler's radar-jamming capability with 24 new pods",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQ0RoYzF5clRCMncxUmRuS1NKNXFtYkp5SG4wdHdZamd1aEdtWGNZWGFxa1JaaElORjI2akZxYTl1blhaZkc3Ynl2V2YtTllPQ2dVTXpZQ0hSc3lvYjBkeHVidXlVNWxNSlBxdzJFVjY3RDF4NVEzX1hYbnVXck5tb0VHbWpHOVk3U0lObjF1bw?oc=5",
+   "src": "Interesting Engineering",
+   "kind": "media",
+   "lang": "en",
+   "excerpt": "",
+   "score": 6.5,
+   "cat": [
+    "ej"
+   ],
+   "region": [
+    "us"
+   ],
+   "keys": [
+    "Growler",
+    "jamming"
+   ],
+   "first": "2027-01-02",
+   "title_ko": "미 해군, 24개의 새로운 포드로 Growler의 레이더 재밍 능력 확장"
+  },
+  {
+   "id": "c45309494579",
+   "date": "2027-01-02",
+   "time": "00:58",
+   "title": "Italy Retires Tornado ECR, Transferring SEAD Mission to the F-35A",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUXIzUE51U05OczRQQURQbmN0WVBQVW85cGxqR1RuRU4yS2o2NnRHZWRVRkVuVVcwY1ZDbkxFaXZ2bEF6MFNJbGJqVDlmcnlnb1B0b2lIX0YzRk5TUm94ekJ6RWs1S29KbXNpRmY1dzJfekVVRzA3TFk2eEZGWUhkNW9iQnB2ZG5oQVpsZFUxbEFoaGJQcVlEVEo1X25LMVBSb0tQeFV2WQ?oc=5",
+   "src": "itamilradar",
+   "kind": "media",
+   "lang": "en",
+   "excerpt": "",
+   "score": 6.5,
+   "cat": [
+    "ej"
+   ],
+   "region": [
+    "eu"
+   ],
+   "keys": [
+    "SEAD",
+    "Tornado ECR"
+   ],
+   "first": "2027-01-02",
+   "title_ko": "이탈리아, Tornado ECR을 퇴역시키고 SEAD 임무를 F-35A로 이전"
+  },
+  {
+   "id": "cae0aa15f270",
+   "date": "2027-01-01",
+   "time": "03:27",
+   "title": "Ukraine to reinforce Zaporizhzhia air defence with EW systems and jet-powered interceptors",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQYlpXNEdUS2FzV3FCRFVEbm5XdVJjdGhLWDVtV1B1LTU3Qm9sLVdmVkozRERBSDhUTWpHV3JvTjJydmtuYVViZ3V1MERRd3llWFcxYlFXeFlHZmswZGl1dHJQVjlBeDc0VEtVVXpidWY5bmFMX0NqYjBDYjhaV3NsSndoM1FiTGJSamRGWFhnUXJtMkx0Y0xYQjlxMkVKT1o0NG54bHNKaThxM0VKTlRXSTd6MEt3SVJqTThtcWlLSDZ5bUhfZFpfdzFtUllmVkdsXzlUV2VZVktvQm5WUlFIMWJNWUlmOGNS?oc=5",
+   "src": "Unmanned airspace",
+   "kind": "media",
+   "lang": "en",
+   "excerpt": "",
+   "score": 3.5,
+   "cat": [
+    "emso"
+   ],
+   "region": [
+    "ru"
+   ],
+   "keys": [
+    "EW "
+   ],
+   "first": "2027-01-02",
+   "title_ko": "우크라이나, EW 시스템과 제트추진 요격기로 Zaporizhzhia 방공 강화"
+  },
   {
    "id": "60a248b1161c",
    "date": "2027-01-01",
